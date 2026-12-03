@@ -1,0 +1,18 @@
+{
+  "name": "arena-character-workshop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "models": "python src/build_models.py",
+    "preview:build": "node tools/build-preview.mjs",
+    "validate": "node tools/validate.mjs",
+    "serve": "node tools/server.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "lucide-static": "0.577.0",
+    "three": "0.184.0"
+  }
+}

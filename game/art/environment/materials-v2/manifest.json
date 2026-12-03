@@ -1,0 +1,454 @@
+{
+  "version": 2,
+  "units": "metres",
+  "source": "environment-material-library.blend",
+  "blender": "4.5.17 LTS",
+  "bakeDevice": "CPU",
+  "sourceSha256": "bee71fe1dcb288ed147e6ed51e22a894a27f55ee85512aad235175975951c99a",
+  "generatorSha256": "53045162b2db96c6bd3321b2d435f0733c326af997a79bcf4a1953c8a77ded2c",
+  "normalConvention": "OpenGL tangent space, positive Y",
+  "channels": {
+    "basecolor": "sRGB pigment",
+    "normal": "linear XYZ",
+    "orm": "linear R ambient occlusion, G roughness, B metalness"
+  },
+  "materials": {
+    "paving": {
+      "label": "暖灰石板路",
+      "tile": [
+        2.4,
+        2.4
+      ],
+      "resolution": 1024,
+      "color": [
+        183,
+        170,
+        144
+      ],
+      "roughness": [
+        0.77,
+        0.95
+      ],
+      "reliefMeters": 0.038,
+      "aoDistance": 0.065,
+      "seed": 17,
+      "sculptQuads": 102400,
+      "lowTriangles": 2,
+      "normalLengthMean": 1.0000202655792236,
+      "normalNegativeZFraction": 0.0,
+      "aoRange": [
+        0.28223085403442383,
+        1.0
+      ],
+      "roughnessRange": [
+        0.7700007557868958,
+        0.9499961733818054
+      ],
+      "textures": {
+        "basecolor": {
+          "path": "runtime/paving/basecolor.webp",
+          "bytes": 532588,
+          "sha256": "1b162966d9d9c7d87e55b6c4298c4e71d9d0c1592b0c926d7fb29b938a85a1d1",
+          "colorSpace": "sRGB"
+        },
+        "normal": {
+          "path": "runtime/paving/normal.png",
+          "bytes": 1128520,
+          "sha256": "1121343f6f6ee9ce23c031640e103fd9fa2700da13c2fb7a12ce0392f1150ac9",
+          "colorSpace": "linear"
+        },
+        "orm": {
+          "path": "runtime/paving/orm.png",
+          "bytes": 409584,
+          "sha256": "d9e22a377be49e02dbce906bee0dc0bdbe04d536176a0428de5ed9fbd2bf2b71",
+          "colorSpace": "linear"
+        }
+      },
+      "masters": {
+        "ao.png": {
+          "path": "masters/paving/ao.png",
+          "sha256": "1947e4a9e8649fbd816d7eefa87ed099f714b39999b32db0100e8966604ef33a"
+        },
+        "basecolor.png": {
+          "path": "masters/paving/basecolor.png",
+          "sha256": "261df0b59c89a6e5f1da386779661e4d5daff036477fff9add6607955ff58788"
+        },
+        "normal.png": {
+          "path": "masters/paving/normal.png",
+          "sha256": "186ea4bd7f79d9091132126fe0a0adfde9903305f77fa98b060eb56641d0068e"
+        },
+        "orm.png": {
+          "path": "masters/paving/orm.png",
+          "sha256": "4c74dbc655c015f846703ca4d41ea1a1e1bba626b6a1fb98279a82e64c861e92"
+        },
+        "roughness.png": {
+          "path": "masters/paving/roughness.png",
+          "sha256": "280d78be2232aa5c08898f906c880e7a4edb65699df9ba019bd0e07ffa6c7db1"
+        }
+      },
+      "normalLengthAbsErrorP999": 0.008773565292358398
+    },
+    "masonry": {
+      "label": "浅暖石灰岩",
+      "tile": [
+        2.8,
+        1.6
+      ],
+      "resolution": 1024,
+      "color": [
+        190,
+        176,
+        148
+      ],
+      "roughness": [
+        0.78,
+        0.97
+      ],
+      "reliefMeters": 0.047,
+      "aoDistance": 0.072,
+      "seed": 29,
+      "sculptQuads": 102400,
+      "lowTriangles": 2,
+      "normalLengthMean": 1.0000194311141968,
+      "normalNegativeZFraction": 0.0,
+      "aoRange": [
+        0.20215152204036713,
+        1.0
+      ],
+      "roughnessRange": [
+        0.7799954414367676,
+        0.9700007438659668
+      ],
+      "textures": {
+        "basecolor": {
+          "path": "runtime/masonry/basecolor.webp",
+          "bytes": 545660,
+          "sha256": "020f0cbc26df45a5479fe59cd1440aedab3aa6376921abdb36a393ad7251d066",
+          "colorSpace": "sRGB"
+        },
+        "normal": {
+          "path": "runtime/masonry/normal.png",
+          "bytes": 1213181,
+          "sha256": "aa57c49a79fe821c03a0973136c425596cd9ca9cfceeeb4b234a382024ed6f77",
+          "colorSpace": "linear"
+        },
+        "orm": {
+          "path": "runtime/masonry/orm.png",
+          "bytes": 465236,
+          "sha256": "b7f9f0c2828830ceb0a2e307eb440d740681e57e58feff64a330846f2ab6f703",
+          "colorSpace": "linear"
+        }
+      },
+      "masters": {
+        "ao.png": {
+          "path": "masters/masonry/ao.png",
+          "sha256": "b9591ed4457a79a05f5c82da326908f37058b77b3df36fdc63ac874c5fb412d2"
+        },
+        "basecolor.png": {
+          "path": "masters/masonry/basecolor.png",
+          "sha256": "4a7c2108b77df865767ef2000450e951cc22a09a093fa36d894c0b2692220b04"
+        },
+        "normal.png": {
+          "path": "masters/masonry/normal.png",
+          "sha256": "a8a5728f1e56674e4b4db342f926da34d13b3169c1cfe09b1014625f814807da"
+        },
+        "orm.png": {
+          "path": "masters/masonry/orm.png",
+          "sha256": "ce4cdddabfcac477e3e1c291c051945b2137fce76e6df45aea6ed56238c6b057"
+        },
+        "roughness.png": {
+          "path": "masters/masonry/roughness.png",
+          "sha256": "45a7bd76bb7f5386ef146151a57d6fa58ab4fb4ab7d48baf39735e04b1d3b9e9"
+        }
+      },
+      "normalLengthAbsErrorP999": 0.008834481239318848
+    },
+    "timber": {
+      "label": "顺纹杉木",
+      "tile": [
+        1.6,
+        1.6
+      ],
+      "resolution": 1024,
+      "color": [
+        148,
+        96,
+        56
+      ],
+      "roughness": [
+        0.58,
+        0.86
+      ],
+      "reliefMeters": 0.006,
+      "aoDistance": 0.018,
+      "seed": 37,
+      "sculptQuads": 102400,
+      "lowTriangles": 2,
+      "normalLengthMean": 1.000020980834961,
+      "normalNegativeZFraction": 0.0,
+      "aoRange": [
+        0.8378881216049194,
+        1.0
+      ],
+      "roughnessRange": [
+        0.60941481590271,
+        0.8437018394470215
+      ],
+      "textures": {
+        "basecolor": {
+          "path": "runtime/timber/basecolor.webp",
+          "bytes": 400350,
+          "sha256": "1013b7c8694e7149011db5ad94f8a6748cda85be1e20fe5f2a8c5ba6eeacfba7",
+          "colorSpace": "sRGB"
+        },
+        "normal": {
+          "path": "runtime/timber/normal.png",
+          "bytes": 695548,
+          "sha256": "b8c2ca6899ef35231c683229a683f3a6e3879150c1e7cd651b826ea2427661a9",
+          "colorSpace": "linear"
+        },
+        "orm": {
+          "path": "runtime/timber/orm.png",
+          "bytes": 301189,
+          "sha256": "bfb3eaf3e797d536b524fb6abd8d96885940ef527f3c58a579c3710f3645d71b",
+          "colorSpace": "linear"
+        }
+      },
+      "masters": {
+        "ao.png": {
+          "path": "masters/timber/ao.png",
+          "sha256": "3f4ad8f37e85be6936383da620ae3df8bec45c0844ed32d5826f97654a3df966"
+        },
+        "basecolor.png": {
+          "path": "masters/timber/basecolor.png",
+          "sha256": "c0966f28ba308892d0ac0907e027fc2732d8f0c661f2c93dd5bb1bcf256db5f9"
+        },
+        "normal.png": {
+          "path": "masters/timber/normal.png",
+          "sha256": "7ea0dfede2be104b206dcd4f70b8027dd5e0e073714add62e756fde61fa7488e"
+        },
+        "orm.png": {
+          "path": "masters/timber/orm.png",
+          "sha256": "f0a63c0ccd3ab3cbf2484d49a7d6b870faed95b3764cff0f557d1f0c0eb9cb9a"
+        },
+        "roughness.png": {
+          "path": "masters/timber/roughness.png",
+          "sha256": "d834163dec2455646a4edbafd2617f88011e6106c034e6e2f03569d156ee503e"
+        }
+      },
+      "normalLengthAbsErrorP999": 0.00804150104522705
+    },
+    "plaster": {
+      "label": "暖白灰泥",
+      "tile": [
+        2.0,
+        2.0
+      ],
+      "resolution": 512,
+      "color": [
+        200,
+        190,
+        161
+      ],
+      "roughness": [
+        0.86,
+        0.98
+      ],
+      "reliefMeters": 0.003,
+      "aoDistance": 0.012,
+      "seed": 43,
+      "sculptQuads": 65536,
+      "lowTriangles": 2,
+      "normalLengthMean": 1.0000195503234863,
+      "normalNegativeZFraction": 0.0,
+      "aoRange": [
+        0.9677729606628418,
+        1.0
+      ],
+      "roughnessRange": [
+        0.8636148571968079,
+        0.9799954295158386
+      ],
+      "textures": {
+        "basecolor": {
+          "path": "runtime/plaster/basecolor.webp",
+          "bytes": 105382,
+          "sha256": "340a56d217e33636e3a3e893d3f375b64ec9e5cd159379c18578f8a358d614ac",
+          "colorSpace": "sRGB"
+        },
+        "normal": {
+          "path": "runtime/plaster/normal.png",
+          "bytes": 199396,
+          "sha256": "6039011ca3529c8069a8c50abede1b147508cfda48c6c528378adcadd0d66fd0",
+          "colorSpace": "linear"
+        },
+        "orm": {
+          "path": "runtime/plaster/orm.png",
+          "bytes": 60609,
+          "sha256": "9c985edeb41e9556062c1689b8a648030dc6009df31541a4c683e0fbe5c1b031",
+          "colorSpace": "linear"
+        }
+      },
+      "masters": {
+        "ao.png": {
+          "path": "masters/plaster/ao.png",
+          "sha256": "5e216b14000ca0a71b7fe9156b0cbc1dd190c5dc7a55e1e976c36926c94923cf"
+        },
+        "basecolor.png": {
+          "path": "masters/plaster/basecolor.png",
+          "sha256": "5c8c30ab6308f3525d74cf2134c27d02590f98dbbd888b5c94d422e6c0116b1f"
+        },
+        "normal.png": {
+          "path": "masters/plaster/normal.png",
+          "sha256": "6e7ac638a76671c855822b99ed03ae6540947a56bd1ed44f69505c570977829e"
+        },
+        "orm.png": {
+          "path": "masters/plaster/orm.png",
+          "sha256": "a81816eda07e70bf345f0397cead8444fe4d9475f91eaefd38ac6788899caa0c"
+        },
+        "roughness.png": {
+          "path": "masters/plaster/roughness.png",
+          "sha256": "bda70ead22b29f75c742466eeb5570432a26dd13ca39bfd9147f3f89aea64514"
+        }
+      },
+      "normalLengthAbsErrorP999": 0.0009990930557250977
+    },
+    "ceramic": {
+      "label": "蓝灰青瓦釉",
+      "tile": [
+        0.8,
+        0.8
+      ],
+      "resolution": 512,
+      "color": [
+        67,
+        91,
+        101
+      ],
+      "roughness": [
+        0.27,
+        0.49
+      ],
+      "reliefMeters": 0.0008,
+      "aoDistance": 0.005,
+      "seed": 59,
+      "sculptQuads": 65536,
+      "lowTriangles": 2,
+      "normalLengthMean": 1.0000195503234863,
+      "normalNegativeZFraction": 0.0,
+      "aoRange": [
+        0.9687495231628418,
+        1.0
+      ],
+      "roughnessRange": [
+        0.2699931263923645,
+        0.4884107708930969
+      ],
+      "textures": {
+        "basecolor": {
+          "path": "runtime/ceramic/basecolor.webp",
+          "bytes": 109688,
+          "sha256": "821001f3ba74f8c138fde48b082958c91b802664456384ac057b2aea99ed68f7",
+          "colorSpace": "sRGB"
+        },
+        "normal": {
+          "path": "runtime/ceramic/normal.png",
+          "bytes": 131700,
+          "sha256": "df929ed7b644b3841ebed382142f54a8b5220e494999e7cc0ce8c469f2bbf0e5",
+          "colorSpace": "linear"
+        },
+        "orm": {
+          "path": "runtime/ceramic/orm.png",
+          "bytes": 77153,
+          "sha256": "8cefed42f3ed6b7b36bd29c6f601c038592e898da5552dc579762e0a0e3ac76e",
+          "colorSpace": "linear"
+        }
+      },
+      "masters": {
+        "ao.png": {
+          "path": "masters/ceramic/ao.png",
+          "sha256": "394f2331cedca1bbaa370ccb861fcc60175cbd6546be65672ccb89ae29881c17"
+        },
+        "basecolor.png": {
+          "path": "masters/ceramic/basecolor.png",
+          "sha256": "ea5d1673a8047d1c9507a6ef328204f8f5ed257d6cb5344ce752323fdff06b2f"
+        },
+        "normal.png": {
+          "path": "masters/ceramic/normal.png",
+          "sha256": "a9cfe565a02bea28ffe5725004013352a8518af6393dadd8d8e6662842fc176c"
+        },
+        "orm.png": {
+          "path": "masters/ceramic/orm.png",
+          "sha256": "b9228dcbd187d0082f61775443043f34e9e3cd3acf80e081a12b3fad449f2623"
+        },
+        "roughness.png": {
+          "path": "masters/ceramic/roughness.png",
+          "sha256": "ae94f77b9042cd07661b3a5b9cfe5e4f7563acf95021067682b3ca31881387d0"
+        }
+      },
+      "normalLengthAbsErrorP999": 0.001306295394897461
+    },
+    "cutstone": {
+      "label": "手凿石灰岩面",
+      "tile": [
+        1.56,
+        1.56
+      ],
+      "resolution": 1024,
+      "masterBitDepth": 8,
+      "sourceSheet": "arena/art/refinement/aaa-wall-kit.png",
+      "sourceCrop": [
+        985,
+        565,
+        1450,
+        900
+      ],
+      "generator": "bake_cutstone.py",
+      "textures": {
+        "basecolor": {
+          "path": "runtime/cutstone/basecolor.webp",
+          "sha256": "db55b83fa30e7e3c3d74b9394e1029356aef9611264262ef1fb95f6140a53e47",
+          "bytes": 181962,
+          "colorSpace": "sRGB"
+        },
+        "normal": {
+          "path": "runtime/cutstone/normal.png",
+          "sha256": "7dd07b48e4cf1dfb8e80e8e03f5c7b5d294d9d1dfdf6456936fa89d118e056bf",
+          "bytes": 2298397,
+          "colorSpace": "linear"
+        },
+        "orm": {
+          "path": "runtime/cutstone/orm.png",
+          "sha256": "f99fd132f18eb1834f3d5ba489b8352d021277d6ef80040d6c3cd40934175bce",
+          "bytes": 687985,
+          "colorSpace": "linear"
+        }
+      },
+      "masters": {
+        "ao.png": {
+          "path": "masters/cutstone/ao.png",
+          "sha256": "2d40a3bed5d54d574e4e46ee8e293490743eb4be28847b05af9d692d0a549880"
+        },
+        "basecolor.png": {
+          "path": "masters/cutstone/basecolor.png",
+          "sha256": "8bccf99de7acbf5de0e61ee2537e4511206ec72b460308453249870dfc3baa4e"
+        },
+        "normal.png": {
+          "path": "masters/cutstone/normal.png",
+          "sha256": "7dd07b48e4cf1dfb8e80e8e03f5c7b5d294d9d1dfdf6456936fa89d118e056bf"
+        },
+        "orm.png": {
+          "path": "masters/cutstone/orm.png",
+          "sha256": "f99fd132f18eb1834f3d5ba489b8352d021277d6ef80040d6c3cd40934175bce"
+        },
+        "roughness.png": {
+          "path": "masters/cutstone/roughness.png",
+          "sha256": "3dfb45584493d81d54ea4c018d0821305be957cd17b444933be9834cd1023eb2"
+        }
+      },
+      "normalLengthAbsErrorP999": 0.004924416542053223
+    }
+  },
+  "runtimeEncodedBytes": 9544128,
+  "estimatedRgba8MipBytes": 75497448
+}

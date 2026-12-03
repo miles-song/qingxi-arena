@@ -1,0 +1,651 @@
+{
+  "schemaVersion": "1.0",
+  "units": "meters",
+  "upAxis": "Y",
+  "states": [
+    "intact",
+    "chipped",
+    "cracked",
+    "damaged",
+    "critical",
+    "destroyed"
+  ],
+  "frontAxis": "-Z",
+  "fps": 30,
+  "palette": {
+    "cedar": [
+      "#a97748",
+      "#b88652",
+      "#97683e",
+      "#ac7847",
+      "#ac7b50"
+    ],
+    "braces": [
+      "#795031",
+      "#855a36",
+      "#90603a"
+    ],
+    "freshEnd": "#d4a16b",
+    "scorched": "#4b382a",
+    "bands": "#54544c",
+    "rivets": "#ae9868",
+    "cloth": "#435e82",
+    "stripe": "#d4bd8d"
+  },
+  "partRoles": {
+    "WoodPlanks": "panel",
+    "WoodBraces": "brace",
+    "WoodSplinters": "splinter",
+    "WoodHardware": "hardware",
+    "PowerEmblem": "emblem",
+    "StallCloth": "cloth"
+  },
+  "assets": [
+    {
+      "id": "power-crate-intact",
+      "name": "能量茶箱 · 完好",
+      "category": "补给",
+      "file": "power-crate-intact.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -0.595056,
+          0.0,
+          -0.646049
+        ],
+        "max": [
+          0.595056,
+          1.05684,
+          0.646049
+        ]
+      },
+      "grade": "intact",
+      "triangles": 3302,
+      "bytes": 263032,
+      "sha256": "fd5a5f25fcbec0df8f352786e496384ef4f3ed9c1bacdc959da090dc75becd3c",
+      "parts": {
+        "WoodBraces": "brace",
+        "WoodPlanks": "panel",
+        "WoodHardware": "hardware",
+        "PowerEmblem": "emblem"
+      },
+      "transition": null
+    },
+    {
+      "id": "power-crate-chipped",
+      "name": "能量茶箱 · 掉角",
+      "category": "补给",
+      "file": "power-crate-chipped.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -0.595056,
+          0.0,
+          -0.646049
+        ],
+        "max": [
+          0.595056,
+          1.05684,
+          0.646049
+        ]
+      },
+      "grade": "chipped",
+      "triangles": 3796,
+      "bytes": 299440,
+      "sha256": "9c147b7e25c96e8a3f5a0f81b2be8635386fa1e44a8e8f232b492da76279c6d0",
+      "parts": {
+        "WoodBraces": "brace",
+        "WoodPlanks": "panel",
+        "WoodHardware": "hardware",
+        "WoodSplinters": "splinter",
+        "PowerEmblem": "emblem"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "power-crate-cracked",
+      "name": "能量茶箱 · 裂开",
+      "category": "补给",
+      "file": "power-crate-cracked.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -0.595056,
+          0.0,
+          -0.646049
+        ],
+        "max": [
+          0.595096,
+          1.0863,
+          0.646049
+        ]
+      },
+      "grade": "cracked",
+      "triangles": 4540,
+      "bytes": 348220,
+      "sha256": "3e3118cdb21795820bc0610a192c11de1e4e71b57101ef3fb80a9f6c6f7d5d6c",
+      "parts": {
+        "WoodBraces": "brace",
+        "WoodPlanks": "panel",
+        "WoodHardware": "hardware",
+        "WoodSplinters": "splinter",
+        "PowerEmblem": "emblem"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "power-crate-damaged",
+      "name": "能量茶箱 · 破损",
+      "category": "补给",
+      "file": "power-crate-damaged.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -0.595056,
+          0.0,
+          -0.646049
+        ],
+        "max": [
+          0.604096,
+          1.08384,
+          0.646049
+        ]
+      },
+      "grade": "damaged",
+      "triangles": 4292,
+      "bytes": 332416,
+      "sha256": "e4dafe5f8acc0573cd639e0af265d04773583dfd77d3604787af0279260794bf",
+      "parts": {
+        "WoodBraces": "brace",
+        "WoodPlanks": "panel",
+        "WoodHardware": "hardware",
+        "WoodSplinters": "splinter",
+        "PowerEmblem": "emblem"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "power-crate-critical",
+      "name": "能量茶箱 · 将塌",
+      "category": "补给",
+      "file": "power-crate-critical.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -0.595056,
+          0.0,
+          -0.646049
+        ],
+        "max": [
+          0.613096,
+          1.05684,
+          0.646049
+        ]
+      },
+      "grade": "critical",
+      "triangles": 3486,
+      "bytes": 285100,
+      "sha256": "682f07567672e71104f833ea90c9f2f579e7c83f28763a6442b9190b6e68bc5c",
+      "parts": {
+        "WoodBraces": "brace",
+        "WoodPlanks": "panel",
+        "WoodHardware": "hardware",
+        "WoodSplinters": "splinter",
+        "PowerEmblem": "emblem"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "power-crate-destroyed",
+      "name": "能量茶箱 · 残骸",
+      "category": "补给",
+      "file": "power-crate-destroyed.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -0.555755,
+          0.002,
+          -0.458958
+        ],
+        "max": [
+          0.569035,
+          0.139663,
+          0.588636
+        ]
+      },
+      "grade": "destroyed",
+      "triangles": 1364,
+      "bytes": 161412,
+      "sha256": "5388ae7a2858e23d5b8757ecee2c421bac151457c4d041eb0328053550405403",
+      "parts": {
+        "WoodPlanks": "panel",
+        "WoodBraces": "brace",
+        "WoodSplinters": "splinter",
+        "PowerEmblem": "emblem"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "market-freight-intact",
+      "name": "码头茶箱货堆 · 完好",
+      "category": "掩体",
+      "file": "market-freight-intact.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.47937,
+          0.0,
+          -0.62003
+        ],
+        "max": [
+          1.47937,
+          1.28148,
+          0.62003
+        ]
+      },
+      "grade": "intact",
+      "triangles": 9690,
+      "bytes": 631392,
+      "sha256": "84cec2e7f1aaaec150e4f614f2a6c725c80b0d42dede9789d2df14b0b383c3f5",
+      "parts": {
+        "WoodBraces": "brace",
+        "WoodPlanks": "panel",
+        "WoodHardware": "hardware"
+      },
+      "transition": null
+    },
+    {
+      "id": "market-freight-chipped",
+      "name": "码头茶箱货堆 · 掉角",
+      "category": "掩体",
+      "file": "market-freight-chipped.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.47937,
+          0.0,
+          -0.62003
+        ],
+        "max": [
+          1.47937,
+          1.28148,
+          0.62003
+        ]
+      },
+      "grade": "chipped",
+      "triangles": 10184,
+      "bytes": 666840,
+      "sha256": "2151958baa8896da00d780ff1c6d99e0992da30348ff524dfe1c120c83aadae7",
+      "parts": {
+        "WoodBraces": "brace",
+        "WoodPlanks": "panel",
+        "WoodHardware": "hardware",
+        "WoodSplinters": "splinter"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "market-freight-cracked",
+      "name": "码头茶箱货堆 · 裂开",
+      "category": "掩体",
+      "file": "market-freight-cracked.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.47937,
+          0.0,
+          -0.62003
+        ],
+        "max": [
+          1.47937,
+          1.313452,
+          0.62003
+        ]
+      },
+      "grade": "cracked",
+      "triangles": 11422,
+      "bytes": 746712,
+      "sha256": "f038d1a83ae37adc06a88911cf0b4d3b335f88f32ae866d6f08584e337eda24b",
+      "parts": {
+        "WoodBraces": "brace",
+        "WoodPlanks": "panel",
+        "WoodHardware": "hardware",
+        "WoodSplinters": "splinter"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "market-freight-damaged",
+      "name": "码头茶箱货堆 · 破损",
+      "category": "掩体",
+      "file": "market-freight-damaged.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.47937,
+          0.0,
+          -0.62003
+        ],
+        "max": [
+          1.48547,
+          1.313035,
+          0.62003
+        ]
+      },
+      "grade": "damaged",
+      "triangles": 12412,
+      "bytes": 810968,
+      "sha256": "4d7011d6fd5673cf658b95e8a9eb50fb249ec42ac858042d404850334290a480",
+      "parts": {
+        "WoodBraces": "brace",
+        "WoodPlanks": "panel",
+        "WoodHardware": "hardware",
+        "WoodSplinters": "splinter"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "market-freight-critical",
+      "name": "码头茶箱货堆 · 将塌",
+      "category": "掩体",
+      "file": "market-freight-critical.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.47937,
+          0.0,
+          -0.62003
+        ],
+        "max": [
+          1.49447,
+          1.30848,
+          0.62003
+        ]
+      },
+      "grade": "critical",
+      "triangles": 11730,
+      "bytes": 773880,
+      "sha256": "8da10a31bbcb3ad474fced3ebeef5c62cb85e6d975fbd693524a400abb8f2f7f",
+      "parts": {
+        "WoodBraces": "brace",
+        "WoodPlanks": "panel",
+        "WoodHardware": "hardware",
+        "WoodSplinters": "splinter"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "market-freight-destroyed",
+      "name": "码头茶箱货堆 · 残骸",
+      "category": "掩体",
+      "file": "market-freight-destroyed.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.422583,
+          0.002,
+          -0.422376
+        ],
+        "max": [
+          1.41825,
+          0.139654,
+          0.458931
+        ]
+      },
+      "grade": "destroyed",
+      "triangles": 3720,
+      "bytes": 314996,
+      "sha256": "8e5e97f6530c2d81dbcb49da5b10c31b28a424869c1ca4649784a871f88df791",
+      "parts": {
+        "WoodPlanks": "panel",
+        "WoodBraces": "brace",
+        "WoodSplinters": "splinter"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "tea-stall-intact",
+      "name": "青布茶摊 · 完好",
+      "category": "掩体",
+      "file": "tea-stall-intact.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.63,
+          0.04,
+          -0.89
+        ],
+        "max": [
+          1.63,
+          2.5885,
+          0.89
+        ]
+      },
+      "grade": "intact",
+      "triangles": 5040,
+      "bytes": 362444,
+      "sha256": "1adeb74cd1624ff51c5183f909350686a4c44643d48fc3514f5ebb094da3d4e3",
+      "parts": {
+        "WoodPlanks": "panel",
+        "WoodBraces": "brace",
+        "WoodHardware": "hardware",
+        "StallCloth": "cloth"
+      },
+      "transition": null
+    },
+    {
+      "id": "tea-stall-chipped",
+      "name": "青布茶摊 · 掉角",
+      "category": "掩体",
+      "file": "tea-stall-chipped.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.63,
+          0.039796,
+          -0.89
+        ],
+        "max": [
+          1.63,
+          2.5885,
+          0.89
+        ]
+      },
+      "grade": "chipped",
+      "triangles": 5370,
+      "bytes": 393336,
+      "sha256": "1b308d6ab5011550e8afa4ada3592210f01adc0c4cc1c0a1d7a76b7c5006e2ee",
+      "parts": {
+        "WoodPlanks": "panel",
+        "WoodBraces": "brace",
+        "WoodHardware": "hardware",
+        "StallCloth": "cloth",
+        "WoodSplinters": "splinter"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "tea-stall-cracked",
+      "name": "青布茶摊 · 裂开",
+      "category": "掩体",
+      "file": "tea-stall-cracked.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.63,
+          0.039158,
+          -0.89
+        ],
+        "max": [
+          1.63,
+          2.5885,
+          0.89
+        ]
+      },
+      "grade": "cracked",
+      "triangles": 7000,
+      "bytes": 505360,
+      "sha256": "d5213c61bf6c300e517eb596e5dfea1af1a7aa816bf4ded3343e3099803ca492",
+      "parts": {
+        "WoodPlanks": "panel",
+        "WoodBraces": "brace",
+        "WoodHardware": "hardware",
+        "StallCloth": "cloth",
+        "WoodSplinters": "splinter"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "tea-stall-damaged",
+      "name": "青布茶摊 · 破损",
+      "category": "掩体",
+      "file": "tea-stall-damaged.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.63,
+          0.036457,
+          -0.89
+        ],
+        "max": [
+          1.63,
+          2.5885,
+          0.89
+        ]
+      },
+      "grade": "damaged",
+      "triangles": 6690,
+      "bytes": 488536,
+      "sha256": "b4475a26425255e5ea4fa52262b62e0f90177df81aa5ae6f2fcf70bf59b627ad",
+      "parts": {
+        "WoodPlanks": "panel",
+        "WoodBraces": "brace",
+        "WoodHardware": "hardware",
+        "StallCloth": "cloth",
+        "WoodSplinters": "splinter"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "tea-stall-critical",
+      "name": "青布茶摊 · 将塌",
+      "category": "掩体",
+      "file": "tea-stall-critical.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.63,
+          0.029318,
+          -0.89
+        ],
+        "max": [
+          1.63,
+          2.5885,
+          0.89
+        ]
+      },
+      "grade": "critical",
+      "triangles": 5202,
+      "bytes": 399928,
+      "sha256": "43d0ed5bf957695d2e3d0ee6d2a7bc1f81bbe74bb6d0b632a878a6c24620739a",
+      "parts": {
+        "WoodPlanks": "panel",
+        "WoodBraces": "brace",
+        "WoodHardware": "hardware",
+        "StallCloth": "cloth",
+        "WoodSplinters": "splinter"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "tea-stall-destroyed",
+      "name": "青布茶摊 · 残骸",
+      "category": "掩体",
+      "file": "tea-stall-destroyed.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.367264,
+          0.002,
+          -0.660959
+        ],
+        "max": [
+          1.258118,
+          0.182638,
+          0.679903
+        ]
+      },
+      "grade": "destroyed",
+      "triangles": 2664,
+      "bytes": 251716,
+      "sha256": "099144a4a0da8dd4f18c64618c06eb3abce3a9ef79982e44dca4e805c2005366",
+      "parts": {
+        "WoodPlanks": "panel",
+        "WoodBraces": "brace",
+        "WoodSplinters": "splinter",
+        "StallCloth": "cloth"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    }
+  ]
+}

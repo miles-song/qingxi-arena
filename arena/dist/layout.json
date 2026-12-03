@@ -1,0 +1,4723 @@
+{
+  "schemaVersion": "1.0",
+  "scene": {
+    "name": "QingxiTeaWharf",
+    "units": "meters",
+    "upAxis": "Y",
+    "origin": [
+      0,
+      0,
+      0
+    ],
+    "originDescription": "Ground plane at the center of the arena",
+    "forwardAxis": "+Z south",
+    "xAxis": "+X east",
+    "effectiveBounds": {
+      "min": [
+        -30,
+        0,
+        -30
+      ],
+      "max": [
+        30,
+        2.4,
+        30
+      ]
+    }
+  },
+  "teams": {
+    "north": {
+      "color": "terracotta",
+      "scoreEnd": "north"
+    },
+    "south": {
+      "color": "indigo",
+      "scoreEnd": "south"
+    }
+  },
+  "spawns": [
+    {
+      "id": "northSpawn1",
+      "team": "north",
+      "position": [
+        -3.0,
+        0,
+        -23.0
+      ],
+      "facingYaw": 0,
+      "forward": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "northSpawn2",
+      "team": "north",
+      "position": [
+        0,
+        0,
+        -23.0
+      ],
+      "facingYaw": 0,
+      "forward": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "northSpawn3",
+      "team": "north",
+      "position": [
+        3.0,
+        0,
+        -23.0
+      ],
+      "facingYaw": 0,
+      "forward": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "southSpawn1",
+      "team": "south",
+      "position": [
+        -3.0,
+        0,
+        23.0
+      ],
+      "facingYaw": 180,
+      "forward": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "southSpawn2",
+      "team": "south",
+      "position": [
+        0,
+        0,
+        23.0
+      ],
+      "facingYaw": 180,
+      "forward": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "southSpawn3",
+      "team": "south",
+      "position": [
+        3.0,
+        0,
+        23.0
+      ],
+      "facingYaw": 180,
+      "forward": [
+        0,
+        0,
+        -1
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "id": "northVault",
+      "team": "north",
+      "position": [
+        0,
+        0.02,
+        -27
+      ],
+      "facing": "toward-center",
+      "footprint": [
+        2.75,
+        2.12
+      ],
+      "height": 1.93,
+      "interactionRadius": 2.1,
+      "kind": "cashbox-vault"
+    },
+    {
+      "id": "southVault",
+      "team": "south",
+      "position": [
+        0,
+        0.02,
+        27
+      ],
+      "facing": "toward-center",
+      "footprint": [
+        2.75,
+        2.12
+      ],
+      "height": 1.93,
+      "interactionRadius": 2.1,
+      "kind": "cashbox-vault"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "ArenaGround",
+      "shape": "rectangle",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        60,
+        60
+      ],
+      "walkable": true,
+      "walkableTopY": 0,
+      "kind": "earth",
+      "material": "#CEAF79"
+    },
+    {
+      "id": "CentralFlagstone",
+      "shape": "rectangle",
+      "center": [
+        0,
+        0.004,
+        0
+      ],
+      "size": [
+        12,
+        56
+      ],
+      "walkable": true,
+      "walkableTopY": 0.004,
+      "kind": "center-lane",
+      "material": "#AD9A7E"
+    },
+    {
+      "id": "MarketSquare",
+      "shape": "rectangle",
+      "center": [
+        0,
+        0.011,
+        0
+      ],
+      "size": [
+        19,
+        13
+      ],
+      "walkable": true,
+      "walkableTopY": 0.011,
+      "kind": "central-plaza",
+      "material": "#AC997D"
+    },
+    {
+      "id": "WestGrassLane",
+      "shape": "rectangle",
+      "center": [
+        -27.25,
+        0.003,
+        0
+      ],
+      "size": [
+        4.5,
+        49
+      ],
+      "walkable": true,
+      "walkableTopY": 0.003,
+      "kind": "grass-flank",
+      "material": "#a7aa6b"
+    },
+    {
+      "id": "WestTerrace",
+      "shape": "rectangle",
+      "center": [
+        -20,
+        2.4,
+        0
+      ],
+      "size": [
+        9,
+        12
+      ],
+      "kind": "raised-side-lane",
+      "walkable": true,
+      "walkableTopY": 2.4
+    },
+    {
+      "id": "WestNorthRamp",
+      "shape": "incline",
+      "topVertices": [
+        [
+          -24.5,
+          0,
+          -15
+        ],
+        [
+          -15.5,
+          0,
+          -15
+        ],
+        [
+          -15.5,
+          2.4,
+          -6
+        ],
+        [
+          -24.5,
+          2.4,
+          -6
+        ]
+      ],
+      "kind": "ramp",
+      "width": 9,
+      "run": 9,
+      "rise": 2.4,
+      "walkable": true
+    },
+    {
+      "id": "WestSouthRamp",
+      "shape": "incline",
+      "topVertices": [
+        [
+          -24.5,
+          0,
+          15
+        ],
+        [
+          -15.5,
+          0,
+          15
+        ],
+        [
+          -15.5,
+          2.4,
+          6
+        ],
+        [
+          -24.5,
+          2.4,
+          6
+        ]
+      ],
+      "kind": "ramp",
+      "width": 9,
+      "run": 9,
+      "rise": 2.4,
+      "walkable": true
+    },
+    {
+      "id": "EastGrassLane",
+      "shape": "rectangle",
+      "center": [
+        27.25,
+        0.003,
+        0
+      ],
+      "size": [
+        4.5,
+        49
+      ],
+      "walkable": true,
+      "walkableTopY": 0.003,
+      "kind": "grass-flank",
+      "material": "#a7aa6b"
+    },
+    {
+      "id": "EastTerrace",
+      "shape": "rectangle",
+      "center": [
+        20,
+        2.4,
+        0
+      ],
+      "size": [
+        9,
+        12
+      ],
+      "kind": "raised-side-lane",
+      "walkable": true,
+      "walkableTopY": 2.4
+    },
+    {
+      "id": "EastNorthRamp",
+      "shape": "incline",
+      "topVertices": [
+        [
+          15.5,
+          0,
+          -15
+        ],
+        [
+          24.5,
+          0,
+          -15
+        ],
+        [
+          24.5,
+          2.4,
+          -6
+        ],
+        [
+          15.5,
+          2.4,
+          -6
+        ]
+      ],
+      "kind": "ramp",
+      "width": 9,
+      "run": 9,
+      "rise": 2.4,
+      "walkable": true
+    },
+    {
+      "id": "EastSouthRamp",
+      "shape": "incline",
+      "topVertices": [
+        [
+          15.5,
+          0,
+          15
+        ],
+        [
+          24.5,
+          0,
+          15
+        ],
+        [
+          24.5,
+          2.4,
+          6
+        ],
+        [
+          15.5,
+          2.4,
+          6
+        ]
+      ],
+      "kind": "ramp",
+      "width": 9,
+      "run": 9,
+      "rise": 2.4,
+      "walkable": true
+    }
+  ],
+  "colliders": [
+    {
+      "id": "ArenaGround-ground",
+      "shape": "box",
+      "center": [
+        0,
+        -0.09,
+        0
+      ],
+      "size": [
+        60,
+        0.18,
+        60
+      ],
+      "role": "walkableGround",
+      "surfaceId": "ArenaGround"
+    },
+    {
+      "id": "WestRetainingWall",
+      "shape": "box",
+      "center": [
+        -20,
+        1.2,
+        0
+      ],
+      "size": [
+        9,
+        2.4,
+        12
+      ],
+      "role": "walkablePlatform"
+    },
+    {
+      "id": "WestInnerSpineCollision",
+      "shape": "box",
+      "center": [
+        -10.5,
+        0.93,
+        0
+      ],
+      "size": [
+        1.35,
+        1.86,
+        9.6
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "WestNorthRampCollision",
+      "shape": "rampPrism",
+      "topVertices": [
+        [
+          -24.5,
+          0,
+          -15
+        ],
+        [
+          -15.5,
+          0,
+          -15
+        ],
+        [
+          -15.5,
+          2.4,
+          -6
+        ],
+        [
+          -24.5,
+          2.4,
+          -6
+        ]
+      ],
+      "role": "walkableRamp",
+      "width": 9,
+      "horizontalRun": 9,
+      "rise": 2.4,
+      "maxGradeDegrees": 14.93
+    },
+    {
+      "id": "WestNorthSpawnScreenCollision",
+      "shape": "box",
+      "center": [
+        -2.85,
+        0.95,
+        -19.3
+      ],
+      "size": [
+        3,
+        1.9,
+        1.25
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "WestNorthQuayParapetCollision",
+      "shape": "box",
+      "center": [
+        -23.65,
+        2.95,
+        -2.8
+      ],
+      "size": [
+        1.15,
+        1.1,
+        3.4
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "WestNorthLaneSpineCollision",
+      "shape": "box",
+      "center": [
+        -10.5,
+        1.05,
+        -12.4
+      ],
+      "size": [
+        1.35,
+        2.1,
+        7.4
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "WestNorthLaneWingCollision",
+      "shape": "box",
+      "center": [
+        -12.65,
+        1.05,
+        -15.45
+      ],
+      "size": [
+        4.9,
+        2.1,
+        1.3
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "WestNorthTeaStallCounter",
+      "shape": "box",
+      "center": [
+        -3,
+        0.675,
+        -10.5
+      ],
+      "size": [
+        3.13,
+        1.35,
+        1.62
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "WestNorthTeaStallCanopy",
+      "shape": "box",
+      "center": [
+        -3,
+        2.45,
+        -10.5
+      ],
+      "size": [
+        3.3,
+        0.16,
+        1.8
+      ],
+      "role": "overhead"
+    },
+    {
+      "id": "WestNorthPowerCrateCollision",
+      "shape": "box",
+      "center": [
+        -13.2,
+        0.6765,
+        -11.2
+      ],
+      "size": [
+        1.25,
+        1.353,
+        1.348
+      ],
+      "role": "breakable"
+    },
+    {
+      "id": "WestSouthRampCollision",
+      "shape": "rampPrism",
+      "topVertices": [
+        [
+          -24.5,
+          0,
+          15
+        ],
+        [
+          -15.5,
+          0,
+          15
+        ],
+        [
+          -15.5,
+          2.4,
+          6
+        ],
+        [
+          -24.5,
+          2.4,
+          6
+        ]
+      ],
+      "role": "walkableRamp",
+      "width": 9,
+      "horizontalRun": 9,
+      "rise": 2.4,
+      "maxGradeDegrees": 14.93
+    },
+    {
+      "id": "WestSouthSpawnScreenCollision",
+      "shape": "box",
+      "center": [
+        -2.85,
+        0.95,
+        19.3
+      ],
+      "size": [
+        3,
+        1.9,
+        1.25
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "WestSouthQuayParapetCollision",
+      "shape": "box",
+      "center": [
+        -23.65,
+        2.95,
+        2.8
+      ],
+      "size": [
+        1.15,
+        1.1,
+        3.4
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "WestSouthLaneSpineCollision",
+      "shape": "box",
+      "center": [
+        -10.5,
+        1.05,
+        12.4
+      ],
+      "size": [
+        1.35,
+        2.1,
+        7.4
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "WestSouthLaneWingCollision",
+      "shape": "box",
+      "center": [
+        -12.65,
+        1.05,
+        15.45
+      ],
+      "size": [
+        4.9,
+        2.1,
+        1.3
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "WestSouthTeaStallCounter",
+      "shape": "box",
+      "center": [
+        -3,
+        0.675,
+        10.5
+      ],
+      "size": [
+        3.13,
+        1.35,
+        1.62
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "WestSouthTeaStallCanopy",
+      "shape": "box",
+      "center": [
+        -3,
+        2.45,
+        10.5
+      ],
+      "size": [
+        3.3,
+        0.16,
+        1.8
+      ],
+      "role": "overhead"
+    },
+    {
+      "id": "WestSouthPowerCrateCollision",
+      "shape": "box",
+      "center": [
+        -13.2,
+        0.6765,
+        11.2
+      ],
+      "size": [
+        1.25,
+        1.353,
+        1.348
+      ],
+      "role": "breakable"
+    },
+    {
+      "id": "EastRetainingWall",
+      "shape": "box",
+      "center": [
+        20,
+        1.2,
+        0
+      ],
+      "size": [
+        9,
+        2.4,
+        12
+      ],
+      "role": "walkablePlatform"
+    },
+    {
+      "id": "EastInnerSpineCollision",
+      "shape": "box",
+      "center": [
+        10.5,
+        0.93,
+        0
+      ],
+      "size": [
+        1.35,
+        1.86,
+        9.6
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "EastNorthRampCollision",
+      "shape": "rampPrism",
+      "topVertices": [
+        [
+          15.5,
+          0,
+          -15
+        ],
+        [
+          24.5,
+          0,
+          -15
+        ],
+        [
+          24.5,
+          2.4,
+          -6
+        ],
+        [
+          15.5,
+          2.4,
+          -6
+        ]
+      ],
+      "role": "walkableRamp",
+      "width": 9,
+      "horizontalRun": 9,
+      "rise": 2.4,
+      "maxGradeDegrees": 14.93
+    },
+    {
+      "id": "EastNorthSpawnScreenCollision",
+      "shape": "box",
+      "center": [
+        2.85,
+        0.95,
+        -19.3
+      ],
+      "size": [
+        3,
+        1.9,
+        1.25
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "EastNorthQuayParapetCollision",
+      "shape": "box",
+      "center": [
+        23.65,
+        2.95,
+        -2.8
+      ],
+      "size": [
+        1.15,
+        1.1,
+        3.4
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "EastNorthLaneSpineCollision",
+      "shape": "box",
+      "center": [
+        10.5,
+        1.05,
+        -12.4
+      ],
+      "size": [
+        1.35,
+        2.1,
+        7.4
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "EastNorthLaneWingCollision",
+      "shape": "box",
+      "center": [
+        12.65,
+        1.05,
+        -15.45
+      ],
+      "size": [
+        4.9,
+        2.1,
+        1.3
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "EastNorthTeaStallCounter",
+      "shape": "box",
+      "center": [
+        3,
+        0.675,
+        -10.5
+      ],
+      "size": [
+        3.13,
+        1.35,
+        1.62
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "EastNorthTeaStallCanopy",
+      "shape": "box",
+      "center": [
+        3,
+        2.45,
+        -10.5
+      ],
+      "size": [
+        3.3,
+        0.16,
+        1.8
+      ],
+      "role": "overhead"
+    },
+    {
+      "id": "EastNorthPowerCrateCollision",
+      "shape": "box",
+      "center": [
+        13.2,
+        0.6765,
+        -11.2
+      ],
+      "size": [
+        1.25,
+        1.353,
+        1.348
+      ],
+      "role": "breakable"
+    },
+    {
+      "id": "EastSouthRampCollision",
+      "shape": "rampPrism",
+      "topVertices": [
+        [
+          15.5,
+          0,
+          15
+        ],
+        [
+          24.5,
+          0,
+          15
+        ],
+        [
+          24.5,
+          2.4,
+          6
+        ],
+        [
+          15.5,
+          2.4,
+          6
+        ]
+      ],
+      "role": "walkableRamp",
+      "width": 9,
+      "horizontalRun": 9,
+      "rise": 2.4,
+      "maxGradeDegrees": 14.93
+    },
+    {
+      "id": "EastSouthSpawnScreenCollision",
+      "shape": "box",
+      "center": [
+        2.85,
+        0.95,
+        19.3
+      ],
+      "size": [
+        3,
+        1.9,
+        1.25
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "EastSouthQuayParapetCollision",
+      "shape": "box",
+      "center": [
+        23.65,
+        2.95,
+        2.8
+      ],
+      "size": [
+        1.15,
+        1.1,
+        3.4
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "EastSouthLaneSpineCollision",
+      "shape": "box",
+      "center": [
+        10.5,
+        1.05,
+        12.4
+      ],
+      "size": [
+        1.35,
+        2.1,
+        7.4
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "EastSouthLaneWingCollision",
+      "shape": "box",
+      "center": [
+        12.65,
+        1.05,
+        15.45
+      ],
+      "size": [
+        4.9,
+        2.1,
+        1.3
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "EastSouthTeaStallCounter",
+      "shape": "box",
+      "center": [
+        3,
+        0.675,
+        10.5
+      ],
+      "size": [
+        3.13,
+        1.35,
+        1.62
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "EastSouthTeaStallCanopy",
+      "shape": "box",
+      "center": [
+        3,
+        2.45,
+        10.5
+      ],
+      "size": [
+        3.3,
+        0.16,
+        1.8
+      ],
+      "role": "overhead"
+    },
+    {
+      "id": "EastSouthPowerCrateCollision",
+      "shape": "box",
+      "center": [
+        13.2,
+        0.6765,
+        11.2
+      ],
+      "size": [
+        1.25,
+        1.353,
+        1.348
+      ],
+      "role": "breakable"
+    },
+    {
+      "id": "NorthMarketFreightCollision",
+      "shape": "box",
+      "center": [
+        0,
+        0.66,
+        -4
+      ],
+      "size": [
+        3,
+        1.32,
+        1.24
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "SouthMarketFreightCollision",
+      "shape": "box",
+      "center": [
+        0,
+        0.66,
+        4
+      ],
+      "size": [
+        3,
+        1.32,
+        1.24
+      ],
+      "role": "cover"
+    },
+    {
+      "id": "northVaultCollision",
+      "shape": "box",
+      "center": [
+        0,
+        0.985,
+        -27
+      ],
+      "size": [
+        2.75,
+        1.93,
+        2.12
+      ],
+      "role": "objective"
+    },
+    {
+      "id": "southVaultCollision",
+      "shape": "box",
+      "center": [
+        0,
+        0.985,
+        27
+      ],
+      "size": [
+        2.75,
+        1.93,
+        2.12
+      ],
+      "role": "objective"
+    }
+  ],
+  "concealment": [
+    {
+      "id": "WestOuterGrass0",
+      "nodes": [
+        "WestOuterGrass0Clump0",
+        "WestOuterGrass0Clump1",
+        "WestOuterGrass0Clump2"
+      ],
+      "center": [
+        -27.25,
+        0,
+        -11.4
+      ],
+      "footprint": [
+        3.3,
+        7.756
+      ],
+      "visualHeight": 1.72,
+      "depth": "deep",
+      "passThrough": true,
+      "shape": "rectangle",
+      "collision": "trigger"
+    },
+    {
+      "id": "WestOuterGrass1",
+      "nodes": [
+        "WestOuterGrass1Clump0",
+        "WestOuterGrass1Clump1",
+        "WestOuterGrass1Clump2"
+      ],
+      "center": [
+        -27.25,
+        0,
+        0
+      ],
+      "footprint": [
+        3.3,
+        7.756
+      ],
+      "visualHeight": 1.72,
+      "depth": "deep",
+      "passThrough": true,
+      "shape": "rectangle",
+      "collision": "trigger"
+    },
+    {
+      "id": "WestOuterGrass2",
+      "nodes": [
+        "WestOuterGrass2Clump0",
+        "WestOuterGrass2Clump1",
+        "WestOuterGrass2Clump2"
+      ],
+      "center": [
+        -27.25,
+        0,
+        11.4
+      ],
+      "footprint": [
+        3.3,
+        7.756
+      ],
+      "visualHeight": 1.72,
+      "depth": "deep",
+      "passThrough": true,
+      "shape": "rectangle",
+      "collision": "trigger"
+    },
+    {
+      "id": "WestNorthApproachGrass",
+      "nodes": [
+        "WestNorthApproachGrassClump0",
+        "WestNorthApproachGrassClump1",
+        "WestNorthApproachGrassClump2"
+      ],
+      "center": [
+        -18,
+        0,
+        -20.25
+      ],
+      "footprint": [
+        7.756,
+        3.3
+      ],
+      "visualHeight": 1.72,
+      "depth": "deep",
+      "passThrough": true,
+      "shape": "rectangle",
+      "collision": "trigger"
+    },
+    {
+      "id": "WestSouthApproachGrass",
+      "nodes": [
+        "WestSouthApproachGrassClump0",
+        "WestSouthApproachGrassClump1",
+        "WestSouthApproachGrassClump2"
+      ],
+      "center": [
+        -18,
+        0,
+        20.25
+      ],
+      "footprint": [
+        7.756,
+        3.3
+      ],
+      "visualHeight": 1.72,
+      "depth": "deep",
+      "passThrough": true,
+      "shape": "rectangle",
+      "collision": "trigger"
+    },
+    {
+      "id": "EastOuterGrass0",
+      "nodes": [
+        "EastOuterGrass0Clump0",
+        "EastOuterGrass0Clump1",
+        "EastOuterGrass0Clump2"
+      ],
+      "center": [
+        27.25,
+        0,
+        -11.4
+      ],
+      "footprint": [
+        3.3,
+        7.756
+      ],
+      "visualHeight": 1.72,
+      "depth": "deep",
+      "passThrough": true,
+      "shape": "rectangle",
+      "collision": "trigger"
+    },
+    {
+      "id": "EastOuterGrass1",
+      "nodes": [
+        "EastOuterGrass1Clump0",
+        "EastOuterGrass1Clump1",
+        "EastOuterGrass1Clump2"
+      ],
+      "center": [
+        27.25,
+        0,
+        0
+      ],
+      "footprint": [
+        3.3,
+        7.756
+      ],
+      "visualHeight": 1.72,
+      "depth": "deep",
+      "passThrough": true,
+      "shape": "rectangle",
+      "collision": "trigger"
+    },
+    {
+      "id": "EastOuterGrass2",
+      "nodes": [
+        "EastOuterGrass2Clump0",
+        "EastOuterGrass2Clump1",
+        "EastOuterGrass2Clump2"
+      ],
+      "center": [
+        27.25,
+        0,
+        11.4
+      ],
+      "footprint": [
+        3.3,
+        7.756
+      ],
+      "visualHeight": 1.72,
+      "depth": "deep",
+      "passThrough": true,
+      "shape": "rectangle",
+      "collision": "trigger"
+    },
+    {
+      "id": "EastNorthApproachGrass",
+      "nodes": [
+        "EastNorthApproachGrassClump0",
+        "EastNorthApproachGrassClump1",
+        "EastNorthApproachGrassClump2"
+      ],
+      "center": [
+        18,
+        0,
+        -20.25
+      ],
+      "footprint": [
+        7.756,
+        3.3
+      ],
+      "visualHeight": 1.72,
+      "depth": "deep",
+      "passThrough": true,
+      "shape": "rectangle",
+      "collision": "trigger"
+    },
+    {
+      "id": "EastSouthApproachGrass",
+      "nodes": [
+        "EastSouthApproachGrassClump0",
+        "EastSouthApproachGrassClump1",
+        "EastSouthApproachGrassClump2"
+      ],
+      "center": [
+        18,
+        0,
+        20.25
+      ],
+      "footprint": [
+        7.756,
+        3.3
+      ],
+      "visualHeight": 1.72,
+      "depth": "deep",
+      "passThrough": true,
+      "shape": "rectangle",
+      "collision": "trigger"
+    }
+  ],
+  "resources": [
+    {
+      "id": "WestSideTeaToken",
+      "position": [
+        -20,
+        2.53,
+        0
+      ],
+      "type": "tea-token",
+      "interactionRadius": 1.3,
+      "route": "west-side"
+    },
+    {
+      "id": "EastSideTeaToken",
+      "position": [
+        20,
+        2.53,
+        0
+      ],
+      "type": "tea-token",
+      "interactionRadius": 1.3,
+      "route": "east-side"
+    }
+  ],
+  "routes": [
+    {
+      "id": "central",
+      "label": "茶市争夺线",
+      "width": 9,
+      "centerline": [
+        [
+          0,
+          0,
+          -23
+        ],
+        [
+          0,
+          0,
+          -12
+        ],
+        [
+          0,
+          0,
+          -6.5
+        ],
+        [
+          3,
+          0,
+          -4
+        ],
+        [
+          3,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          6.5
+        ],
+        [
+          0,
+          0,
+          12
+        ],
+        [
+          0,
+          0,
+          23
+        ]
+      ],
+      "surfaces": [
+        "CentralFlagstone",
+        "MarketSquare"
+      ]
+    },
+    {
+      "id": "west-side",
+      "label": "西埠高台线",
+      "width": 9,
+      "centerline": [
+        [
+          -20,
+          0,
+          -24
+        ],
+        [
+          -20,
+          0,
+          -15
+        ],
+        [
+          -20,
+          2.4,
+          -6
+        ],
+        [
+          -20,
+          2.4,
+          6
+        ],
+        [
+          -20,
+          0,
+          15
+        ],
+        [
+          -20,
+          0,
+          24
+        ]
+      ],
+      "surfaces": [
+        "WestNorthRamp",
+        "WestTerrace",
+        "WestSouthRamp"
+      ],
+      "grassBypass": [
+        [
+          -27.25,
+          0,
+          -23
+        ],
+        [
+          -27.25,
+          0,
+          23
+        ]
+      ]
+    },
+    {
+      "id": "east-side",
+      "label": "河埠高台线",
+      "width": 9,
+      "centerline": [
+        [
+          20,
+          0,
+          -24
+        ],
+        [
+          20,
+          0,
+          -15
+        ],
+        [
+          20,
+          2.4,
+          -6
+        ],
+        [
+          20,
+          2.4,
+          6
+        ],
+        [
+          20,
+          0,
+          15
+        ],
+        [
+          20,
+          0,
+          24
+        ]
+      ],
+      "surfaces": [
+        "EastNorthRamp",
+        "EastTerrace",
+        "EastSouthRamp"
+      ],
+      "grassBypass": [
+        [
+          27.25,
+          0,
+          -23
+        ],
+        [
+          27.25,
+          0,
+          23
+        ]
+      ]
+    }
+  ],
+  "units": "meters",
+  "bounds": {
+    "minX": -30,
+    "maxX": 30,
+    "minZ": -30,
+    "maxZ": 30
+  },
+  "replaceables": [
+    {
+      "node": "WestNorthPowerCrate",
+      "position": [
+        -13.2,
+        0,
+        -11.2
+      ],
+      "yawDegrees": 0,
+      "initialState": "intact",
+      "colliderId": "WestNorthPowerCrateCollision",
+      "states": {
+        "intact": {
+          "assetId": "power-crate-intact",
+          "collisionEnabled": true
+        },
+        "chipped": {
+          "assetId": "power-crate-chipped",
+          "collisionEnabled": true
+        },
+        "cracked": {
+          "assetId": "power-crate-cracked",
+          "collisionEnabled": true
+        },
+        "damaged": {
+          "assetId": "power-crate-damaged",
+          "collisionEnabled": true
+        },
+        "critical": {
+          "assetId": "power-crate-critical",
+          "collisionEnabled": true
+        },
+        "destroyed": {
+          "assetId": "power-crate-destroyed",
+          "collisionEnabled": false,
+          "drops": [
+            {
+              "assetId": "power-crystal",
+              "localPosition": [
+                0,
+                0.29,
+                0
+              ],
+              "interactionRadius": 0.95
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node": "WestSouthPowerCrate",
+      "position": [
+        -13.2,
+        0,
+        11.2
+      ],
+      "yawDegrees": 0,
+      "initialState": "intact",
+      "colliderId": "WestSouthPowerCrateCollision",
+      "states": {
+        "intact": {
+          "assetId": "power-crate-intact",
+          "collisionEnabled": true
+        },
+        "chipped": {
+          "assetId": "power-crate-chipped",
+          "collisionEnabled": true
+        },
+        "cracked": {
+          "assetId": "power-crate-cracked",
+          "collisionEnabled": true
+        },
+        "damaged": {
+          "assetId": "power-crate-damaged",
+          "collisionEnabled": true
+        },
+        "critical": {
+          "assetId": "power-crate-critical",
+          "collisionEnabled": true
+        },
+        "destroyed": {
+          "assetId": "power-crate-destroyed",
+          "collisionEnabled": false,
+          "drops": [
+            {
+              "assetId": "power-crystal",
+              "localPosition": [
+                0,
+                0.29,
+                0
+              ],
+              "interactionRadius": 0.95
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node": "EastNorthPowerCrate",
+      "position": [
+        13.2,
+        0,
+        -11.2
+      ],
+      "yawDegrees": 0,
+      "initialState": "intact",
+      "colliderId": "EastNorthPowerCrateCollision",
+      "states": {
+        "intact": {
+          "assetId": "power-crate-intact",
+          "collisionEnabled": true
+        },
+        "chipped": {
+          "assetId": "power-crate-chipped",
+          "collisionEnabled": true
+        },
+        "cracked": {
+          "assetId": "power-crate-cracked",
+          "collisionEnabled": true
+        },
+        "damaged": {
+          "assetId": "power-crate-damaged",
+          "collisionEnabled": true
+        },
+        "critical": {
+          "assetId": "power-crate-critical",
+          "collisionEnabled": true
+        },
+        "destroyed": {
+          "assetId": "power-crate-destroyed",
+          "collisionEnabled": false,
+          "drops": [
+            {
+              "assetId": "power-crystal",
+              "localPosition": [
+                0,
+                0.29,
+                0
+              ],
+              "interactionRadius": 0.95
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node": "EastSouthPowerCrate",
+      "position": [
+        13.2,
+        0,
+        11.2
+      ],
+      "yawDegrees": 0,
+      "initialState": "intact",
+      "colliderId": "EastSouthPowerCrateCollision",
+      "states": {
+        "intact": {
+          "assetId": "power-crate-intact",
+          "collisionEnabled": true
+        },
+        "chipped": {
+          "assetId": "power-crate-chipped",
+          "collisionEnabled": true
+        },
+        "cracked": {
+          "assetId": "power-crate-cracked",
+          "collisionEnabled": true
+        },
+        "damaged": {
+          "assetId": "power-crate-damaged",
+          "collisionEnabled": true
+        },
+        "critical": {
+          "assetId": "power-crate-critical",
+          "collisionEnabled": true
+        },
+        "destroyed": {
+          "assetId": "power-crate-destroyed",
+          "collisionEnabled": false,
+          "drops": [
+            {
+              "assetId": "power-crystal",
+              "localPosition": [
+                0,
+                0.29,
+                0
+              ],
+              "interactionRadius": 0.95
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node": "NorthVault",
+      "position": [
+        0,
+        0.02,
+        -27
+      ],
+      "yawDegrees": 180,
+      "initialState": "intact",
+      "colliderId": "northVaultCollision",
+      "states": {
+        "intact": {
+          "assetId": "vault-north-intact",
+          "collisionEnabled": true
+        },
+        "damaged": {
+          "assetId": "vault-north-damaged",
+          "collisionEnabled": true
+        },
+        "destroyed": {
+          "assetId": "vault-north-destroyed",
+          "collisionEnabled": false,
+          "drops": [
+            {
+              "assetId": "coin",
+              "localPosition": [
+                -0.65,
+                0,
+                -1.6
+              ],
+              "interactionRadius": 0.65
+            },
+            {
+              "assetId": "coin",
+              "localPosition": [
+                0,
+                0,
+                -1.6
+              ],
+              "interactionRadius": 0.65
+            },
+            {
+              "assetId": "coin",
+              "localPosition": [
+                0.65,
+                0,
+                -1.6
+              ],
+              "interactionRadius": 0.65
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node": "SouthVault",
+      "position": [
+        0,
+        0.02,
+        27
+      ],
+      "yawDegrees": 0,
+      "initialState": "intact",
+      "colliderId": "southVaultCollision",
+      "states": {
+        "intact": {
+          "assetId": "vault-south-intact",
+          "collisionEnabled": true
+        },
+        "damaged": {
+          "assetId": "vault-south-damaged",
+          "collisionEnabled": true
+        },
+        "destroyed": {
+          "assetId": "vault-south-destroyed",
+          "collisionEnabled": false,
+          "drops": [
+            {
+              "assetId": "coin",
+              "localPosition": [
+                -0.65,
+                0,
+                -1.6
+              ],
+              "interactionRadius": 0.65
+            },
+            {
+              "assetId": "coin",
+              "localPosition": [
+                0,
+                0,
+                -1.6
+              ],
+              "interactionRadius": 0.65
+            },
+            {
+              "assetId": "coin",
+              "localPosition": [
+                0.65,
+                0,
+                -1.6
+              ],
+              "interactionRadius": 0.65
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node": "WestNorthTeaStall",
+      "kind": "wood-cover",
+      "position": [
+        -3.0,
+        0.0,
+        -10.5
+      ],
+      "yawDegrees": 180,
+      "initialState": "intact",
+      "colliderId": "WestNorthTeaStallCounter",
+      "colliderIds": [
+        "WestNorthTeaStallCounter",
+        "WestNorthTeaStallCanopy"
+      ],
+      "states": {
+        "intact": {
+          "assetId": "tea-stall-intact",
+          "collisionEnabled": true
+        },
+        "chipped": {
+          "assetId": "tea-stall-chipped",
+          "collisionEnabled": true
+        },
+        "cracked": {
+          "assetId": "tea-stall-cracked",
+          "collisionEnabled": true
+        },
+        "damaged": {
+          "assetId": "tea-stall-damaged",
+          "collisionEnabled": true
+        },
+        "critical": {
+          "assetId": "tea-stall-critical",
+          "collisionEnabled": true
+        },
+        "destroyed": {
+          "assetId": "tea-stall-destroyed",
+          "collisionEnabled": false
+        }
+      }
+    },
+    {
+      "node": "WestSouthTeaStall",
+      "kind": "wood-cover",
+      "position": [
+        -3.0,
+        0.0,
+        10.5
+      ],
+      "yawDegrees": 0,
+      "initialState": "intact",
+      "colliderId": "WestSouthTeaStallCounter",
+      "colliderIds": [
+        "WestSouthTeaStallCounter",
+        "WestSouthTeaStallCanopy"
+      ],
+      "states": {
+        "intact": {
+          "assetId": "tea-stall-intact",
+          "collisionEnabled": true
+        },
+        "chipped": {
+          "assetId": "tea-stall-chipped",
+          "collisionEnabled": true
+        },
+        "cracked": {
+          "assetId": "tea-stall-cracked",
+          "collisionEnabled": true
+        },
+        "damaged": {
+          "assetId": "tea-stall-damaged",
+          "collisionEnabled": true
+        },
+        "critical": {
+          "assetId": "tea-stall-critical",
+          "collisionEnabled": true
+        },
+        "destroyed": {
+          "assetId": "tea-stall-destroyed",
+          "collisionEnabled": false
+        }
+      }
+    },
+    {
+      "node": "EastNorthTeaStall",
+      "kind": "wood-cover",
+      "position": [
+        3.0,
+        0.0,
+        -10.5
+      ],
+      "yawDegrees": 180,
+      "initialState": "intact",
+      "colliderId": "EastNorthTeaStallCounter",
+      "colliderIds": [
+        "EastNorthTeaStallCounter",
+        "EastNorthTeaStallCanopy"
+      ],
+      "states": {
+        "intact": {
+          "assetId": "tea-stall-intact",
+          "collisionEnabled": true
+        },
+        "chipped": {
+          "assetId": "tea-stall-chipped",
+          "collisionEnabled": true
+        },
+        "cracked": {
+          "assetId": "tea-stall-cracked",
+          "collisionEnabled": true
+        },
+        "damaged": {
+          "assetId": "tea-stall-damaged",
+          "collisionEnabled": true
+        },
+        "critical": {
+          "assetId": "tea-stall-critical",
+          "collisionEnabled": true
+        },
+        "destroyed": {
+          "assetId": "tea-stall-destroyed",
+          "collisionEnabled": false
+        }
+      }
+    },
+    {
+      "node": "EastSouthTeaStall",
+      "kind": "wood-cover",
+      "position": [
+        3.0,
+        0.0,
+        10.5
+      ],
+      "yawDegrees": 0,
+      "initialState": "intact",
+      "colliderId": "EastSouthTeaStallCounter",
+      "colliderIds": [
+        "EastSouthTeaStallCounter",
+        "EastSouthTeaStallCanopy"
+      ],
+      "states": {
+        "intact": {
+          "assetId": "tea-stall-intact",
+          "collisionEnabled": true
+        },
+        "chipped": {
+          "assetId": "tea-stall-chipped",
+          "collisionEnabled": true
+        },
+        "cracked": {
+          "assetId": "tea-stall-cracked",
+          "collisionEnabled": true
+        },
+        "damaged": {
+          "assetId": "tea-stall-damaged",
+          "collisionEnabled": true
+        },
+        "critical": {
+          "assetId": "tea-stall-critical",
+          "collisionEnabled": true
+        },
+        "destroyed": {
+          "assetId": "tea-stall-destroyed",
+          "collisionEnabled": false
+        }
+      }
+    },
+    {
+      "node": "NorthMarketFreight",
+      "nodes": [
+        "NorthMarketFreightCrate0",
+        "NorthMarketFreightCrate1",
+        "NorthMarketFreightCrate2"
+      ],
+      "kind": "wood-cover",
+      "position": [
+        0.0,
+        0.0,
+        -4.0
+      ],
+      "yawDegrees": 0,
+      "initialState": "intact",
+      "colliderId": "NorthMarketFreightCollision",
+      "states": {
+        "intact": {
+          "assetId": "market-freight-intact",
+          "collisionEnabled": true
+        },
+        "chipped": {
+          "assetId": "market-freight-chipped",
+          "collisionEnabled": true
+        },
+        "cracked": {
+          "assetId": "market-freight-cracked",
+          "collisionEnabled": true
+        },
+        "damaged": {
+          "assetId": "market-freight-damaged",
+          "collisionEnabled": true
+        },
+        "critical": {
+          "assetId": "market-freight-critical",
+          "collisionEnabled": true
+        },
+        "destroyed": {
+          "assetId": "market-freight-destroyed",
+          "collisionEnabled": false
+        }
+      }
+    },
+    {
+      "node": "SouthMarketFreight",
+      "nodes": [
+        "SouthMarketFreightCrate0",
+        "SouthMarketFreightCrate1",
+        "SouthMarketFreightCrate2"
+      ],
+      "kind": "wood-cover",
+      "position": [
+        0.0,
+        0.0,
+        4.0
+      ],
+      "yawDegrees": 0,
+      "initialState": "intact",
+      "colliderId": "SouthMarketFreightCollision",
+      "states": {
+        "intact": {
+          "assetId": "market-freight-intact",
+          "collisionEnabled": true
+        },
+        "chipped": {
+          "assetId": "market-freight-chipped",
+          "collisionEnabled": true
+        },
+        "cracked": {
+          "assetId": "market-freight-cracked",
+          "collisionEnabled": true
+        },
+        "damaged": {
+          "assetId": "market-freight-damaged",
+          "collisionEnabled": true
+        },
+        "critical": {
+          "assetId": "market-freight-critical",
+          "collisionEnabled": true
+        },
+        "destroyed": {
+          "assetId": "market-freight-destroyed",
+          "collisionEnabled": false
+        }
+      }
+    }
+  ],
+  "spawnZones": [
+    {
+      "id": "northProtectedApron",
+      "team": "north",
+      "center": [
+        0,
+        0,
+        -23.2
+      ],
+      "size": [
+        11,
+        4.4
+      ],
+      "type": "spawnProtectionTrigger",
+      "protectionEndsOnExit": true
+    },
+    {
+      "id": "southProtectedApron",
+      "team": "south",
+      "center": [
+        0,
+        0,
+        23.2
+      ],
+      "size": [
+        11,
+        4.4
+      ],
+      "type": "spawnProtectionTrigger",
+      "protectionEndsOnExit": true
+    }
+  ],
+  "encounters": [
+    {
+      "id": "west-ambush",
+      "label": "西台交火口",
+      "center": [
+        -20,
+        2.4,
+        0
+      ],
+      "width": 6
+    },
+    {
+      "id": "market",
+      "label": "茶市争夺口",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "width": 9
+    },
+    {
+      "id": "east-overlook",
+      "label": "东台交火口",
+      "center": [
+        20,
+        2.4,
+        0
+      ],
+      "width": 6
+    }
+  ],
+  "crosscuts": [
+    {
+      "id": "west-sideNorth",
+      "label": "西埠转中",
+      "center": [
+        -10.5,
+        0,
+        -6.75
+      ],
+      "width": 3.9,
+      "fromLane": "west-side",
+      "toLane": "central"
+    },
+    {
+      "id": "west-sideSouth",
+      "label": "西埠转中",
+      "center": [
+        -10.5,
+        0,
+        6.75
+      ],
+      "width": 3.9,
+      "fromLane": "west-side",
+      "toLane": "central"
+    },
+    {
+      "id": "east-sideNorth",
+      "label": "东埠转中",
+      "center": [
+        10.5,
+        0,
+        -6.75
+      ],
+      "width": 3.9,
+      "fromLane": "east-side",
+      "toLane": "central"
+    },
+    {
+      "id": "east-sideSouth",
+      "label": "东埠转中",
+      "center": [
+        10.5,
+        0,
+        6.75
+      ],
+      "width": 3.9,
+      "fromLane": "east-side",
+      "toLane": "central"
+    }
+  ],
+  "navigation": {
+    "agentRadius": 0.35,
+    "agentHeight": 1.8,
+    "maxWalkableSlopeDegrees": 20,
+    "stepHeight": 0.35,
+    "coordinateOrder": "[x,y,z]",
+    "rotation": "180-degree around Y",
+    "spawnYawConvention": "degrees from +Z around +Y",
+    "boundaryMode": "clamp capsule center inside horizontal bounds",
+    "roles": {
+      "cover": "solid",
+      "objective": "solid",
+      "overhead": "ceiling",
+      "walkableGround": "floor",
+      "walkablePlatform": "solid with walkable top",
+      "walkableRamp": "triangulate the four ordered topVertices; solid below the slope",
+      "breakable": "solid while the current state enables collision"
+    }
+  },
+  "moduleManifest": "modules/manifest.json",
+  "moduleInstances": [
+    {
+      "node": "WestTerrace",
+      "assetId": "platform",
+      "position": [
+        -20.0,
+        0.0,
+        0.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "WestOuterGrass0Clump0",
+      "assetId": "tea-thicket",
+      "position": [
+        -27.25,
+        0.0,
+        -13.850000000000001
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "WestOuterGrass0Clump1",
+      "assetId": "tea-thicket",
+      "position": [
+        -27.25,
+        0.0,
+        -11.4
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "WestOuterGrass0Clump2",
+      "assetId": "tea-thicket",
+      "position": [
+        -27.25,
+        0.0,
+        -8.95
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "WestOuterGrass1Clump0",
+      "assetId": "tea-thicket",
+      "position": [
+        -27.25,
+        0.0,
+        -2.45
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "WestOuterGrass1Clump1",
+      "assetId": "tea-thicket",
+      "position": [
+        -27.25,
+        0.0,
+        0.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "WestOuterGrass1Clump2",
+      "assetId": "tea-thicket",
+      "position": [
+        -27.25,
+        0.0,
+        2.45
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "WestOuterGrass2Clump0",
+      "assetId": "tea-thicket",
+      "position": [
+        -27.25,
+        0.0,
+        8.95
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "WestOuterGrass2Clump1",
+      "assetId": "tea-thicket",
+      "position": [
+        -27.25,
+        0.0,
+        11.4
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "WestOuterGrass2Clump2",
+      "assetId": "tea-thicket",
+      "position": [
+        -27.25,
+        0.0,
+        13.850000000000001
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "WestInnerSpine",
+      "assetId": "innerspine-wall",
+      "position": [
+        -10.5,
+        0.0,
+        0.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "WestNorthRamp",
+      "assetId": "ramp",
+      "position": [
+        -20.0,
+        0.0,
+        -10.5
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "WestNorthApproachGrassClump0",
+      "assetId": "tea-thicket",
+      "position": [
+        -20.45,
+        0.0,
+        -20.25
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "WestNorthApproachGrassClump1",
+      "assetId": "tea-thicket",
+      "position": [
+        -18.0,
+        0.0,
+        -20.25
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "WestNorthApproachGrassClump2",
+      "assetId": "tea-thicket",
+      "position": [
+        -15.55,
+        0.0,
+        -20.25
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "WestNorthSpawnScreen",
+      "assetId": "spawn-wall",
+      "position": [
+        -2.85,
+        0.0,
+        -19.3
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "WestNorthQuayParapet",
+      "assetId": "parapet",
+      "position": [
+        -23.65,
+        2.4,
+        -2.8
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "WestNorthLaneSpine",
+      "assetId": "lanespine-wall",
+      "position": [
+        -10.5,
+        0.0,
+        -12.4
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "WestNorthLaneWing",
+      "assetId": "lanewing-wall",
+      "position": [
+        -12.65,
+        0.0,
+        -15.45
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "WestNorthTeaStall",
+      "assetId": "tea-stall",
+      "position": [
+        -3.0,
+        0.0,
+        -10.5
+      ],
+      "yawDegrees": 180,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "WestNorthPowerCrate",
+      "assetId": "power-crate-intact",
+      "position": [
+        -13.2,
+        0.0,
+        -11.2
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "WestSouthRamp",
+      "assetId": "ramp",
+      "position": [
+        -20.0,
+        0.0,
+        10.5
+      ],
+      "yawDegrees": 180,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "WestSouthApproachGrassClump0",
+      "assetId": "tea-thicket",
+      "position": [
+        -20.45,
+        0.0,
+        20.25
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "WestSouthApproachGrassClump1",
+      "assetId": "tea-thicket",
+      "position": [
+        -18.0,
+        0.0,
+        20.25
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "WestSouthApproachGrassClump2",
+      "assetId": "tea-thicket",
+      "position": [
+        -15.55,
+        0.0,
+        20.25
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "WestSouthSpawnScreen",
+      "assetId": "spawn-wall",
+      "position": [
+        -2.85,
+        0.0,
+        19.3
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "WestSouthQuayParapet",
+      "assetId": "parapet",
+      "position": [
+        -23.65,
+        2.4,
+        2.8
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "WestSouthLaneSpine",
+      "assetId": "lanespine-wall",
+      "position": [
+        -10.5,
+        0.0,
+        12.4
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "WestSouthLaneWing",
+      "assetId": "lanewing-wall",
+      "position": [
+        -12.65,
+        0.0,
+        15.45
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "WestSouthTeaStall",
+      "assetId": "tea-stall",
+      "position": [
+        -3.0,
+        0.0,
+        10.5
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "WestSouthPowerCrate",
+      "assetId": "power-crate-intact",
+      "position": [
+        -13.2,
+        0.0,
+        11.2
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "WestResourcePad",
+      "assetId": "resource-pad",
+      "position": [
+        -20.0,
+        2.4,
+        0.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "EastTerrace",
+      "assetId": "platform",
+      "position": [
+        20.0,
+        0.0,
+        0.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "EastOuterGrass0Clump0",
+      "assetId": "tea-thicket",
+      "position": [
+        27.25,
+        0.0,
+        -13.850000000000001
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "EastOuterGrass0Clump1",
+      "assetId": "tea-thicket",
+      "position": [
+        27.25,
+        0.0,
+        -11.4
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "EastOuterGrass0Clump2",
+      "assetId": "tea-thicket",
+      "position": [
+        27.25,
+        0.0,
+        -8.95
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "EastOuterGrass1Clump0",
+      "assetId": "tea-thicket",
+      "position": [
+        27.25,
+        0.0,
+        -2.45
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "EastOuterGrass1Clump1",
+      "assetId": "tea-thicket",
+      "position": [
+        27.25,
+        0.0,
+        0.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "EastOuterGrass1Clump2",
+      "assetId": "tea-thicket",
+      "position": [
+        27.25,
+        0.0,
+        2.45
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "EastOuterGrass2Clump0",
+      "assetId": "tea-thicket",
+      "position": [
+        27.25,
+        0.0,
+        8.95
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "EastOuterGrass2Clump1",
+      "assetId": "tea-thicket",
+      "position": [
+        27.25,
+        0.0,
+        11.4
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "EastOuterGrass2Clump2",
+      "assetId": "tea-thicket",
+      "position": [
+        27.25,
+        0.0,
+        13.850000000000001
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "EastInnerSpine",
+      "assetId": "innerspine-wall",
+      "position": [
+        10.5,
+        0.0,
+        0.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "EastNorthRamp",
+      "assetId": "ramp",
+      "position": [
+        20.0,
+        0.0,
+        -10.5
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "EastNorthApproachGrassClump0",
+      "assetId": "tea-thicket",
+      "position": [
+        15.55,
+        0.0,
+        -20.25
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "EastNorthApproachGrassClump1",
+      "assetId": "tea-thicket",
+      "position": [
+        18.0,
+        0.0,
+        -20.25
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "EastNorthApproachGrassClump2",
+      "assetId": "tea-thicket",
+      "position": [
+        20.45,
+        0.0,
+        -20.25
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "EastNorthSpawnScreen",
+      "assetId": "spawn-wall",
+      "position": [
+        2.85,
+        0.0,
+        -19.3
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "EastNorthQuayParapet",
+      "assetId": "parapet",
+      "position": [
+        23.65,
+        2.4,
+        -2.8
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "EastNorthLaneSpine",
+      "assetId": "lanespine-wall",
+      "position": [
+        10.5,
+        0.0,
+        -12.4
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "EastNorthLaneWing",
+      "assetId": "lanewing-wall",
+      "position": [
+        12.65,
+        0.0,
+        -15.45
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "EastNorthTeaStall",
+      "assetId": "tea-stall",
+      "position": [
+        3.0,
+        0.0,
+        -10.5
+      ],
+      "yawDegrees": 180,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "EastNorthPowerCrate",
+      "assetId": "power-crate-intact",
+      "position": [
+        13.2,
+        0.0,
+        -11.2
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "EastSouthRamp",
+      "assetId": "ramp",
+      "position": [
+        20.0,
+        0.0,
+        10.5
+      ],
+      "yawDegrees": 180,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "EastSouthApproachGrassClump0",
+      "assetId": "tea-thicket",
+      "position": [
+        15.55,
+        0.0,
+        20.25
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "EastSouthApproachGrassClump1",
+      "assetId": "tea-thicket",
+      "position": [
+        18.0,
+        0.0,
+        20.25
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "EastSouthApproachGrassClump2",
+      "assetId": "tea-thicket",
+      "position": [
+        20.45,
+        0.0,
+        20.25
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1.2,
+        1.002282312539625,
+        1.2
+      ]
+    },
+    {
+      "node": "EastSouthSpawnScreen",
+      "assetId": "spawn-wall",
+      "position": [
+        2.85,
+        0.0,
+        19.3
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "EastSouthQuayParapet",
+      "assetId": "parapet",
+      "position": [
+        23.65,
+        2.4,
+        2.8
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "EastSouthLaneSpine",
+      "assetId": "lanespine-wall",
+      "position": [
+        10.5,
+        0.0,
+        12.4
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "EastSouthLaneWing",
+      "assetId": "lanewing-wall",
+      "position": [
+        12.65,
+        0.0,
+        15.45
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "EastSouthTeaStall",
+      "assetId": "tea-stall",
+      "position": [
+        3.0,
+        0.0,
+        10.5
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "EastSouthPowerCrate",
+      "assetId": "power-crate-intact",
+      "position": [
+        13.2,
+        0.0,
+        11.2
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "EastResourcePad",
+      "assetId": "resource-pad",
+      "position": [
+        20.0,
+        2.4,
+        0.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "NorthMarketFreightCrate0",
+      "assetId": "freight-crate",
+      "position": [
+        -1.0,
+        0.0,
+        -4.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0526315789473684,
+        1.5348837209302326,
+        1.3777777777777778
+      ]
+    },
+    {
+      "node": "NorthMarketFreightCrate1",
+      "assetId": "freight-crate",
+      "position": [
+        0.0,
+        0.0,
+        -4.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0526315789473684,
+        1.5348837209302326,
+        1.3777777777777778
+      ]
+    },
+    {
+      "node": "NorthMarketFreightCrate2",
+      "assetId": "freight-crate",
+      "position": [
+        1.0,
+        0.0,
+        -4.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0526315789473684,
+        1.5348837209302326,
+        1.3777777777777778
+      ]
+    },
+    {
+      "node": "SouthMarketFreightCrate0",
+      "assetId": "freight-crate",
+      "position": [
+        -1.0,
+        0.0,
+        4.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0526315789473684,
+        1.5348837209302326,
+        1.3777777777777778
+      ]
+    },
+    {
+      "node": "SouthMarketFreightCrate1",
+      "assetId": "freight-crate",
+      "position": [
+        0.0,
+        0.0,
+        4.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0526315789473684,
+        1.5348837209302326,
+        1.3777777777777778
+      ]
+    },
+    {
+      "node": "SouthMarketFreightCrate2",
+      "assetId": "freight-crate",
+      "position": [
+        1.0,
+        0.0,
+        4.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0526315789473684,
+        1.5348837209302326,
+        1.3777777777777778
+      ]
+    },
+    {
+      "node": "NorthVault",
+      "assetId": "vault-north-intact",
+      "position": [
+        0.0,
+        0.02,
+        -27.0
+      ],
+      "yawDegrees": 180,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "northBanner-4.5",
+      "assetId": "pennant-north",
+      "position": [
+        -4.5,
+        0.0,
+        -28.7
+      ],
+      "yawDegrees": 180,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "northBanner4.5",
+      "assetId": "pennant-north",
+      "position": [
+        4.5,
+        0.0,
+        -28.7
+      ],
+      "yawDegrees": 180,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "SouthVault",
+      "assetId": "vault-south-intact",
+      "position": [
+        0.0,
+        0.02,
+        27.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "southBanner-4.5",
+      "assetId": "pennant-south",
+      "position": [
+        -4.5,
+        0.0,
+        28.7
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "southBanner4.5",
+      "assetId": "pennant-south",
+      "position": [
+        4.5,
+        0.0,
+        28.7
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "OuterCreek",
+      "assetId": "creek",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "DockFoundations",
+      "assetId": "dock-foundation",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "RiversideStorehouse0",
+      "assetId": "storehouse",
+      "position": [
+        -25.0,
+        0.0,
+        -37.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "RiversideStorehouse1",
+      "assetId": "storehouse",
+      "position": [
+        -15.0,
+        0.0,
+        -38.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "RiversideStorehouse2",
+      "assetId": "storehouse",
+      "position": [
+        6.0,
+        0.0,
+        -37.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "RiversideStorehouse3",
+      "assetId": "storehouse",
+      "position": [
+        18.0,
+        0.0,
+        -37.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "RiversideStorehouse4",
+      "assetId": "storehouse",
+      "position": [
+        37.0,
+        0.0,
+        -19.0
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "RiversideStorehouse5",
+      "assetId": "storehouse",
+      "position": [
+        -38.0,
+        0.0,
+        2.0
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "RiversideStorehouse6",
+      "assetId": "storehouse",
+      "position": [
+        -38.0,
+        0.0,
+        13.0
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "RiversideStorehouse7",
+      "assetId": "storehouse",
+      "position": [
+        -16.0,
+        0.0,
+        38.0
+      ],
+      "yawDegrees": 180,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "RiversideStorehouse8",
+      "assetId": "storehouse",
+      "position": [
+        8.0,
+        0.0,
+        38.0
+      ],
+      "yawDegrees": 180,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "RiversideStorehouse9",
+      "assetId": "storehouse",
+      "position": [
+        21.0,
+        0.0,
+        38.0
+      ],
+      "yawDegrees": 180,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "RiversideStorehouse10",
+      "assetId": "storehouse",
+      "position": [
+        37.0,
+        0.0,
+        19.0
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "CargoSampan0",
+      "assetId": "sampan",
+      "position": [
+        -33.0,
+        0.0,
+        -14.0
+      ],
+      "yawDegrees": 11,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "CargoSampan1",
+      "assetId": "sampan",
+      "position": [
+        31.8,
+        0.0,
+        9.0
+      ],
+      "yawDegrees": 170,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "CargoSampan2",
+      "assetId": "sampan",
+      "position": [
+        17.0,
+        0.0,
+        -32.4
+      ],
+      "yawDegrees": 92,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "FarBank0",
+      "assetId": "riverbank",
+      "position": [
+        0.0,
+        0.0,
+        -46.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "FarBank1",
+      "assetId": "riverbank",
+      "position": [
+        0.0,
+        0.0,
+        46.0
+      ],
+      "yawDegrees": 180,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "FarBank2",
+      "assetId": "riverbank",
+      "position": [
+        46.0,
+        0.0,
+        0.0
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "FarBank3",
+      "assetId": "riverbank",
+      "position": [
+        -46.0,
+        0.0,
+        0.0
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "node": "BankWillow0",
+      "assetId": "bank-tree",
+      "position": [
+        -21.646880944104616,
+        0.0,
+        39.958468837022785
+      ],
+      "yawDegrees": 267.61434561225315,
+      "scale": [
+        0.7894741696063832,
+        0.7894741696063832,
+        0.7894741696063832
+      ]
+    },
+    {
+      "node": "BankWillow1",
+      "assetId": "bank-tree",
+      "position": [
+        1.7777705973368114,
+        0.0,
+        -45.016443122586146
+      ],
+      "yawDegrees": 94.83053176909574,
+      "scale": [
+        0.804914185999921,
+        0.804914185999921,
+        0.804914185999921
+      ]
+    },
+    {
+      "node": "BankWillow2",
+      "assetId": "bank-tree",
+      "position": [
+        41.88508203880166,
+        0.0,
+        3.4557951001688707
+      ],
+      "yawDegrees": 39.6282394996397,
+      "scale": [
+        0.8210103367986451,
+        0.8210103367986451,
+        0.8210103367986451
+      ]
+    },
+    {
+      "node": "BankWillow3",
+      "assetId": "bank-tree",
+      "position": [
+        -41.765924417529305,
+        0.0,
+        -28.402888251197915
+      ],
+      "yawDegrees": 166.91825093786176,
+      "scale": [
+        1.088997270012838,
+        1.088997270012838,
+        1.088997270012838
+      ]
+    },
+    {
+      "node": "BankWillow4",
+      "assetId": "bank-tree",
+      "position": [
+        29.18638413354664,
+        0.0,
+        43.16069315615785
+      ],
+      "yawDegrees": 315.4851692251626,
+      "scale": [
+        0.8323966088428743,
+        0.8323966088428743,
+        0.8323966088428743
+      ]
+    },
+    {
+      "node": "BankWillow5",
+      "assetId": "bank-tree",
+      "position": [
+        28.350006649905637,
+        0.0,
+        -45.449945599096885
+      ],
+      "yawDegrees": 293.94999024313864,
+      "scale": [
+        0.8998878327305315,
+        0.8998878327305315,
+        0.8998878327305315
+      ]
+    },
+    {
+      "node": "BankWillow6",
+      "assetId": "bank-tree",
+      "position": [
+        45.11150034459352,
+        0.0,
+        -25.451454618698886
+      ],
+      "yawDegrees": 130.40789155215774,
+      "scale": [
+        1.2013375418030416,
+        1.2013375418030416,
+        1.2013375418030416
+      ]
+    },
+    {
+      "node": "BankWillow7",
+      "assetId": "bank-tree",
+      "position": [
+        -39.70294223281001,
+        0.0,
+        -5.833502788418912
+      ],
+      "yawDegrees": 176.53990394642483,
+      "scale": [
+        0.9397358565222684,
+        0.9397358565222684,
+        0.9397358565222684
+      ]
+    },
+    {
+      "node": "BankWillow8",
+      "assetId": "bank-tree",
+      "position": [
+        -1.6306628701610677,
+        0.0,
+        42.57884719029995
+      ],
+      "yawDegrees": 67.03124592007802,
+      "scale": [
+        0.8189374043492492,
+        0.8189374043492492,
+        0.8189374043492492
+      ]
+    },
+    {
+      "node": "BankWillow9",
+      "assetId": "bank-tree",
+      "position": [
+        20.717658217230515,
+        0.0,
+        -43.03482197720559
+      ],
+      "yawDegrees": 129.10086935466813,
+      "scale": [
+        1.2746392057419398,
+        1.2746392057419398,
+        1.2746392057419398
+      ]
+    },
+    {
+      "node": "BankWillow10",
+      "assetId": "bank-tree",
+      "position": [
+        45.061503099410146,
+        0.0,
+        -34.29058356648198
+      ],
+      "yawDegrees": 356.42060959792855,
+      "scale": [
+        1.2212305270184576,
+        1.2212305270184576,
+        1.2212305270184576
+      ]
+    },
+    {
+      "node": "BankWillow11",
+      "assetId": "bank-tree",
+      "position": [
+        -43.69081280760844,
+        0.0,
+        30.34521888884659
+      ],
+      "yawDegrees": 297.62372024579616,
+      "scale": [
+        1.2381053746023687,
+        1.2381053746023687,
+        1.2381053746023687
+      ]
+    },
+    {
+      "node": "BankWillow12",
+      "assetId": "bank-tree",
+      "position": [
+        27.018691684332467,
+        0.0,
+        44.639879694918605
+      ],
+      "yawDegrees": 152.63351429742906,
+      "scale": [
+        0.8616846495727983,
+        0.8616846495727983,
+        0.8616846495727983
+      ]
+    },
+    {
+      "node": "BankWillow13",
+      "assetId": "bank-tree",
+      "position": [
+        -21.63380364466402,
+        0.0,
+        -44.769844712143154
+      ],
+      "yawDegrees": 301.61846617170113,
+      "scale": [
+        1.1913971290741128,
+        1.1913971290741128,
+        1.1913971290741128
+      ]
+    },
+    {
+      "node": "BankWillow14",
+      "assetId": "bank-tree",
+      "position": [
+        45.57646488433082,
+        0.0,
+        14.793161074343018
+      ],
+      "yawDegrees": 234.87954573978095,
+      "scale": [
+        0.8443087263412136,
+        0.8443087263412136,
+        0.8443087263412136
+      ]
+    },
+    {
+      "node": "BankWillow15",
+      "assetId": "bank-tree",
+      "position": [
+        -40.2088903437831,
+        0.0,
+        -33.890135953231095
+      ],
+      "yawDegrees": 67.21891881820983,
+      "scale": [
+        1.0742988334847308,
+        1.0742988334847308,
+        1.0742988334847308
+      ]
+    },
+    {
+      "node": "BankWillow16",
+      "assetId": "bank-tree",
+      "position": [
+        -37.2935131437196,
+        0.0,
+        43.04454569867645
+      ],
+      "yawDegrees": 305.1819835267094,
+      "scale": [
+        1.0303604775011734,
+        1.0303604775011734,
+        1.0303604775011734
+      ]
+    },
+    {
+      "node": "BankWillow17",
+      "assetId": "bank-tree",
+      "position": [
+        -31.382391070222805,
+        0.0,
+        -42.782542926431326
+      ],
+      "yawDegrees": 136.711218253885,
+      "scale": [
+        0.9730188803805642,
+        0.9730188803805642,
+        0.9730188803805642
+      ]
+    },
+    {
+      "node": "BankWillow18",
+      "assetId": "bank-tree",
+      "position": [
+        46.45290088722602,
+        0.0,
+        31.246978273628585
+      ],
+      "yawDegrees": 239.65074459959035,
+      "scale": [
+        0.7681910874540537,
+        0.7681910874540537,
+        0.7681910874540537
+      ]
+    },
+    {
+      "node": "BankWillow19",
+      "assetId": "bank-tree",
+      "position": [
+        -43.156701241984386,
+        0.0,
+        10.713668017154234
+      ],
+      "yawDegrees": 266.33820113591685,
+      "scale": [
+        0.8360635943773962,
+        0.8360635943773962,
+        0.8360635943773962
+      ]
+    },
+    {
+      "node": "BankWillow20",
+      "assetId": "bank-tree",
+      "position": [
+        37.88091838864048,
+        0.0,
+        44.90906643343602
+      ],
+      "yawDegrees": 23.020870430518194,
+      "scale": [
+        1.1372421018172536,
+        1.1372421018172536,
+        1.1372421018172536
+      ]
+    },
+    {
+      "node": "BankWillow21",
+      "assetId": "bank-tree",
+      "position": [
+        -37.88461380112792,
+        0.0,
+        -39.6471854335527
+      ],
+      "yawDegrees": 2.803520882841477,
+      "scale": [
+        0.8374825958101728,
+        0.8374825958101728,
+        0.8374825958101728
+      ]
+    },
+    {
+      "node": "BankWillow22",
+      "assetId": "bank-tree",
+      "position": [
+        39.78234483495379,
+        0.0,
+        -34.80485365973975
+      ],
+      "yawDegrees": 238.99331445895103,
+      "scale": [
+        0.7960481850294214,
+        0.7960481850294214,
+        0.7960481850294214
+      ]
+    },
+    {
+      "node": "BankWillow23",
+      "assetId": "bank-tree",
+      "position": [
+        -44.923839877779336,
+        0.0,
+        21.42475640498874
+      ],
+      "yawDegrees": 18.077862132718376,
+      "scale": [
+        1.1889995682449086,
+        1.1889995682449086,
+        1.1889995682449086
+      ]
+    },
+    {
+      "node": "BankWillow24",
+      "assetId": "bank-tree",
+      "position": [
+        5.351787412993453,
+        0.0,
+        41.875085092786605
+      ],
+      "yawDegrees": 241.38454185828638,
+      "scale": [
+        0.8417118906001868,
+        0.8417118906001868,
+        0.8417118906001868
+      ]
+    },
+    {
+      "node": "BankWillow25",
+      "assetId": "bank-tree",
+      "position": [
+        -7.263769804624857,
+        0.0,
+        -46.715058270756316
+      ],
+      "yawDegrees": 139.68947204393513,
+      "scale": [
+        1.2011763685606605,
+        1.2011763685606605,
+        1.2011763685606605
+      ]
+    },
+    {
+      "node": "BankWillow26",
+      "assetId": "bank-tree",
+      "position": [
+        44.61437231862012,
+        0.0,
+        6.786214459898488
+      ],
+      "yawDegrees": 85.96011589352189,
+      "scale": [
+        1.0940144539782506,
+        1.0940144539782506,
+        1.0940144539782506
+      ]
+    },
+    {
+      "node": "BankWillow27",
+      "assetId": "bank-tree",
+      "position": [
+        -41.093559357120675,
+        0.0,
+        38.193513117818426
+      ],
+      "yawDegrees": 243.7221610910182,
+      "scale": [
+        1.126899392577387,
+        1.126899392577387,
+        1.126899392577387
+      ]
+    },
+    {
+      "node": "BankWillow28",
+      "assetId": "bank-tree",
+      "position": [
+        -21.50026497074002,
+        0.0,
+        42.05311242709183
+      ],
+      "yawDegrees": 275.5123365545677,
+      "scale": [
+        0.8680198414149013,
+        0.8680198414149013,
+        0.8680198414149013
+      ]
+    },
+    {
+      "node": "BankWillow29",
+      "assetId": "bank-tree",
+      "position": [
+        -1.8644787563529945,
+        0.0,
+        -46.81100038073372
+      ],
+      "yawDegrees": 344.4568221420378,
+      "scale": [
+        1.1251919755176414,
+        1.1251919755176414,
+        1.1251919755176414
+      ]
+    },
+    {
+      "node": "BankWillow30",
+      "assetId": "bank-tree",
+      "position": [
+        40.708497965519804,
+        0.0,
+        -1.5936605482633794
+      ],
+      "yawDegrees": 96.40774527279436,
+      "scale": [
+        1.120085836713574,
+        1.120085836713574,
+        1.120085836713574
+      ]
+    },
+    {
+      "node": "BankWillow31",
+      "assetId": "bank-tree",
+      "position": [
+        -40.590155242101034,
+        0.0,
+        -37.65572792175776
+      ],
+      "yawDegrees": 88.76000157871938,
+      "scale": [
+        1.0887758890686126,
+        1.0887758890686126,
+        1.0887758890686126
+      ]
+    },
+    {
+      "node": "BankWillow32",
+      "assetId": "bank-tree",
+      "position": [
+        -27.36006499175187,
+        0.0,
+        42.00103001861109
+      ],
+      "yawDegrees": 9.694089979751809,
+      "scale": [
+        0.9892921626143719,
+        0.9892921626143719,
+        0.9892921626143719
+      ]
+    },
+    {
+      "node": "BankWillow33",
+      "assetId": "bank-tree",
+      "position": [
+        3.605289625434807,
+        0.0,
+        -41.34920590691167
+      ],
+      "yawDegrees": 303.7915179468408,
+      "scale": [
+        0.7790571177032827,
+        0.7790571177032827,
+        0.7790571177032827
+      ]
+    },
+    {
+      "node": "BankWillow34",
+      "assetId": "bank-tree",
+      "position": [
+        40.586920301954784,
+        0.0,
+        -27.95185673589232
+      ],
+      "yawDegrees": 146.2173621985139,
+      "scale": [
+        1.1348241934403507,
+        1.1348241934403507,
+        1.1348241934403507
+      ]
+    },
+    {
+      "node": "BankWillow35",
+      "assetId": "bank-tree",
+      "position": [
+        -43.3473414408639,
+        0.0,
+        7.411960415843133
+      ],
+      "yawDegrees": 133.24344247598845,
+      "scale": [
+        1.1760817110598962,
+        1.1760817110598962,
+        1.1760817110598962
+      ]
+    },
+    {
+      "node": "BankWillow36",
+      "assetId": "bank-tree",
+      "position": [
+        16.133312705761433,
+        0.0,
+        40.39303047277423
+      ],
+      "yawDegrees": 308.4003531468171,
+      "scale": [
+        0.9148851663962664,
+        0.9148851663962664,
+        0.9148851663962664
+      ]
+    },
+    {
+      "node": "BankWillow37",
+      "assetId": "bank-tree",
+      "position": [
+        -15.203685493675916,
+        0.0,
+        -42.84322825955285
+      ],
+      "yawDegrees": 334.9752380571578,
+      "scale": [
+        1.066814314838365,
+        1.066814314838365,
+        1.066814314838365
+      ]
+    },
+    {
+      "node": "BankWillow38",
+      "assetId": "bank-tree",
+      "position": [
+        41.24985276931486,
+        0.0,
+        -41.64797458128308
+      ],
+      "yawDegrees": 303.1568882228188,
+      "scale": [
+        1.1514711243079674,
+        1.1514711243079674,
+        1.1514711243079674
+      ]
+    },
+    {
+      "node": "BankWillow39",
+      "assetId": "bank-tree",
+      "position": [
+        -46.564189186682356,
+        0.0,
+        33.96909335068692
+      ],
+      "yawDegrees": 146.00452506047904,
+      "scale": [
+        0.9197273430250278,
+        0.9197273430250278,
+        0.9197273430250278
+      ]
+    },
+    {
+      "node": "BankWillow40",
+      "assetId": "bank-tree",
+      "position": [
+        -7.043179782658115,
+        0.0,
+        45.92132499919283
+      ],
+      "yawDegrees": 131.20327336424967,
+      "scale": [
+        0.9891242325946168,
+        0.9891242325946168,
+        0.9891242325946168
+      ]
+    },
+    {
+      "node": "BankWillow41",
+      "assetId": "bank-tree",
+      "position": [
+        -23.524140938161487,
+        0.0,
+        -46.67498298844895
+      ],
+      "yawDegrees": 326.2544525601914,
+      "scale": [
+        0.9713738610169625,
+        0.9713738610169625,
+        0.9713738610169625
+      ]
+    },
+    {
+      "node": "BankWillow42",
+      "assetId": "bank-tree",
+      "position": [
+        40.811570671170266,
+        0.0,
+        -12.843652362553023
+      ],
+      "yawDegrees": 271.5082085856612,
+      "scale": [
+        0.9951885845564472,
+        0.9951885845564472,
+        0.9951885845564472
+      ]
+    },
+    {
+      "node": "BankWillow43",
+      "assetId": "bank-tree",
+      "position": [
+        -41.265556444254045,
+        0.0,
+        22.780507601239947
+      ],
+      "yawDegrees": 95.3277736844954,
+      "scale": [
+        1.274406902273367,
+        1.274406902273367,
+        1.274406902273367
+      ]
+    },
+    {
+      "node": "BankWillow44",
+      "assetId": "bank-tree",
+      "position": [
+        -10.236717349607218,
+        0.0,
+        40.762786899760926
+      ],
+      "yawDegrees": 171.32542936198328,
+      "scale": [
+        1.0075708636751668,
+        1.0075708636751668,
+        1.0075708636751668
+      ]
+    },
+    {
+      "node": "BankWillow45",
+      "assetId": "bank-tree",
+      "position": [
+        -36.447820298703036,
+        0.0,
+        -41.521222798906294
+      ],
+      "yawDegrees": 163.2596434863042,
+      "scale": [
+        1.154910405360981,
+        1.154910405360981,
+        1.154910405360981
+      ]
+    },
+    {
+      "node": "BankWillow46",
+      "assetId": "bank-tree",
+      "position": [
+        43.083776878364326,
+        0.0,
+        -39.974020994208786
+      ],
+      "yawDegrees": 36.03146552669355,
+      "scale": [
+        1.103850996432822,
+        1.103850996432822,
+        1.103850996432822
+      ]
+    },
+    {
+      "node": "BankWillow47",
+      "assetId": "bank-tree",
+      "position": [
+        -40.36701461325257,
+        0.0,
+        19.37827685149771
+      ],
+      "yawDegrees": 342.8552495419969,
+      "scale": [
+        1.2835908109218641,
+        1.2835908109218641,
+        1.2835908109218641
+      ]
+    },
+    {
+      "node": "BankWillow48",
+      "assetId": "bank-tree",
+      "position": [
+        -2.896146520717892,
+        0.0,
+        42.80128494411293
+      ],
+      "yawDegrees": 34.887932355106294,
+      "scale": [
+        0.9419700707968491,
+        0.9419700707968491,
+        0.9419700707968491
+      ]
+    },
+    {
+      "node": "BankWillow49",
+      "assetId": "bank-tree",
+      "position": [
+        -17.446599085401647,
+        0.0,
+        -45.57581422858474
+      ],
+      "yawDegrees": 151.53019722029268,
+      "scale": [
+        0.9132473463012709,
+        0.9132473463012709,
+        0.9132473463012709
+      ]
+    },
+    {
+      "node": "BankWillow50",
+      "assetId": "bank-tree",
+      "position": [
+        40.4997663020299,
+        0.0,
+        18.8593783851068
+      ],
+      "yawDegrees": 299.36283584679103,
+      "scale": [
+        0.8043159207544536,
+        0.8043159207544536,
+        0.8043159207544536
+      ]
+    },
+    {
+      "node": "BankWillow51",
+      "assetId": "bank-tree",
+      "position": [
+        -43.49364605276676,
+        0.0,
+        -40.855209132328554
+      ],
+      "yawDegrees": 236.87559648964194,
+      "scale": [
+        0.9824718253499742,
+        0.9824718253499742,
+        0.9824718253499742
+      ]
+    },
+    {
+      "node": "BankWillow52",
+      "assetId": "bank-tree",
+      "position": [
+        22.089809418009366,
+        0.0,
+        39.617308671907
+      ],
+      "yawDegrees": 303.542999901696,
+      "scale": [
+        1.2353605727915784,
+        1.2353605727915784,
+        1.2353605727915784
+      ]
+    },
+    {
+      "node": "BankWillow53",
+      "assetId": "bank-tree",
+      "position": [
+        -13.467319787155475,
+        0.0,
+        -46.34608662032173
+      ],
+      "yawDegrees": 146.80521906558084,
+      "scale": [
+        0.768029917970081,
+        0.768029917970081,
+        0.768029917970081
+      ]
+    },
+    {
+      "node": "BankWillow54",
+      "assetId": "bank-tree",
+      "position": [
+        41.262394817580045,
+        0.0,
+        27.707782869204237
+      ],
+      "yawDegrees": 185.07269324696094,
+      "scale": [
+        0.964788681240363,
+        0.964788681240363,
+        0.964788681240363
+      ]
+    },
+    {
+      "node": "BankWillow55",
+      "assetId": "bank-tree",
+      "position": [
+        -40.47087706410323,
+        0.0,
+        0.060386830389539625
+      ],
+      "yawDegrees": 217.49969126332897,
+      "scale": [
+        1.0196003857099538,
+        1.0196003857099538,
+        1.0196003857099538
+      ]
+    },
+    {
+      "node": "BankWillow56",
+      "assetId": "bank-tree",
+      "position": [
+        37.82277451869591,
+        0.0,
+        43.94567555301761
+      ],
+      "yawDegrees": 9.748627241702291,
+      "scale": [
+        1.2108852988053984,
+        1.2108852988053984,
+        1.2108852988053984
+      ]
+    },
+    {
+      "node": "BankWillow57",
+      "assetId": "bank-tree",
+      "position": [
+        -20.91128341376107,
+        0.0,
+        -44.32629617592572
+      ],
+      "yawDegrees": 131.5820352214736,
+      "scale": [
+        1.029107664427123,
+        1.029107664427123,
+        1.029107664427123
+      ]
+    },
+    {
+      "node": "BankWillow58",
+      "assetId": "bank-tree",
+      "position": [
+        46.75878533282973,
+        0.0,
+        -13.141915014998688
+      ],
+      "yawDegrees": 67.32340816512294,
+      "scale": [
+        1.1367148669155416,
+        1.1367148669155416,
+        1.1367148669155416
+      ]
+    },
+    {
+      "node": "BankWillow59",
+      "assetId": "bank-tree",
+      "position": [
+        -40.893156457496474,
+        0.0,
+        39.630574439313406
+      ],
+      "yawDegrees": 94.75987757803328,
+      "scale": [
+        1.1559387944431028,
+        1.1559387944431028,
+        1.1559387944431028
+      ]
+    },
+    {
+      "node": "BankWillow60",
+      "assetId": "bank-tree",
+      "position": [
+        -34.101163624534195,
+        0.0,
+        45.90519429791446
+      ],
+      "yawDegrees": 351.0695115471812,
+      "scale": [
+        0.8902546003934704,
+        0.8902546003934704,
+        0.8902546003934704
+      ]
+    },
+    {
+      "node": "BankWillow61",
+      "assetId": "bank-tree",
+      "position": [
+        -0.7166408617953763,
+        0.0,
+        -45.51988999196122
+      ],
+      "yawDegrees": 31.30216261417847,
+      "scale": [
+        0.7900637654181958,
+        0.7900637654181958,
+        0.7900637654181958
+      ]
+    },
+    {
+      "node": "BankWillow62",
+      "assetId": "bank-tree",
+      "position": [
+        46.51670843545228,
+        0.0,
+        -39.43714036366825
+      ],
+      "yawDegrees": 280.5269004348123,
+      "scale": [
+        0.9638590483145251,
+        0.9638590483145251,
+        0.9638590483145251
+      ]
+    },
+    {
+      "node": "BankWillow63",
+      "assetId": "bank-tree",
+      "position": [
+        -41.334224849777115,
+        0.0,
+        -13.639379508384721
+      ],
+      "yawDegrees": 227.13604829265017,
+      "scale": [
+        0.7519485321675895,
+        0.7519485321675895,
+        0.7519485321675895
+      ]
+    },
+    {
+      "node": "BankWillow64",
+      "assetId": "bank-tree",
+      "position": [
+        -11.63373578171462,
+        0.0,
+        43.786290798131944
+      ],
+      "yawDegrees": 104.21557594881432,
+      "scale": [
+        0.967081796127224,
+        0.967081796127224,
+        0.967081796127224
+      ]
+    },
+    {
+      "node": "BankWillow65",
+      "assetId": "bank-tree",
+      "position": [
+        -39.124665713928536,
+        0.0,
+        -44.24974785561231
+      ],
+      "yawDegrees": 202.068028131273,
+      "scale": [
+        0.7974243433265414,
+        0.7974243433265414,
+        0.7974243433265414
+      ]
+    },
+    {
+      "node": "BankWillow66",
+      "assetId": "bank-tree",
+      "position": [
+        41.328620889201645,
+        0.0,
+        28.878174617058477
+      ],
+      "yawDegrees": 265.6123994369868,
+      "scale": [
+        1.2373186756512435,
+        1.2373186756512435,
+        1.2373186756512435
+      ]
+    },
+    {
+      "node": "BankWillow67",
+      "assetId": "bank-tree",
+      "position": [
+        -43.47628706247929,
+        0.0,
+        -13.403260079582239
+      ],
+      "yawDegrees": 358.1593988451488,
+      "scale": [
+        1.0078290523314397,
+        1.0078290523314397,
+        1.0078290523314397
+      ]
+    },
+    {
+      "node": "BankWillow68",
+      "assetId": "bank-tree",
+      "position": [
+        -29.52392659842058,
+        0.0,
+        43.23188448480482
+      ],
+      "yawDegrees": 101.12060670267044,
+      "scale": [
+        1.1462457954181802,
+        1.1462457954181802,
+        1.1462457954181802
+      ]
+    },
+    {
+      "node": "BankWillow69",
+      "assetId": "bank-tree",
+      "position": [
+        -21.184688147730576,
+        0.0,
+        -40.99800850223816
+      ],
+      "yawDegrees": 253.5330784976577,
+      "scale": [
+        1.217787451039582,
+        1.217787451039582,
+        1.217787451039582
+      ]
+    },
+    {
+      "node": "BankWillow70",
+      "assetId": "bank-tree",
+      "position": [
+        42.64430994924853,
+        0.0,
+        2.8911163921734158
+      ],
+      "yawDegrees": 40.58414445023682,
+      "scale": [
+        0.8066663822499568,
+        0.8066663822499568,
+        0.8066663822499568
+      ]
+    },
+    {
+      "node": "BankWillow71",
+      "assetId": "bank-tree",
+      "position": [
+        -40.77683892532065,
+        0.0,
+        -14.638062191700186
+      ],
+      "yawDegrees": 339.02091390616897,
+      "scale": [
+        0.9248690851013673,
+        0.9248690851013673,
+        0.9248690851013673
+      ]
+    }
+  ],
+  "glb": {
+    "file": "arena.glb",
+    "rootNode": "QingxiTeaWharf",
+    "rootTransform": "identity",
+    "coordinateUnits": "meters"
+  }
+}

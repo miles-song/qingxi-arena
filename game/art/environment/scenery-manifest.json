@@ -1,0 +1,222 @@
+{
+  "village": {
+    "bytes": 5444376,
+    "sha256": "c1328481b90dfc7c0335402720c80954e8f7fb196b5ddef5f86a456c658d0dc0",
+    "uniqueMeshes": 9,
+    "meshes": [
+      {
+        "name": "JoineryAndHinges",
+        "instances": 1,
+        "triangles": 2722,
+        "instancedTriangles": 2722
+      },
+      {
+        "name": "LidLeatherAndBrass",
+        "instances": 1,
+        "triangles": 696,
+        "instancedTriangles": 696
+      },
+      {
+        "name": "TeaMerchant",
+        "instances": 10,
+        "triangles": 11304,
+        "instancedTriangles": 113040
+      },
+      {
+        "name": "TeaInn",
+        "instances": 8,
+        "triangles": 10580,
+        "instancedTriangles": 84640
+      },
+      {
+        "name": "GuildHallnorth",
+        "instances": 1,
+        "triangles": 16394,
+        "instancedTriangles": 16394
+      },
+      {
+        "name": "LacqueredTeaLantern",
+        "instances": 6,
+        "triangles": 428,
+        "instancedTriangles": 2568
+      },
+      {
+        "name": "WatersideWall",
+        "instances": 32,
+        "triangles": 5560,
+        "instancedTriangles": 177920
+      },
+      {
+        "name": "CamphorCrown",
+        "instances": 48,
+        "triangles": 7178,
+        "instancedTriangles": 344544
+      },
+      {
+        "name": "GuildHallsouth",
+        "instances": 1,
+        "triangles": 16394,
+        "instancedTriangles": 16394
+      }
+    ],
+    "instancedTriangles": 758918
+  },
+  "walls": {
+    "bytes": 1436956,
+    "sha256": "37e8479eb17eed82526252037e8c6853c2db67c22b8cf1fd050324326ffe491a",
+    "uniqueMeshes": 5,
+    "meshes": [
+      {
+        "name": "WallLaneSpine",
+        "instances": 1,
+        "triangles": 5508,
+        "instancedTriangles": 5508
+      },
+      {
+        "name": "WallLaneWing",
+        "instances": 1,
+        "triangles": 3852,
+        "instancedTriangles": 3852
+      },
+      {
+        "name": "WallInnerSpine",
+        "instances": 1,
+        "triangles": 6108,
+        "instancedTriangles": 6108
+      },
+      {
+        "name": "WallSpawnScreen",
+        "instances": 1,
+        "triangles": 2308,
+        "instancedTriangles": 2308
+      },
+      {
+        "name": "WallQuayParapet",
+        "instances": 1,
+        "triangles": 1824,
+        "instancedTriangles": 1824
+      }
+    ],
+    "instancedTriangles": 19600
+  },
+  "teaStall": {
+    "bytes": 219380,
+    "sha256": "5f8e78b96a3a761d28f9b13c3d69243596e9cd9462fdc400c1f3dc00c7f4a9ef",
+    "uniqueMeshes": 1,
+    "meshes": [
+      {
+        "name": "TeaStallJoinery",
+        "instances": 1,
+        "triangles": 3760,
+        "instancedTriangles": 3760
+      }
+    ],
+    "instancedTriangles": 3760
+  },
+  "wallTemplates": [
+    {
+      "name": "WallLaneSpine",
+      "sourceSize": [
+        1.35,
+        2.1,
+        7.4
+      ],
+      "bounds": {
+        "min": [
+          -0.5,
+          0,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          1,
+          0.5
+        ]
+      }
+    },
+    {
+      "name": "WallLaneWing",
+      "sourceSize": [
+        4.9,
+        2.1,
+        1.3
+      ],
+      "bounds": {
+        "min": [
+          -0.5,
+          0,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          1,
+          0.5
+        ]
+      }
+    },
+    {
+      "name": "WallInnerSpine",
+      "sourceSize": [
+        1.35,
+        1.86,
+        9.6
+      ],
+      "bounds": {
+        "min": [
+          -0.5,
+          0,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          1,
+          0.5
+        ]
+      }
+    },
+    {
+      "name": "WallSpawnScreen",
+      "sourceSize": [
+        3,
+        1.9,
+        1.25
+      ],
+      "bounds": {
+        "min": [
+          -0.5,
+          0,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          1,
+          0.5
+        ]
+      }
+    },
+    {
+      "name": "WallQuayParapet",
+      "sourceSize": [
+        1.15,
+        1.1,
+        3.4
+      ],
+      "bounds": {
+        "min": [
+          -0.5,
+          0,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          1,
+          0.5
+        ]
+      }
+    }
+  ],
+  "treeDraws": 4,
+  "treeInstances": 48,
+  "treeTexture": "embedded 512px atlas, no transparent cards",
+  "wallPlacement": "Scale unit template to existing local geometry size and translate to bbox center/base."
+}

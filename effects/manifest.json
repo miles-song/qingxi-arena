@@ -1,0 +1,2411 @@
+{
+  "version": 1,
+  "fps": 60,
+  "units": "metre",
+  "forward": "+Z",
+  "up": "+Y",
+  "assets": {
+    "fist-hit": {
+      "name": "拳风",
+      "kind": "impact",
+      "url": "models/fist-hit.glb"
+    },
+    "serious-shock": {
+      "name": "认真拳冲击环",
+      "kind": "impact",
+      "url": "models/serious-shock.glb"
+    },
+    "charge-streak": {
+      "name": "冲刺气流",
+      "kind": "ongoing",
+      "url": "models/charge-streak.glb"
+    },
+    "dust": {
+      "name": "踏地尘屑",
+      "kind": "impact",
+      "url": "models/dust.glb"
+    },
+    "palm-bolt": {
+      "name": "掌炮短脉冲",
+      "kind": "projectile",
+      "url": "models/palm-bolt.glb"
+    },
+    "heat-bolt": {
+      "name": "排热弹",
+      "kind": "projectile",
+      "url": "models/heat-bolt.glb"
+    },
+    "jet": {
+      "name": "短喷焰",
+      "kind": "ongoing",
+      "url": "models/jet.glb"
+    },
+    "beam": {
+      "name": "焚烧光束",
+      "kind": "ongoing",
+      "url": "models/beam.glb"
+    },
+    "muzzle": {
+      "name": "掌炮火花",
+      "kind": "impact",
+      "url": "models/muzzle.glb"
+    },
+    "bottle": {
+      "name": "紫酒瓶",
+      "kind": "projectile",
+      "url": "models/bottle.glb"
+    },
+    "pool": {
+      "name": "紫酒滩",
+      "kind": "ongoing",
+      "url": "models/pool.glb"
+    },
+    "spill": {
+      "name": "酒液飞溅",
+      "kind": "impact",
+      "url": "models/spill.glb"
+    },
+    "pool-tick": {
+      "name": "酒滩脉冲",
+      "kind": "impact",
+      "url": "models/pool-tick.glb"
+    },
+    "cask": {
+      "name": "橡木酒桶",
+      "kind": "projectile",
+      "url": "models/cask.glb"
+    },
+    "cask-break": {
+      "name": "酒桶裂片",
+      "kind": "impact",
+      "url": "models/cask-break.glb"
+    },
+    "seed": {
+      "name": "弹豆",
+      "kind": "projectile",
+      "url": "models/seed.glb"
+    },
+    "remedy": {
+      "name": "回春芽豆",
+      "kind": "projectile",
+      "url": "models/remedy.glb"
+    },
+    "bell": {
+      "name": "问路铜铃",
+      "kind": "equipment",
+      "url": "models/bell.glb"
+    },
+    "reveal": {
+      "name": "侦察声环",
+      "kind": "ongoing",
+      "url": "models/reveal.glb"
+    },
+    "heal": {
+      "name": "回春叶光",
+      "kind": "impact",
+      "url": "models/heal.glb"
+    },
+    "sprout": {
+      "name": "新苗",
+      "kind": "ongoing",
+      "url": "models/sprout.glb"
+    },
+    "garden": {
+      "name": "开花豆架",
+      "kind": "ongoing",
+      "url": "models/garden.glb"
+    }
+  },
+  "heroes": {
+    "saitama": {
+      "Idle": {
+        "name": "待机",
+        "authoredEnd": 96,
+        "durationFrames": 96,
+        "markers": [],
+        "cues": []
+      },
+      "Walk": {
+        "name": "行走",
+        "authoredEnd": 60,
+        "durationFrames": 60,
+        "markers": [],
+        "cues": []
+      },
+      "Run": {
+        "name": "奔跑",
+        "authoredEnd": 38,
+        "durationFrames": 38,
+        "markers": [],
+        "cues": []
+      },
+      "StrafeL": {
+        "name": "向左横移",
+        "authoredEnd": 30,
+        "durationFrames": 30,
+        "markers": [],
+        "cues": []
+      },
+      "StrafeR": {
+        "name": "向右横移",
+        "authoredEnd": 30,
+        "durationFrames": 30,
+        "markers": [],
+        "cues": []
+      },
+      "Backpedal": {
+        "name": "后撤步",
+        "authoredEnd": 44,
+        "durationFrames": 44,
+        "markers": [],
+        "cues": []
+      },
+      "Jump": {
+        "name": "起跳与落地",
+        "authoredEnd": 44,
+        "durationFrames": 54,
+        "markers": [
+          {
+            "frame": 12,
+            "label": "脚尖蹬离",
+            "name": "takeoff",
+            "cues": [
+              "takeoff-12-0"
+            ]
+          },
+          {
+            "frame": 24,
+            "label": "收腿腾空",
+            "name": "apex",
+            "cues": [],
+            "state": "airborne-apex"
+          },
+          {
+            "frame": 31,
+            "label": "下落展腿",
+            "name": "fall",
+            "cues": [],
+            "state": "falling"
+          },
+          {
+            "frame": 37,
+            "label": "脚掌接触",
+            "name": "land",
+            "cues": [
+              "land-37-0"
+            ]
+          },
+          {
+            "frame": 44,
+            "label": "迅速恢复",
+            "name": "recover",
+            "cues": [],
+            "state": "action-ready"
+          }
+        ],
+        "cues": [
+          {
+            "id": "takeoff-12-0",
+            "asset": "dust",
+            "start": 12,
+            "end": 29,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 12,
+            "motion": "burst",
+            "scale": 0.75,
+            "ground": true
+          },
+          {
+            "id": "land-37-0",
+            "asset": "dust",
+            "start": 37,
+            "end": 54,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 37,
+            "motion": "burst",
+            "scale": 1,
+            "ground": true
+          }
+        ]
+      },
+      "Hit": {
+        "name": "受击",
+        "authoredEnd": 20,
+        "durationFrames": 20,
+        "markers": [],
+        "cues": []
+      },
+      "Down": {
+        "name": "倒地",
+        "authoredEnd": 48,
+        "durationFrames": 48,
+        "markers": [],
+        "cues": []
+      },
+      "PunchFlurry": {
+        "name": "连续普通拳",
+        "authoredEnd": 44,
+        "durationFrames": 44,
+        "markers": [
+          {
+            "frame": 14,
+            "label": "右拳",
+            "name": "hit",
+            "socket": "grip.R",
+            "cues": [
+              "hit-14-0"
+            ]
+          },
+          {
+            "frame": 28,
+            "label": "左拳",
+            "name": "hit",
+            "socket": "grip.L",
+            "cues": [
+              "hit-28-0"
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "id": "hit-14-0",
+            "asset": "fist-hit",
+            "start": 14,
+            "end": 27,
+            "space": "world",
+            "socket": "grip.R",
+            "anchor": 14,
+            "motion": "burst",
+            "offset": [
+              0,
+              0,
+              0.1
+            ]
+          },
+          {
+            "id": "hit-28-0",
+            "asset": "fist-hit",
+            "start": 28,
+            "end": 41,
+            "space": "world",
+            "socket": "grip.L",
+            "anchor": 28,
+            "motion": "burst",
+            "offset": [
+              0,
+              0,
+              0.1
+            ]
+          }
+        ]
+      },
+      "Charge": {
+        "name": "特卖冲刺",
+        "authoredEnd": 114,
+        "durationFrames": 114,
+        "markers": [
+          {
+            "frame": 30,
+            "label": "锁向起跑",
+            "name": "travel_start",
+            "socket": "feet",
+            "cues": [
+              "travel_start-30-0",
+              "travel_start-30-1",
+              "travel_start-30-2",
+              "travel_start-30-3",
+              "travel_start-30-4",
+              "travel_start-30-5",
+              "travel_start-30-6"
+            ]
+          },
+          {
+            "frame": 84,
+            "label": "落跟制动",
+            "name": "travel_end",
+            "socket": "feet",
+            "cues": [
+              "travel_end-84-0"
+            ]
+          },
+          {
+            "frame": 114,
+            "label": "可行动",
+            "name": "recover",
+            "cues": [],
+            "state": "action-ready"
+          }
+        ],
+        "cues": [
+          {
+            "id": "travel_start-30-0",
+            "asset": "charge-streak",
+            "start": 30,
+            "end": 84,
+            "space": "attached",
+            "socket": "feet",
+            "anchor": 30,
+            "motion": "glow"
+          },
+          {
+            "id": "travel_start-30-1",
+            "asset": "dust",
+            "start": 30,
+            "end": 48,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 30,
+            "motion": "burst",
+            "ground": true,
+            "scale": 0.65
+          },
+          {
+            "id": "travel_start-30-2",
+            "asset": "dust",
+            "start": 39,
+            "end": 57,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 39,
+            "motion": "burst",
+            "ground": true,
+            "scale": 0.65
+          },
+          {
+            "id": "travel_start-30-3",
+            "asset": "dust",
+            "start": 48,
+            "end": 66,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 48,
+            "motion": "burst",
+            "ground": true,
+            "scale": 0.65
+          },
+          {
+            "id": "travel_start-30-4",
+            "asset": "dust",
+            "start": 57,
+            "end": 75,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 57,
+            "motion": "burst",
+            "ground": true,
+            "scale": 0.65
+          },
+          {
+            "id": "travel_start-30-5",
+            "asset": "dust",
+            "start": 66,
+            "end": 84,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 66,
+            "motion": "burst",
+            "ground": true,
+            "scale": 0.65
+          },
+          {
+            "id": "travel_start-30-6",
+            "asset": "dust",
+            "start": 75,
+            "end": 93,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 75,
+            "motion": "burst",
+            "ground": true,
+            "scale": 0.65
+          },
+          {
+            "id": "travel_end-84-0",
+            "asset": "dust",
+            "start": 84,
+            "end": 101,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 84,
+            "motion": "burst",
+            "scale": 1,
+            "ground": true
+          }
+        ]
+      },
+      "Guard": {
+        "name": "站我后面",
+        "authoredEnd": 115,
+        "durationFrames": 115,
+        "markers": [
+          {
+            "frame": 10,
+            "label": "交臂",
+            "name": "block_on",
+            "cues": [],
+            "state": "guarding"
+          },
+          {
+            "frame": 100,
+            "label": "撤防",
+            "name": "block_off",
+            "cues": [],
+            "state": "guard-ended"
+          }
+        ],
+        "cues": []
+      },
+      "SeriousPunch": {
+        "name": "认真一拳",
+        "authoredEnd": 75,
+        "durationFrames": 75,
+        "markers": [
+          {
+            "frame": 39,
+            "label": "命中",
+            "name": "heavy_hit",
+            "socket": "grip.R",
+            "cues": [
+              "heavy_hit-39-0"
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "id": "heavy_hit-39-0",
+            "asset": "serious-shock",
+            "start": 39,
+            "end": 64,
+            "space": "world",
+            "socket": "grip.R",
+            "anchor": 39,
+            "motion": "burst",
+            "offset": [
+              0,
+              0,
+              0.1
+            ]
+          }
+        ]
+      }
+    },
+    "genos": {
+      "Idle": {
+        "name": "待机",
+        "authoredEnd": 96,
+        "durationFrames": 96,
+        "markers": [],
+        "cues": []
+      },
+      "Walk": {
+        "name": "行走",
+        "authoredEnd": 60,
+        "durationFrames": 60,
+        "markers": [],
+        "cues": []
+      },
+      "Run": {
+        "name": "奔跑",
+        "authoredEnd": 34,
+        "durationFrames": 34,
+        "markers": [],
+        "cues": []
+      },
+      "StrafeL": {
+        "name": "向左横移",
+        "authoredEnd": 30,
+        "durationFrames": 30,
+        "markers": [],
+        "cues": []
+      },
+      "StrafeR": {
+        "name": "向右横移",
+        "authoredEnd": 30,
+        "durationFrames": 30,
+        "markers": [],
+        "cues": []
+      },
+      "Backpedal": {
+        "name": "后撤步",
+        "authoredEnd": 44,
+        "durationFrames": 44,
+        "markers": [],
+        "cues": []
+      },
+      "Jump": {
+        "name": "起跳与落地",
+        "authoredEnd": 44,
+        "durationFrames": 54,
+        "markers": [
+          {
+            "frame": 12,
+            "label": "脚尖蹬离",
+            "name": "takeoff",
+            "cues": [
+              "takeoff-12-0"
+            ]
+          },
+          {
+            "frame": 24,
+            "label": "收腿腾空",
+            "name": "apex",
+            "cues": [],
+            "state": "airborne-apex"
+          },
+          {
+            "frame": 31,
+            "label": "下落展腿",
+            "name": "fall",
+            "cues": [],
+            "state": "falling"
+          },
+          {
+            "frame": 37,
+            "label": "脚掌接触",
+            "name": "land",
+            "cues": [
+              "land-37-0"
+            ]
+          },
+          {
+            "frame": 44,
+            "label": "迅速恢复",
+            "name": "recover",
+            "cues": [],
+            "state": "action-ready"
+          }
+        ],
+        "cues": [
+          {
+            "id": "takeoff-12-0",
+            "asset": "dust",
+            "start": 12,
+            "end": 29,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 12,
+            "motion": "burst",
+            "scale": 0.75,
+            "ground": true
+          },
+          {
+            "id": "land-37-0",
+            "asset": "dust",
+            "start": 37,
+            "end": 54,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 37,
+            "motion": "burst",
+            "scale": 1,
+            "ground": true
+          }
+        ]
+      },
+      "Hit": {
+        "name": "受击",
+        "authoredEnd": 20,
+        "durationFrames": 20,
+        "markers": [],
+        "cues": []
+      },
+      "Down": {
+        "name": "倒地",
+        "authoredEnd": 48,
+        "durationFrames": 48,
+        "markers": [],
+        "cues": []
+      },
+      "PalmFire": {
+        "name": "掌心五连炮",
+        "authoredEnd": 42,
+        "durationFrames": 42,
+        "markers": [
+          {
+            "frame": 6,
+            "label": "右掌瞬发",
+            "name": "fire",
+            "socket": "palm.R",
+            "origin": [
+              -0.2509501427207808,
+              1.4480941290248555,
+              0.5445361870387433
+            ],
+            "cues": [
+              "fire-6-0",
+              "fire-6-1"
+            ]
+          },
+          {
+            "frame": 12,
+            "label": "左掌瞬发",
+            "name": "fire",
+            "socket": "palm.L",
+            "origin": [
+              0.35750990537690086,
+              1.4279674195208416,
+              0.5036484369614415
+            ],
+            "cues": [
+              "fire-12-0",
+              "fire-12-1"
+            ]
+          },
+          {
+            "frame": 18,
+            "label": "右掌瞬发",
+            "name": "fire",
+            "socket": "palm.R",
+            "origin": [
+              -0.25095014305222485,
+              1.448094132505376,
+              0.5445361870232481
+            ],
+            "cues": [
+              "fire-18-0",
+              "fire-18-1"
+            ]
+          },
+          {
+            "frame": 24,
+            "label": "左掌瞬发",
+            "name": "fire",
+            "socket": "palm.L",
+            "origin": [
+              0.3575099022685446,
+              1.4279673409289504,
+              0.5036483925713768
+            ],
+            "cues": [
+              "fire-24-0",
+              "fire-24-1"
+            ]
+          },
+          {
+            "frame": 30,
+            "label": "右掌瞬发",
+            "name": "fire",
+            "socket": "palm.R",
+            "origin": [
+              -0.25095014305222485,
+              1.448094132505376,
+              0.5445361870232481
+            ],
+            "cues": [
+              "fire-30-0",
+              "fire-30-1"
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "id": "fire-6-0",
+            "asset": "palm-bolt",
+            "start": 6,
+            "end": 9,
+            "space": "attached",
+            "socket": "palm.R",
+            "anchor": 6,
+            "motion": "hold",
+            "scale": 1.85
+          },
+          {
+            "id": "fire-6-1",
+            "asset": "muzzle",
+            "start": 6,
+            "end": 12,
+            "space": "attached",
+            "socket": "palm.R",
+            "anchor": 6,
+            "motion": "burst",
+            "scale": 0.48
+          },
+          {
+            "id": "fire-12-0",
+            "asset": "palm-bolt",
+            "start": 12,
+            "end": 15,
+            "space": "attached",
+            "socket": "palm.L",
+            "anchor": 12,
+            "motion": "hold",
+            "scale": 1.85
+          },
+          {
+            "id": "fire-12-1",
+            "asset": "muzzle",
+            "start": 12,
+            "end": 18,
+            "space": "attached",
+            "socket": "palm.L",
+            "anchor": 12,
+            "motion": "burst",
+            "scale": 0.48
+          },
+          {
+            "id": "fire-18-0",
+            "asset": "palm-bolt",
+            "start": 18,
+            "end": 21,
+            "space": "attached",
+            "socket": "palm.R",
+            "anchor": 18,
+            "motion": "hold",
+            "scale": 1.85
+          },
+          {
+            "id": "fire-18-1",
+            "asset": "muzzle",
+            "start": 18,
+            "end": 24,
+            "space": "attached",
+            "socket": "palm.R",
+            "anchor": 18,
+            "motion": "burst",
+            "scale": 0.48
+          },
+          {
+            "id": "fire-24-0",
+            "asset": "palm-bolt",
+            "start": 24,
+            "end": 27,
+            "space": "attached",
+            "socket": "palm.L",
+            "anchor": 24,
+            "motion": "hold",
+            "scale": 1.85
+          },
+          {
+            "id": "fire-24-1",
+            "asset": "muzzle",
+            "start": 24,
+            "end": 30,
+            "space": "attached",
+            "socket": "palm.L",
+            "anchor": 24,
+            "motion": "burst",
+            "scale": 0.48
+          },
+          {
+            "id": "fire-30-0",
+            "asset": "palm-bolt",
+            "start": 30,
+            "end": 33,
+            "space": "attached",
+            "socket": "palm.R",
+            "anchor": 30,
+            "motion": "hold",
+            "scale": 1.85
+          },
+          {
+            "id": "fire-30-1",
+            "asset": "muzzle",
+            "start": 30,
+            "end": 36,
+            "space": "attached",
+            "socket": "palm.R",
+            "anchor": 30,
+            "motion": "burst",
+            "scale": 0.48
+          }
+        ],
+        "recoveryFrame": 32
+      },
+      "JetLeft": {
+        "name": "左侧短喷",
+        "authoredEnd": 20,
+        "durationFrames": 27,
+        "markers": [
+          {
+            "frame": 0,
+            "label": "点火",
+            "name": "jet_start",
+            "socket": "feet",
+            "cues": [
+              "jet_start-0-0",
+              "jet_start-0-1"
+            ]
+          },
+          {
+            "frame": 10,
+            "label": "落脚",
+            "name": "jet_end",
+            "socket": "feet",
+            "cues": [
+              "jet_end-10-0"
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "id": "jet_start-0-0",
+            "asset": "jet",
+            "start": 0,
+            "end": 10,
+            "space": "attached",
+            "socket": "Foot.L",
+            "anchor": 0,
+            "motion": "glow",
+            "yaw": 90,
+            "offset": [
+              0,
+              -0.01,
+              0
+            ]
+          },
+          {
+            "id": "jet_start-0-1",
+            "asset": "jet",
+            "start": 0,
+            "end": 10,
+            "space": "attached",
+            "socket": "Foot.R",
+            "anchor": 0,
+            "motion": "glow",
+            "yaw": 90,
+            "offset": [
+              0,
+              -0.01,
+              0
+            ]
+          },
+          {
+            "id": "jet_end-10-0",
+            "asset": "dust",
+            "start": 10,
+            "end": 27,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 10,
+            "motion": "burst",
+            "scale": 0.75,
+            "ground": true
+          }
+        ]
+      },
+      "JetRight": {
+        "name": "右侧短喷",
+        "authoredEnd": 20,
+        "durationFrames": 27,
+        "markers": [
+          {
+            "frame": 0,
+            "label": "点火",
+            "name": "jet_start",
+            "socket": "feet",
+            "cues": [
+              "jet_start-0-0",
+              "jet_start-0-1"
+            ]
+          },
+          {
+            "frame": 10,
+            "label": "落脚",
+            "name": "jet_end",
+            "socket": "feet",
+            "cues": [
+              "jet_end-10-0"
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "id": "jet_start-0-0",
+            "asset": "jet",
+            "start": 0,
+            "end": 10,
+            "space": "attached",
+            "socket": "Foot.L",
+            "anchor": 0,
+            "motion": "glow",
+            "yaw": -90,
+            "offset": [
+              0,
+              -0.01,
+              0
+            ]
+          },
+          {
+            "id": "jet_start-0-1",
+            "asset": "jet",
+            "start": 0,
+            "end": 10,
+            "space": "attached",
+            "socket": "Foot.R",
+            "anchor": 0,
+            "motion": "glow",
+            "yaw": -90,
+            "offset": [
+              0,
+              -0.01,
+              0
+            ]
+          },
+          {
+            "id": "jet_end-10-0",
+            "asset": "dust",
+            "start": 10,
+            "end": 27,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 10,
+            "motion": "burst",
+            "scale": 0.75,
+            "ground": true
+          }
+        ]
+      },
+      "JetBack": {
+        "name": "后向短喷",
+        "authoredEnd": 20,
+        "durationFrames": 27,
+        "markers": [
+          {
+            "frame": 0,
+            "label": "点火",
+            "name": "jet_start",
+            "socket": "feet",
+            "cues": [
+              "jet_start-0-0",
+              "jet_start-0-1"
+            ]
+          },
+          {
+            "frame": 10,
+            "label": "落脚",
+            "name": "jet_end",
+            "socket": "feet",
+            "cues": [
+              "jet_end-10-0"
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "id": "jet_start-0-0",
+            "asset": "jet",
+            "start": 0,
+            "end": 10,
+            "space": "attached",
+            "socket": "Foot.L",
+            "anchor": 0,
+            "motion": "glow",
+            "yaw": 180,
+            "offset": [
+              0,
+              -0.01,
+              0
+            ]
+          },
+          {
+            "id": "jet_start-0-1",
+            "asset": "jet",
+            "start": 0,
+            "end": 10,
+            "space": "attached",
+            "socket": "Foot.R",
+            "anchor": 0,
+            "motion": "glow",
+            "yaw": 180,
+            "offset": [
+              0,
+              -0.01,
+              0
+            ]
+          },
+          {
+            "id": "jet_end-10-0",
+            "asset": "dust",
+            "start": 10,
+            "end": 27,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 10,
+            "motion": "burst",
+            "scale": 0.75,
+            "ground": true
+          }
+        ]
+      },
+      "HeatShot": {
+        "name": "排热弹",
+        "authoredEnd": 41,
+        "durationFrames": 59,
+        "markers": [
+          {
+            "frame": 16,
+            "label": "排热",
+            "name": "heat_shot",
+            "socket": "palm.R",
+            "origin": [
+              -0.24658149662698386,
+              1.6192557881110647,
+              0.5384853615840355
+            ],
+            "cues": [
+              "heat_shot-16-0",
+              "heat_shot-16-1",
+              "heat_shot-16-2"
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "id": "heat_shot-16-0",
+            "asset": "heat-bolt",
+            "start": 16,
+            "end": 43,
+            "space": "world",
+            "socket": "palm.R",
+            "anchor": 16,
+            "motion": "flight",
+            "travel": [
+              0,
+              0,
+              3.1
+            ],
+            "height": 0.025
+          },
+          {
+            "id": "heat_shot-16-1",
+            "asset": "muzzle",
+            "start": 16,
+            "end": 23,
+            "space": "attached",
+            "socket": "palm.R",
+            "anchor": 16,
+            "motion": "burst",
+            "scale": 0.46
+          },
+          {
+            "id": "heat_shot-16-2",
+            "asset": "muzzle",
+            "start": 43,
+            "end": 59,
+            "space": "world",
+            "socket": "palm.R",
+            "anchor": 16,
+            "motion": "burst",
+            "offset": [
+              0,
+              0,
+              3.1
+            ],
+            "scale": 0.87
+          }
+        ]
+      },
+      "Incinerate": {
+        "name": "焚烧炮",
+        "authoredEnd": 126,
+        "durationFrames": 126,
+        "markers": [
+          {
+            "frame": 33,
+            "label": "光束开启",
+            "name": "beam_on",
+            "socket": "palm.R",
+            "origin": [
+              -0.04593990370631218,
+              1.404999852180481,
+              0.419999897480011
+            ],
+            "cues": [
+              "beam_on-33-0",
+              "beam_on-33-1"
+            ]
+          },
+          {
+            "frame": 100,
+            "label": "光束关闭",
+            "name": "beam_off",
+            "socket": "palm.R",
+            "origin": [
+              -0.045939888805150986,
+              1.404999852180481,
+              0.41999995708465576
+            ],
+            "cues": [
+              "beam_off-100-0"
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "id": "beam_on-33-0",
+            "asset": "beam",
+            "start": 33,
+            "end": 100,
+            "space": "attached",
+            "socket": "palm.R",
+            "anchor": 33,
+            "motion": "flame",
+            "second": "palm.L"
+          },
+          {
+            "id": "beam_on-33-1",
+            "asset": "muzzle",
+            "start": 33,
+            "end": 46,
+            "space": "attached",
+            "socket": "palm.R",
+            "anchor": 33,
+            "motion": "burst",
+            "second": "palm.L",
+            "scale": 0.56
+          },
+          {
+            "id": "beam_off-100-0",
+            "asset": "muzzle",
+            "start": 100,
+            "end": 112,
+            "space": "attached",
+            "socket": "palm.R",
+            "anchor": 100,
+            "motion": "shrink",
+            "second": "palm.L",
+            "scale": 0.58
+          }
+        ],
+        "muzzleCenter": [
+          -0.0009399689733982086,
+          1.4049999117851257,
+          0.4199998378753662
+        ]
+      }
+    },
+    "cowboy": {
+      "Idle": {
+        "name": "待机",
+        "authoredEnd": 96,
+        "durationFrames": 96,
+        "markers": [],
+        "cues": []
+      },
+      "Walk": {
+        "name": "行走",
+        "authoredEnd": 60,
+        "durationFrames": 60,
+        "markers": [],
+        "cues": []
+      },
+      "Run": {
+        "name": "奔跑",
+        "authoredEnd": 44,
+        "durationFrames": 44,
+        "markers": [],
+        "cues": []
+      },
+      "StrafeL": {
+        "name": "向左横移",
+        "authoredEnd": 30,
+        "durationFrames": 30,
+        "markers": [],
+        "cues": []
+      },
+      "StrafeR": {
+        "name": "向右横移",
+        "authoredEnd": 30,
+        "durationFrames": 30,
+        "markers": [],
+        "cues": []
+      },
+      "Backpedal": {
+        "name": "后撤步",
+        "authoredEnd": 44,
+        "durationFrames": 44,
+        "markers": [],
+        "cues": []
+      },
+      "Jump": {
+        "name": "起跳与落地",
+        "authoredEnd": 44,
+        "durationFrames": 54,
+        "markers": [
+          {
+            "frame": 12,
+            "label": "脚尖蹬离",
+            "name": "takeoff",
+            "cues": [
+              "takeoff-12-0"
+            ]
+          },
+          {
+            "frame": 24,
+            "label": "收腿腾空",
+            "name": "apex",
+            "cues": [],
+            "state": "airborne-apex"
+          },
+          {
+            "frame": 31,
+            "label": "下落展腿",
+            "name": "fall",
+            "cues": [],
+            "state": "falling"
+          },
+          {
+            "frame": 37,
+            "label": "脚掌接触",
+            "name": "land",
+            "cues": [
+              "land-37-0"
+            ]
+          },
+          {
+            "frame": 44,
+            "label": "迅速恢复",
+            "name": "recover",
+            "cues": [],
+            "state": "action-ready"
+          }
+        ],
+        "cues": [
+          {
+            "id": "takeoff-12-0",
+            "asset": "dust",
+            "start": 12,
+            "end": 29,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 12,
+            "motion": "burst",
+            "scale": 0.75,
+            "ground": true
+          },
+          {
+            "id": "land-37-0",
+            "asset": "dust",
+            "start": 37,
+            "end": 54,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 37,
+            "motion": "burst",
+            "scale": 1,
+            "ground": true
+          }
+        ]
+      },
+      "Hit": {
+        "name": "受击",
+        "authoredEnd": 20,
+        "durationFrames": 20,
+        "markers": [],
+        "cues": []
+      },
+      "Down": {
+        "name": "倒地",
+        "authoredEnd": 48,
+        "durationFrames": 48,
+        "markers": [],
+        "cues": []
+      },
+      "BottleLob": {
+        "name": "毒酒抛瓶",
+        "authoredEnd": 78,
+        "durationFrames": 277,
+        "markers": [
+          {
+            "frame": 10,
+            "label": "从腰取瓶",
+            "name": "draw_bottle",
+            "socket": "grip.R",
+            "cues": [
+              "draw_bottle-10-0"
+            ]
+          },
+          {
+            "frame": 43,
+            "label": "松手出瓶",
+            "name": "release_bottle",
+            "socket": "grip.R",
+            "cues": [
+              "release_bottle-43-0",
+              "release_bottle-43-1",
+              "release_bottle-43-2",
+              "release_bottle-43-3",
+              "release_bottle-43-4",
+              "release_bottle-43-5",
+              "release_bottle-43-6",
+              "release_bottle-43-7",
+              "release_bottle-43-8"
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "id": "draw_bottle-10-0",
+            "asset": "bottle",
+            "start": 10,
+            "end": 43,
+            "space": "attached",
+            "socket": "grip.R",
+            "anchor": 10,
+            "motion": "hold"
+          },
+          {
+            "id": "release_bottle-43-0",
+            "asset": "bottle",
+            "start": 43,
+            "end": 85,
+            "space": "world",
+            "socket": "grip.R",
+            "anchor": 43,
+            "motion": "arcGround",
+            "travel": [
+              0,
+              0,
+              2.6
+            ],
+            "height": 1.0,
+            "spin": -5.8
+          },
+          {
+            "id": "release_bottle-43-1",
+            "asset": "spill",
+            "start": 85,
+            "end": 108,
+            "space": "world",
+            "socket": "grip.R",
+            "anchor": 43,
+            "motion": "burst",
+            "ground": true,
+            "offset": [
+              0,
+              0.02,
+              2.6
+            ]
+          },
+          {
+            "id": "release_bottle-43-2",
+            "asset": "pool",
+            "start": 85,
+            "end": 265,
+            "space": "world",
+            "socket": "grip.R",
+            "anchor": 43,
+            "motion": "pool",
+            "ground": true,
+            "offset": [
+              0,
+              0.02,
+              2.6
+            ]
+          },
+          {
+            "id": "release_bottle-43-3",
+            "asset": "pool-tick",
+            "start": 115,
+            "end": 127,
+            "space": "world",
+            "socket": "grip.R",
+            "anchor": 43,
+            "motion": "wave",
+            "tick": 1,
+            "ground": true,
+            "offset": [
+              0,
+              0.02,
+              2.6
+            ]
+          },
+          {
+            "id": "release_bottle-43-4",
+            "asset": "pool-tick",
+            "start": 145,
+            "end": 157,
+            "space": "world",
+            "socket": "grip.R",
+            "anchor": 43,
+            "motion": "wave",
+            "tick": 2,
+            "ground": true,
+            "offset": [
+              0,
+              0.02,
+              2.6
+            ]
+          },
+          {
+            "id": "release_bottle-43-5",
+            "asset": "pool-tick",
+            "start": 175,
+            "end": 187,
+            "space": "world",
+            "socket": "grip.R",
+            "anchor": 43,
+            "motion": "wave",
+            "tick": 3,
+            "ground": true,
+            "offset": [
+              0,
+              0.02,
+              2.6
+            ]
+          },
+          {
+            "id": "release_bottle-43-6",
+            "asset": "pool-tick",
+            "start": 205,
+            "end": 217,
+            "space": "world",
+            "socket": "grip.R",
+            "anchor": 43,
+            "motion": "wave",
+            "tick": 4,
+            "ground": true,
+            "offset": [
+              0,
+              0.02,
+              2.6
+            ]
+          },
+          {
+            "id": "release_bottle-43-7",
+            "asset": "pool-tick",
+            "start": 235,
+            "end": 247,
+            "space": "world",
+            "socket": "grip.R",
+            "anchor": 43,
+            "motion": "wave",
+            "tick": 5,
+            "ground": true,
+            "offset": [
+              0,
+              0.02,
+              2.6
+            ]
+          },
+          {
+            "id": "release_bottle-43-8",
+            "asset": "pool-tick",
+            "start": 265,
+            "end": 277,
+            "space": "world",
+            "socket": "grip.R",
+            "anchor": 43,
+            "motion": "wave",
+            "tick": 6,
+            "ground": true,
+            "offset": [
+              0,
+              0.02,
+              2.6
+            ]
+          }
+        ]
+      },
+      "DrunkenStep": {
+        "name": "踉跄醉步",
+        "authoredEnd": 40,
+        "durationFrames": 87,
+        "markers": [
+          {
+            "frame": 13,
+            "label": "洒出慢酒",
+            "name": "slow_spill",
+            "socket": "feet",
+            "cues": [
+              "slow_spill-13-0",
+              "slow_spill-13-1"
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "id": "slow_spill-13-0",
+            "asset": "spill",
+            "start": 13,
+            "end": 34,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 13,
+            "motion": "burst",
+            "ground": true
+          },
+          {
+            "id": "slow_spill-13-1",
+            "asset": "pool",
+            "start": 13,
+            "end": 87,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 13,
+            "motion": "pool",
+            "scale": 0.59,
+            "ground": true
+          }
+        ]
+      },
+      "CellarSnap": {
+        "name": "响指催酿",
+        "authoredEnd": 32,
+        "durationFrames": 52,
+        "markers": [
+          {
+            "frame": 18,
+            "label": "响指",
+            "name": "pool_pulse",
+            "socket": "grip.R",
+            "cues": [
+              "pool_pulse-18-0",
+              "pool_pulse-18-1"
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "id": "pool_pulse-18-0",
+            "asset": "pool-tick",
+            "start": 18,
+            "end": 52,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 18,
+            "motion": "wave",
+            "ground": true,
+            "offset": [
+              0,
+              0.03,
+              1.35
+            ]
+          },
+          {
+            "id": "pool_pulse-18-1",
+            "asset": "spill",
+            "start": 18,
+            "end": 30,
+            "space": "world",
+            "socket": "grip.R",
+            "anchor": 18,
+            "motion": "burst",
+            "scale": 0.31
+          }
+        ]
+      },
+      "RollingCask": {
+        "name": "滚桶谢客",
+        "authoredEnd": 77,
+        "durationFrames": 213,
+        "markers": [
+          {
+            "frame": 16,
+            "label": "卸下背桶",
+            "name": "unstrap",
+            "socket": "back",
+            "cues": [
+              "unstrap-16-0"
+            ]
+          },
+          {
+            "frame": 30,
+            "label": "酒桶着地",
+            "name": "place_cask",
+            "socket": "feet",
+            "cues": [
+              "place_cask-30-0"
+            ]
+          },
+          {
+            "frame": 41,
+            "label": "靴跟踢桶",
+            "name": "kick_cask",
+            "socket": "feet",
+            "cues": [
+              "kick_cask-41-0",
+              "kick_cask-41-1",
+              "kick_cask-41-2",
+              "kick_cask-41-3",
+              "kick_cask-41-4",
+              "kick_cask-41-5",
+              "kick_cask-41-6",
+              "kick_cask-41-7",
+              "kick_cask-41-8",
+              "kick_cask-41-9",
+              "kick_cask-41-10"
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "id": "unstrap-16-0",
+            "asset": "cask",
+            "start": 16,
+            "end": 30,
+            "space": "world",
+            "socket": "back",
+            "anchor": 16,
+            "motion": "transfer",
+            "targetSocket": "feet",
+            "targetFrame": 30,
+            "targetOffset": [
+              0,
+              0.27,
+              0.5
+            ]
+          },
+          {
+            "id": "place_cask-30-0",
+            "asset": "cask",
+            "start": 30,
+            "end": 41,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 30,
+            "motion": "hold",
+            "ground": true,
+            "offset": [
+              0,
+              0.27,
+              0.5
+            ]
+          },
+          {
+            "id": "kick_cask-41-0",
+            "asset": "cask",
+            "start": 41,
+            "end": 113,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 41,
+            "motion": "roll",
+            "ground": true,
+            "offset": [
+              0,
+              0.27,
+              0.5
+            ],
+            "travel": [
+              0,
+              0,
+              3.5
+            ],
+            "radius": 0.26
+          },
+          {
+            "id": "kick_cask-41-1",
+            "asset": "pool",
+            "start": 41,
+            "end": 101,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 41,
+            "motion": "pool",
+            "scale": 0.34,
+            "ground": true,
+            "offset": [
+              0,
+              0.0,
+              0.5
+            ]
+          },
+          {
+            "id": "kick_cask-41-2",
+            "asset": "pool",
+            "start": 50,
+            "end": 110,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 41,
+            "motion": "pool",
+            "scale": 0.34,
+            "ground": true,
+            "offset": [
+              0,
+              0.004,
+              0.9375
+            ]
+          },
+          {
+            "id": "kick_cask-41-3",
+            "asset": "pool",
+            "start": 59,
+            "end": 119,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 41,
+            "motion": "pool",
+            "scale": 0.34,
+            "ground": true,
+            "offset": [
+              0,
+              0.008,
+              1.375
+            ]
+          },
+          {
+            "id": "kick_cask-41-4",
+            "asset": "pool",
+            "start": 68,
+            "end": 128,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 41,
+            "motion": "pool",
+            "scale": 0.34,
+            "ground": true,
+            "offset": [
+              0,
+              0.012,
+              1.8125
+            ]
+          },
+          {
+            "id": "kick_cask-41-5",
+            "asset": "pool",
+            "start": 77,
+            "end": 137,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 41,
+            "motion": "pool",
+            "scale": 0.34,
+            "ground": true,
+            "offset": [
+              0,
+              0.016,
+              2.25
+            ]
+          },
+          {
+            "id": "kick_cask-41-6",
+            "asset": "pool",
+            "start": 86,
+            "end": 146,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 41,
+            "motion": "pool",
+            "scale": 0.34,
+            "ground": true,
+            "offset": [
+              0,
+              0.02,
+              2.6875
+            ]
+          },
+          {
+            "id": "kick_cask-41-7",
+            "asset": "pool",
+            "start": 95,
+            "end": 155,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 41,
+            "motion": "pool",
+            "scale": 0.34,
+            "ground": true,
+            "offset": [
+              0,
+              0.024,
+              3.125
+            ]
+          },
+          {
+            "id": "kick_cask-41-8",
+            "asset": "pool",
+            "start": 104,
+            "end": 164,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 41,
+            "motion": "pool",
+            "scale": 0.34,
+            "ground": true,
+            "offset": [
+              0,
+              0.028,
+              3.5625
+            ]
+          },
+          {
+            "id": "kick_cask-41-9",
+            "asset": "cask-break",
+            "start": 113,
+            "end": 142,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 41,
+            "motion": "burst",
+            "ground": true,
+            "offset": [
+              0,
+              0.02,
+              4.0
+            ]
+          },
+          {
+            "id": "kick_cask-41-10",
+            "asset": "pool",
+            "start": 113,
+            "end": 213,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 41,
+            "motion": "pool",
+            "ground": true,
+            "offset": [
+              0,
+              0.02,
+              4.0
+            ]
+          }
+        ]
+      }
+    },
+    "sijidou": {
+      "Idle": {
+        "name": "待机",
+        "authoredEnd": 96,
+        "durationFrames": 96,
+        "markers": [],
+        "cues": []
+      },
+      "Walk": {
+        "name": "行走",
+        "authoredEnd": 60,
+        "durationFrames": 60,
+        "markers": [],
+        "cues": []
+      },
+      "Run": {
+        "name": "奔跑",
+        "authoredEnd": 32,
+        "durationFrames": 32,
+        "markers": [],
+        "cues": []
+      },
+      "StrafeL": {
+        "name": "向左横移",
+        "authoredEnd": 30,
+        "durationFrames": 30,
+        "markers": [],
+        "cues": []
+      },
+      "StrafeR": {
+        "name": "向右横移",
+        "authoredEnd": 30,
+        "durationFrames": 30,
+        "markers": [],
+        "cues": []
+      },
+      "Backpedal": {
+        "name": "后撤步",
+        "authoredEnd": 44,
+        "durationFrames": 44,
+        "markers": [],
+        "cues": []
+      },
+      "Jump": {
+        "name": "起跳与落地",
+        "authoredEnd": 44,
+        "durationFrames": 54,
+        "markers": [
+          {
+            "frame": 12,
+            "label": "脚尖蹬离",
+            "name": "takeoff",
+            "cues": [
+              "takeoff-12-0"
+            ]
+          },
+          {
+            "frame": 24,
+            "label": "收腿腾空",
+            "name": "apex",
+            "cues": [],
+            "state": "airborne-apex"
+          },
+          {
+            "frame": 31,
+            "label": "下落展腿",
+            "name": "fall",
+            "cues": [],
+            "state": "falling"
+          },
+          {
+            "frame": 37,
+            "label": "脚掌接触",
+            "name": "land",
+            "cues": [
+              "land-37-0"
+            ]
+          },
+          {
+            "frame": 44,
+            "label": "迅速恢复",
+            "name": "recover",
+            "cues": [],
+            "state": "action-ready"
+          }
+        ],
+        "cues": [
+          {
+            "id": "takeoff-12-0",
+            "asset": "dust",
+            "start": 12,
+            "end": 29,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 12,
+            "motion": "burst",
+            "scale": 0.75,
+            "ground": true
+          },
+          {
+            "id": "land-37-0",
+            "asset": "dust",
+            "start": 37,
+            "end": 54,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 37,
+            "motion": "burst",
+            "scale": 1,
+            "ground": true
+          }
+        ]
+      },
+      "Hit": {
+        "name": "受击",
+        "authoredEnd": 20,
+        "durationFrames": 20,
+        "markers": [],
+        "cues": []
+      },
+      "Down": {
+        "name": "倒地",
+        "authoredEnd": 48,
+        "durationFrames": 48,
+        "markers": [],
+        "cues": []
+      },
+      "SeedFlick": {
+        "name": "弹豆",
+        "authoredEnd": 34,
+        "durationFrames": 53,
+        "markers": [
+          {
+            "frame": 17,
+            "label": "弹出",
+            "name": "seed_fire",
+            "socket": "grip.R",
+            "cues": [
+              "seed_fire-17-0",
+              "seed_fire-17-1"
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "id": "seed_fire-17-0",
+            "asset": "seed",
+            "start": 17,
+            "end": 37,
+            "space": "world",
+            "socket": "grip.R",
+            "anchor": 17,
+            "motion": "flight",
+            "travel": [
+              0,
+              0,
+              2.15
+            ],
+            "height": 0.025,
+            "scale": 0.3,
+            "offset": [
+              0,
+              0.0325,
+              0
+            ]
+          },
+          {
+            "id": "seed_fire-17-1",
+            "asset": "heal",
+            "start": 37,
+            "end": 53,
+            "space": "world",
+            "socket": "grip.R",
+            "anchor": 17,
+            "motion": "burst",
+            "offset": [
+              0,
+              0.0325,
+              2.15
+            ],
+            "scale": 0.55
+          },
+          {
+            "id": "prepare_seed-10-0",
+            "beforeMarker": "seed_fire",
+            "asset": "seed",
+            "start": 10,
+            "end": 17,
+            "space": "attached",
+            "socket": "grip.R",
+            "anchor": 10,
+            "motion": "hold",
+            "scale": 0.3,
+            "offset": [
+              0,
+              0.0325,
+              0
+            ]
+          }
+        ]
+      },
+      "ScoutBell": {
+        "name": "问路铃",
+        "authoredEnd": 42,
+        "durationFrames": 87,
+        "markers": [
+          {
+            "frame": 18,
+            "label": "摇铃",
+            "name": "reveal_ping",
+            "socket": "bell.L",
+            "cues": [
+              "reveal_ping-18-0",
+              "reveal_ping-18-1",
+              "reveal_ping-18-2",
+              "reveal_ping-18-3"
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "id": "reveal_ping-18-0",
+            "asset": "bell",
+            "start": 18,
+            "end": 36,
+            "space": "world",
+            "socket": "bell.L",
+            "anchor": 18,
+            "motion": "flight",
+            "flightOrigin": [
+              0.33087031,
+              1.09505171,
+              0.55158278
+            ],
+            "scale": 0.376590011855836,
+            "offset": [
+              0.003,
+              -0.083,
+              0.0835
+            ],
+            "travel": [
+              0.15,
+              0,
+              0.75
+            ],
+            "height": 0.13,
+            "pitchStart": -8,
+            "pitchEnd": -86,
+            "pitchFrames": 7
+          },
+          {
+            "id": "reveal_ping-18-1",
+            "asset": "reveal",
+            "start": 18,
+            "end": 63,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 18,
+            "motion": "wave",
+            "ground": true,
+            "scale": 1.55
+          },
+          {
+            "id": "reveal_ping-18-2",
+            "asset": "reveal",
+            "start": 30,
+            "end": 75,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 18,
+            "motion": "wave",
+            "ground": true,
+            "scale": 1.55
+          },
+          {
+            "id": "reveal_ping-18-3",
+            "asset": "reveal",
+            "start": 42,
+            "end": 87,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 18,
+            "motion": "wave",
+            "ground": true,
+            "scale": 1.55
+          },
+          {
+            "id": "prepare_bell-10-0",
+            "beforeMarker": "reveal_ping",
+            "asset": "bell",
+            "start": 10,
+            "end": 16,
+            "space": "attached",
+            "socket": "bell.L",
+            "anchor": 10,
+            "motion": "hold",
+            "scale": 0.376590011855836,
+            "offset": [
+              0.003,
+              -0.044,
+              0
+            ]
+          },
+          {
+            "id": "release_bell-16-0",
+            "beforeMarker": "reveal_ping",
+            "flightOrigin": [
+              0.32458668,
+              1.16691613,
+              0.4258459
+            ],
+            "asset": "bell",
+            "start": 16,
+            "end": 18,
+            "space": "world",
+            "socket": "bell.L",
+            "anchor": 16,
+            "motion": "flight",
+            "scale": 0.376590011855836,
+            "offset": [
+              0.003,
+              -0.044,
+              0
+            ],
+            "height": -0.016,
+            "travel": [
+              0.006283626877537976,
+              -0.07186441005064916,
+              0.12573687682943024
+            ],
+            "pitchStart": 0,
+            "pitchEnd": -8,
+            "pitchFrames": 2
+          }
+        ]
+      },
+      "GreenRemedy": {
+        "name": "回春豆",
+        "authoredEnd": 49,
+        "durationFrames": 71,
+        "markers": [
+          {
+            "frame": 13,
+            "label": "双手捧豆",
+            "name": "draw_seed",
+            "socket": "grip.L",
+            "cues": [
+              "draw_seed-13-0"
+            ]
+          },
+          {
+            "frame": 24,
+            "label": "送出治疗豆",
+            "name": "heal_seed",
+            "socket": "grip.L",
+            "cues": [
+              "heal_seed-24-0",
+              "heal_seed-24-1"
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "id": "draw_seed-13-0",
+            "asset": "remedy",
+            "start": 13,
+            "end": 24,
+            "space": "attached",
+            "socket": "grip.L",
+            "anchor": 13,
+            "motion": "hold",
+            "scale": 0.55,
+            "offset": [
+              0,
+              -0.018600000000000002,
+              0.012
+            ]
+          },
+          {
+            "id": "heal_seed-24-0",
+            "asset": "remedy",
+            "start": 24,
+            "end": 55,
+            "space": "world",
+            "socket": "grip.L",
+            "anchor": 24,
+            "motion": "flight",
+            "travel": [
+              0,
+              0,
+              1.65
+            ],
+            "height": 0.19,
+            "scale": 0.55,
+            "offset": [
+              0,
+              -0.018600000000000002,
+              0.012
+            ]
+          },
+          {
+            "id": "heal_seed-24-1",
+            "asset": "heal",
+            "start": 55,
+            "end": 71,
+            "space": "world",
+            "socket": "grip.L",
+            "anchor": 24,
+            "motion": "burst",
+            "offset": [
+              0,
+              -0.018600000000000002,
+              1.662
+            ],
+            "scale": 0.87
+          }
+        ]
+      },
+      "VineGarden": {
+        "name": "搭豆架",
+        "authoredEnd": 82,
+        "durationFrames": 239,
+        "markers": [
+          {
+            "frame": 30,
+            "label": "入土",
+            "name": "plant",
+            "socket": "feet",
+            "cues": [
+              "plant-30-0"
+            ]
+          },
+          {
+            "frame": 59,
+            "label": "开花",
+            "name": "garden_on",
+            "socket": "feet",
+            "cues": [
+              "garden_on-59-0",
+              "garden_on-59-1",
+              "garden_on-59-2",
+              "garden_on-59-3",
+              "garden_on-59-4"
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "id": "plant-30-0",
+            "asset": "sprout",
+            "start": 30,
+            "end": 59,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 30,
+            "motion": "grow",
+            "ground": true,
+            "offset": [
+              0,
+              0,
+              0.49
+            ]
+          },
+          {
+            "id": "garden_on-59-0",
+            "asset": "garden",
+            "start": 59,
+            "end": 239,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 30,
+            "motion": "grow",
+            "ground": true,
+            "offset": [
+              0,
+              0,
+              0.49
+            ]
+          },
+          {
+            "id": "garden_on-59-1",
+            "asset": "heal",
+            "start": 59,
+            "end": 85,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 30,
+            "motion": "burst",
+            "ground": true,
+            "offset": [
+              0,
+              0,
+              0.49
+            ],
+            "scale": 0.37
+          },
+          {
+            "id": "garden_on-59-2",
+            "asset": "heal",
+            "start": 104,
+            "end": 130,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 30,
+            "motion": "burst",
+            "ground": true,
+            "offset": [
+              0,
+              0,
+              0.49
+            ],
+            "scale": 0.37
+          },
+          {
+            "id": "garden_on-59-3",
+            "asset": "heal",
+            "start": 149,
+            "end": 175,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 30,
+            "motion": "burst",
+            "ground": true,
+            "offset": [
+              0,
+              0,
+              0.49
+            ],
+            "scale": 0.37
+          },
+          {
+            "id": "garden_on-59-4",
+            "asset": "heal",
+            "start": 194,
+            "end": 220,
+            "space": "world",
+            "socket": "feet",
+            "anchor": 30,
+            "motion": "burst",
+            "ground": true,
+            "offset": [
+              0,
+              0,
+              0.49
+            ],
+            "scale": 0.37
+          }
+        ]
+      }
+    }
+  }
+}

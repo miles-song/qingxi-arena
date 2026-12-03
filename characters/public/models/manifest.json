@@ -1,0 +1,3130 @@
+{
+  "version": 1,
+  "coordinateSystem": "Y-up, +Z forward",
+  "characters": [
+    {
+      "id": "saitama",
+      "name": "埼玉",
+      "role": "战士",
+      "scaleHeightM": 1.76,
+      "skeleton": "HumanoidFull",
+      "model": "models/saitama/saitama.glb",
+      "assets": [
+        "models/saitama/FaceAndBody.png",
+        "models/saitama/CostumeAndSilhouette.png",
+        "models/saitama/SignatureEquipment.png",
+        "models/saitama/HeadSkin.png",
+        "models/saitama/HeadVisibility.png",
+        "models/saitama/EarsAndEyes.png",
+        "models/saitama/AuricularVisibility.png",
+        "models/saitama/SuitNeckline.png"
+      ],
+      "referenceTurnaround": "reference/01-saitama-compact.png",
+      "referenceTurnaroundTitle": "收拢站姿 · 定稿三视图",
+      "referenceTurnaroundSource": "characters/art/01-saitama-compact.png",
+      "referenceTurnaroundSHA256": "ba5414214aa02c3f66bae153392151d6d5c46248b14b7badf7879ef15fd9cf89",
+      "clips": [
+        {
+          "id": "Idle",
+          "displayName": "待机",
+          "input": "move",
+          "loop": true,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "呼气"
+            },
+            {
+              "frame": 48,
+              "time": 0.8,
+              "label": "吸气"
+            },
+            {
+              "frame": 96,
+              "time": 1.6,
+              "label": "呼气"
+            }
+          ]
+        },
+        {
+          "id": "Walk",
+          "displayName": "行走",
+          "input": "move",
+          "loop": true,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "右跟着地"
+            },
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "左脚经过"
+            },
+            {
+              "frame": 20,
+              "time": 0.3333333333333333,
+              "label": "左腿前送"
+            },
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "左跟着地"
+            },
+            {
+              "frame": 40,
+              "time": 0.6666666666666666,
+              "label": "右脚经过"
+            },
+            {
+              "frame": 50,
+              "time": 0.8333333333333334,
+              "label": "右腿前送"
+            },
+            {
+              "frame": 60,
+              "time": 1.0,
+              "label": "右跟着地"
+            }
+          ],
+          "locomotion": {
+            "forwardAxis": "+Z",
+            "speedMetersPerSecond": 0.63,
+            "strideMeters": 0.63,
+            "cycleFrames": 60,
+            "direction": [
+              0,
+              1
+            ],
+            "supportFrames": 37,
+            "rightContact": 0,
+            "leftContact": 30,
+            "stepWidthMeters": 0.19,
+            "toeOutDegrees": 0,
+            "kneePlane": "forward pole, hip-to-ankle aligned"
+          }
+        },
+        {
+          "id": "Run",
+          "displayName": "奔跑",
+          "input": "move",
+          "loop": true,
+          "locomotion": {
+            "forwardAxis": "+Z",
+            "speedMetersPerSecond": 2.65,
+            "strideMeters": 1.6783333333333332,
+            "cycleFrames": 38,
+            "direction": [
+              0,
+              1
+            ],
+            "supportFrames": 15,
+            "rightContact": 0,
+            "leftContact": 19,
+            "stepWidthMeters": 0.19,
+            "toeOutDegrees": 0,
+            "kneePlane": "forward pole, hip-to-ankle aligned"
+          },
+          "floorLock": false,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "右跟着地"
+            },
+            {
+              "frame": 5,
+              "time": 0.08333333333333333,
+              "label": "右腿承重"
+            },
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "右跟提起"
+            },
+            {
+              "frame": 15,
+              "time": 0.25,
+              "label": "右脚蹬离"
+            },
+            {
+              "frame": 17,
+              "time": 0.2833333333333333,
+              "label": "右侧腾空"
+            },
+            {
+              "frame": 19,
+              "time": 0.31666666666666665,
+              "label": "左跟着地"
+            },
+            {
+              "frame": 24,
+              "time": 0.4,
+              "label": "左腿承重"
+            },
+            {
+              "frame": 29,
+              "time": 0.48333333333333334,
+              "label": "左跟提起"
+            },
+            {
+              "frame": 34,
+              "time": 0.5666666666666667,
+              "label": "左脚蹬离"
+            },
+            {
+              "frame": 36,
+              "time": 0.6,
+              "label": "左侧腾空"
+            },
+            {
+              "frame": 38,
+              "time": 0.6333333333333333,
+              "label": "右跟着地"
+            }
+          ]
+        },
+        {
+          "id": "StrafeL",
+          "displayName": "向左横移",
+          "input": "move",
+          "loop": true,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "外脚探步"
+            },
+            {
+              "frame": 9,
+              "time": 0.15,
+              "label": "重心跟进"
+            },
+            {
+              "frame": 18,
+              "time": 0.3,
+              "label": "内脚收近"
+            },
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "外脚探步"
+            }
+          ],
+          "locomotion": {
+            "forwardAxis": "+Z",
+            "speedMetersPerSecond": 1.5,
+            "strideMeters": 0.75,
+            "cycleFrames": 30,
+            "direction": [
+              -1,
+              0
+            ],
+            "supportFrames": 17,
+            "rightContact": 0,
+            "leftContact": 15,
+            "stepWidthMeters": 0.515,
+            "toeOutDegrees": 0,
+            "kneePlane": "forward pole, hip-to-ankle aligned"
+          }
+        },
+        {
+          "id": "StrafeR",
+          "displayName": "向右横移",
+          "input": "move",
+          "loop": true,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "外脚探步"
+            },
+            {
+              "frame": 9,
+              "time": 0.15,
+              "label": "重心跟进"
+            },
+            {
+              "frame": 18,
+              "time": 0.3,
+              "label": "内脚收近"
+            },
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "外脚探步"
+            }
+          ],
+          "locomotion": {
+            "forwardAxis": "+Z",
+            "speedMetersPerSecond": 1.5,
+            "strideMeters": 0.75,
+            "cycleFrames": 30,
+            "direction": [
+              1,
+              0
+            ],
+            "supportFrames": 17,
+            "rightContact": 15,
+            "leftContact": 0,
+            "stepWidthMeters": 0.515,
+            "toeOutDegrees": 0,
+            "kneePlane": "forward pole, hip-to-ankle aligned"
+          }
+        },
+        {
+          "id": "Backpedal",
+          "displayName": "后撤步",
+          "input": "move",
+          "loop": true,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "右脚后探"
+            },
+            {
+              "frame": 11,
+              "time": 0.18333333333333332,
+              "label": "并步"
+            },
+            {
+              "frame": 22,
+              "time": 0.36666666666666664,
+              "label": "左脚后探"
+            },
+            {
+              "frame": 33,
+              "time": 0.55,
+              "label": "并步"
+            },
+            {
+              "frame": 44,
+              "time": 0.7333333333333333,
+              "label": "右脚后探"
+            }
+          ],
+          "locomotion": {
+            "forwardAxis": "+Z",
+            "speedMetersPerSecond": 1.8549999999999998,
+            "strideMeters": 1.3603333333333332,
+            "cycleFrames": 44,
+            "direction": [
+              0,
+              -1
+            ],
+            "supportFrames": 23,
+            "rightContact": 0,
+            "leftContact": 22,
+            "stepWidthMeters": 0.215,
+            "toeOutDegrees": 0,
+            "kneePlane": "forward pole, hip-to-ankle aligned"
+          }
+        },
+        {
+          "id": "Jump",
+          "displayName": "起跳与落地",
+          "input": "move",
+          "loop": false,
+          "authorityHeight": true,
+          "jumpPhases": {
+            "preload": 7,
+            "takeoff": 12,
+            "apex": 24,
+            "fall": 31,
+            "land": 37,
+            "recover": 44
+          },
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [
+            {
+              "frame": 12,
+              "time": 0.2,
+              "label": "脚尖蹬离",
+              "name": "takeoff"
+            },
+            {
+              "frame": 24,
+              "time": 0.4,
+              "label": "收腿腾空",
+              "name": "apex"
+            },
+            {
+              "frame": 31,
+              "time": 0.5166666666666667,
+              "label": "下落展腿",
+              "name": "fall"
+            },
+            {
+              "frame": 37,
+              "time": 0.6166666666666667,
+              "label": "脚掌接触",
+              "name": "land"
+            },
+            {
+              "frame": 44,
+              "time": 0.7333333333333333,
+              "label": "迅速恢复",
+              "name": "recover"
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "站姿"
+            },
+            {
+              "frame": 7,
+              "time": 0.11666666666666667,
+              "label": "蹬地预备"
+            },
+            {
+              "frame": 12,
+              "time": 0.2,
+              "label": "脚尖蹬离"
+            },
+            {
+              "frame": 24,
+              "time": 0.4,
+              "label": "收腿腾空"
+            },
+            {
+              "frame": 31,
+              "time": 0.5166666666666667,
+              "label": "下落展腿"
+            },
+            {
+              "frame": 37,
+              "time": 0.6166666666666667,
+              "label": "脚掌接触"
+            },
+            {
+              "frame": 40,
+              "time": 0.6666666666666666,
+              "label": "屈膝缓冲"
+            },
+            {
+              "frame": 44,
+              "time": 0.7333333333333333,
+              "label": "迅速恢复"
+            }
+          ]
+        },
+        {
+          "id": "Hit",
+          "displayName": "受击",
+          "input": "move",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "受力"
+            },
+            {
+              "frame": 5,
+              "time": 0.08333333333333333,
+              "label": "后仰"
+            },
+            {
+              "frame": 12,
+              "time": 0.2,
+              "label": "稳住"
+            },
+            {
+              "frame": 20,
+              "time": 0.3333333333333333,
+              "label": "复位"
+            }
+          ]
+        },
+        {
+          "id": "Down",
+          "displayName": "倒地",
+          "input": "move",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "失衡"
+            },
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "折膝"
+            },
+            {
+              "frame": 27,
+              "time": 0.45,
+              "label": "跪地"
+            },
+            {
+              "frame": 48,
+              "time": 0.8,
+              "label": "伏地"
+            }
+          ]
+        },
+        {
+          "id": "PunchFlurry",
+          "displayName": "连续普通拳",
+          "input": "LMB",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [
+            {
+              "frame": 14,
+              "time": 0.23333333333333334,
+              "label": "右拳",
+              "name": "hit",
+              "socket": "grip.R"
+            },
+            {
+              "frame": 28,
+              "time": 0.4666666666666667,
+              "label": "左拳",
+              "name": "hit",
+              "socket": "grip.L"
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "起手"
+            },
+            {
+              "frame": 9,
+              "time": 0.15,
+              "label": "收拳"
+            },
+            {
+              "frame": 14,
+              "time": 0.23333333333333334,
+              "label": "右拳"
+            },
+            {
+              "frame": 23,
+              "time": 0.38333333333333336,
+              "label": "换肩"
+            },
+            {
+              "frame": 28,
+              "time": 0.4666666666666667,
+              "label": "左拳"
+            },
+            {
+              "frame": 44,
+              "time": 0.7333333333333333,
+              "label": "收式"
+            }
+          ]
+        },
+        {
+          "id": "Charge",
+          "displayName": "特卖冲刺",
+          "input": "Shift",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "authoritative external movement",
+          "sourceTurnaround": "saitama-charge.png",
+          "events": [
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "锁向起跑",
+              "name": "travel_start",
+              "socket": "feet"
+            },
+            {
+              "frame": 84,
+              "time": 1.4,
+              "label": "落跟制动",
+              "name": "travel_end",
+              "socket": "feet"
+            },
+            {
+              "frame": 114,
+              "time": 1.9,
+              "label": "可行动",
+              "name": "recover"
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "站姿"
+            },
+            {
+              "frame": 18,
+              "time": 0.3,
+              "label": "压步"
+            },
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "锁向起跑"
+            },
+            {
+              "frame": 41,
+              "time": 0.6833333333333333,
+              "label": "左跨步"
+            },
+            {
+              "frame": 52,
+              "time": 0.8666666666666667,
+              "label": "右跨步"
+            },
+            {
+              "frame": 63,
+              "time": 1.05,
+              "label": "左跨步"
+            },
+            {
+              "frame": 74,
+              "time": 1.2333333333333334,
+              "label": "右跨步"
+            },
+            {
+              "frame": 84,
+              "time": 1.4,
+              "label": "落跟制动"
+            },
+            {
+              "frame": 99,
+              "time": 1.65,
+              "label": "收势"
+            },
+            {
+              "frame": 114,
+              "time": 1.9,
+              "label": "可行动"
+            }
+          ]
+        },
+        {
+          "id": "Guard",
+          "displayName": "站我后面",
+          "input": "E",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "交臂",
+              "name": "block_on"
+            },
+            {
+              "frame": 100,
+              "time": 1.6666666666666667,
+              "label": "撤防",
+              "name": "block_off"
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "抬臂"
+            },
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "交臂"
+            },
+            {
+              "frame": 54,
+              "time": 0.9,
+              "label": "抵住正面"
+            },
+            {
+              "frame": 100,
+              "time": 1.6666666666666667,
+              "label": "撤防"
+            },
+            {
+              "frame": 115,
+              "time": 1.9166666666666667,
+              "label": "复位"
+            }
+          ]
+        },
+        {
+          "id": "SeriousPunch",
+          "displayName": "认真一拳",
+          "input": "Q",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [
+            {
+              "frame": 39,
+              "time": 0.65,
+              "label": "命中",
+              "name": "heavy_hit",
+              "socket": "grip.R"
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "侧身"
+            },
+            {
+              "frame": 14,
+              "time": 0.23333333333333334,
+              "label": "拧髋"
+            },
+            {
+              "frame": 32,
+              "time": 0.5333333333333333,
+              "label": "蓄力顶点"
+            },
+            {
+              "frame": 39,
+              "time": 0.65,
+              "label": "命中"
+            },
+            {
+              "frame": 51,
+              "time": 0.85,
+              "label": "随挥"
+            },
+            {
+              "frame": 75,
+              "time": 1.25,
+              "label": "收拳"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "genos",
+      "name": "杰诺斯",
+      "role": "射手",
+      "scaleHeightM": 1.81,
+      "skeleton": "HumanoidFull",
+      "model": "models/genos/genos.glb",
+      "assets": [
+        "models/genos/FaceAndBody.png",
+        "models/genos/CostumeAndSilhouette.png",
+        "models/genos/SignatureEquipment.png",
+        "models/genos/Metal.png"
+      ],
+      "referenceTurnaround": "reference/02-genos.png",
+      "referenceTurnaroundTitle": "角色定稿三视图",
+      "referenceTurnaroundSource": "output/imagegen/heroes/02-genos.png",
+      "referenceTurnaroundSHA256": "5107bdaad6c2d60c161d356a13c56fd833ff4b377af3cd4ab5c7e122d63c208c",
+      "clips": [
+        {
+          "id": "Idle",
+          "displayName": "待机",
+          "input": "move",
+          "loop": true,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "呼气"
+            },
+            {
+              "frame": 48,
+              "time": 0.8,
+              "label": "吸气"
+            },
+            {
+              "frame": 96,
+              "time": 1.6,
+              "label": "呼气"
+            }
+          ]
+        },
+        {
+          "id": "Walk",
+          "displayName": "行走",
+          "input": "move",
+          "loop": true,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "右跟着地"
+            },
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "左脚经过"
+            },
+            {
+              "frame": 20,
+              "time": 0.3333333333333333,
+              "label": "左腿前送"
+            },
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "左跟着地"
+            },
+            {
+              "frame": 40,
+              "time": 0.6666666666666666,
+              "label": "右脚经过"
+            },
+            {
+              "frame": 50,
+              "time": 0.8333333333333334,
+              "label": "右腿前送"
+            },
+            {
+              "frame": 60,
+              "time": 1.0,
+              "label": "右跟着地"
+            }
+          ],
+          "locomotion": {
+            "forwardAxis": "+Z",
+            "speedMetersPerSecond": 0.6533411949212541,
+            "strideMeters": 0.6533411949212541,
+            "cycleFrames": 60,
+            "direction": [
+              0,
+              1
+            ],
+            "supportFrames": 37,
+            "rightContact": 0,
+            "leftContact": 30,
+            "stepWidthMeters": 0.19,
+            "toeOutDegrees": 0,
+            "kneePlane": "forward pole, hip-to-ankle aligned"
+          }
+        },
+        {
+          "id": "Run",
+          "displayName": "奔跑",
+          "input": "move",
+          "loop": true,
+          "locomotion": {
+            "forwardAxis": "+Z",
+            "speedMetersPerSecond": 2.85,
+            "strideMeters": 1.615,
+            "cycleFrames": 34,
+            "direction": [
+              0,
+              1
+            ],
+            "supportFrames": 13,
+            "rightContact": 0,
+            "leftContact": 17,
+            "stepWidthMeters": 0.19,
+            "toeOutDegrees": 0,
+            "kneePlane": "forward pole, hip-to-ankle aligned"
+          },
+          "floorLock": false,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "右跟着地"
+            },
+            {
+              "frame": 4,
+              "time": 0.06666666666666667,
+              "label": "右腿承重"
+            },
+            {
+              "frame": 8,
+              "time": 0.13333333333333333,
+              "label": "右跟提起"
+            },
+            {
+              "frame": 13,
+              "time": 0.21666666666666667,
+              "label": "右脚蹬离"
+            },
+            {
+              "frame": 15,
+              "time": 0.25,
+              "label": "右侧腾空"
+            },
+            {
+              "frame": 17,
+              "time": 0.2833333333333333,
+              "label": "左跟着地"
+            },
+            {
+              "frame": 21,
+              "time": 0.35,
+              "label": "左腿承重"
+            },
+            {
+              "frame": 25,
+              "time": 0.4166666666666667,
+              "label": "左跟提起"
+            },
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "左脚蹬离"
+            },
+            {
+              "frame": 32,
+              "time": 0.5333333333333333,
+              "label": "左侧腾空"
+            },
+            {
+              "frame": 34,
+              "time": 0.5666666666666667,
+              "label": "右跟着地"
+            }
+          ]
+        },
+        {
+          "id": "StrafeL",
+          "displayName": "向左横移",
+          "input": "move",
+          "loop": true,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "外脚探步"
+            },
+            {
+              "frame": 9,
+              "time": 0.15,
+              "label": "重心跟进"
+            },
+            {
+              "frame": 18,
+              "time": 0.3,
+              "label": "内脚收近"
+            },
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "外脚探步"
+            }
+          ],
+          "locomotion": {
+            "forwardAxis": "+Z",
+            "speedMetersPerSecond": 1.54,
+            "strideMeters": 0.77,
+            "cycleFrames": 30,
+            "direction": [
+              -1,
+              0
+            ],
+            "supportFrames": 17,
+            "rightContact": 0,
+            "leftContact": 15,
+            "stepWidthMeters": 0.525,
+            "toeOutDegrees": 0,
+            "kneePlane": "forward pole, hip-to-ankle aligned"
+          }
+        },
+        {
+          "id": "StrafeR",
+          "displayName": "向右横移",
+          "input": "move",
+          "loop": true,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "外脚探步"
+            },
+            {
+              "frame": 9,
+              "time": 0.15,
+              "label": "重心跟进"
+            },
+            {
+              "frame": 18,
+              "time": 0.3,
+              "label": "内脚收近"
+            },
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "外脚探步"
+            }
+          ],
+          "locomotion": {
+            "forwardAxis": "+Z",
+            "speedMetersPerSecond": 1.54,
+            "strideMeters": 0.77,
+            "cycleFrames": 30,
+            "direction": [
+              1,
+              0
+            ],
+            "supportFrames": 17,
+            "rightContact": 15,
+            "leftContact": 0,
+            "stepWidthMeters": 0.525,
+            "toeOutDegrees": 0,
+            "kneePlane": "forward pole, hip-to-ankle aligned"
+          }
+        },
+        {
+          "id": "Backpedal",
+          "displayName": "后撤步",
+          "input": "move",
+          "loop": true,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "右脚后探"
+            },
+            {
+              "frame": 11,
+              "time": 0.18333333333333332,
+              "label": "并步"
+            },
+            {
+              "frame": 22,
+              "time": 0.36666666666666664,
+              "label": "左脚后探"
+            },
+            {
+              "frame": 33,
+              "time": 0.55,
+              "label": "并步"
+            },
+            {
+              "frame": 44,
+              "time": 0.7333333333333333,
+              "label": "右脚后探"
+            }
+          ],
+          "locomotion": {
+            "forwardAxis": "+Z",
+            "speedMetersPerSecond": 1.9949999999999999,
+            "strideMeters": 1.4629999999999999,
+            "cycleFrames": 44,
+            "direction": [
+              0,
+              -1
+            ],
+            "supportFrames": 23,
+            "rightContact": 0,
+            "leftContact": 22,
+            "stepWidthMeters": 0.215,
+            "toeOutDegrees": 0,
+            "kneePlane": "forward pole, hip-to-ankle aligned"
+          }
+        },
+        {
+          "id": "Jump",
+          "displayName": "起跳与落地",
+          "input": "move",
+          "loop": false,
+          "authorityHeight": true,
+          "jumpPhases": {
+            "preload": 7,
+            "takeoff": 12,
+            "apex": 24,
+            "fall": 31,
+            "land": 37,
+            "recover": 44
+          },
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [
+            {
+              "frame": 12,
+              "time": 0.2,
+              "label": "脚尖蹬离",
+              "name": "takeoff"
+            },
+            {
+              "frame": 24,
+              "time": 0.4,
+              "label": "收腿腾空",
+              "name": "apex"
+            },
+            {
+              "frame": 31,
+              "time": 0.5166666666666667,
+              "label": "下落展腿",
+              "name": "fall"
+            },
+            {
+              "frame": 37,
+              "time": 0.6166666666666667,
+              "label": "脚掌接触",
+              "name": "land"
+            },
+            {
+              "frame": 44,
+              "time": 0.7333333333333333,
+              "label": "迅速恢复",
+              "name": "recover"
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "站姿"
+            },
+            {
+              "frame": 7,
+              "time": 0.11666666666666667,
+              "label": "蹬地预备"
+            },
+            {
+              "frame": 12,
+              "time": 0.2,
+              "label": "脚尖蹬离"
+            },
+            {
+              "frame": 24,
+              "time": 0.4,
+              "label": "收腿腾空"
+            },
+            {
+              "frame": 31,
+              "time": 0.5166666666666667,
+              "label": "下落展腿"
+            },
+            {
+              "frame": 37,
+              "time": 0.6166666666666667,
+              "label": "脚掌接触"
+            },
+            {
+              "frame": 40,
+              "time": 0.6666666666666666,
+              "label": "屈膝缓冲"
+            },
+            {
+              "frame": 44,
+              "time": 0.7333333333333333,
+              "label": "迅速恢复"
+            }
+          ]
+        },
+        {
+          "id": "Hit",
+          "displayName": "受击",
+          "input": "move",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "受力"
+            },
+            {
+              "frame": 5,
+              "time": 0.08333333333333333,
+              "label": "后仰"
+            },
+            {
+              "frame": 12,
+              "time": 0.2,
+              "label": "稳住"
+            },
+            {
+              "frame": 20,
+              "time": 0.3333333333333333,
+              "label": "复位"
+            }
+          ]
+        },
+        {
+          "id": "Down",
+          "displayName": "倒地",
+          "input": "move",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "失衡"
+            },
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "折膝"
+            },
+            {
+              "frame": 27,
+              "time": 0.45,
+              "label": "跪地"
+            },
+            {
+              "frame": 48,
+              "time": 0.8,
+              "label": "伏地"
+            }
+          ]
+        },
+        {
+          "id": "PalmFire",
+          "displayName": "掌心五连炮",
+          "input": "LMB",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [
+            {
+              "name": "fire",
+              "frame": 6,
+              "time": 0.1,
+              "socket": "palm.R",
+              "label": "右掌瞬发",
+              "origin": [
+                -0.2509501427207808,
+                1.4480941290248555,
+                0.5445361870387433
+              ]
+            },
+            {
+              "name": "fire",
+              "frame": 12,
+              "time": 0.2,
+              "socket": "palm.L",
+              "label": "左掌瞬发",
+              "origin": [
+                0.35750990537690086,
+                1.4279674195208416,
+                0.5036484369614415
+              ]
+            },
+            {
+              "name": "fire",
+              "frame": 18,
+              "time": 0.3,
+              "socket": "palm.R",
+              "label": "右掌瞬发",
+              "origin": [
+                -0.25095014305222485,
+                1.448094132505376,
+                0.5445361870232481
+              ]
+            },
+            {
+              "name": "fire",
+              "frame": 24,
+              "time": 0.4,
+              "socket": "palm.L",
+              "label": "左掌瞬发",
+              "origin": [
+                0.3575099022685446,
+                1.4279673409289504,
+                0.5036483925713768
+              ]
+            },
+            {
+              "name": "fire",
+              "frame": 30,
+              "time": 0.5,
+              "socket": "palm.R",
+              "label": "右掌瞬发",
+              "origin": [
+                -0.25095014305222485,
+                1.448094132505376,
+                0.5445361870232481
+              ]
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "label": "站姿",
+              "time": 0.0
+            },
+            {
+              "frame": 2,
+              "label": "开肩",
+              "time": 0.03333333333333333
+            },
+            {
+              "frame": 4,
+              "label": "抬掌瞄准",
+              "time": 0.06666666666666667
+            },
+            {
+              "frame": 6,
+              "label": "右掌瞬发",
+              "time": 0.1
+            },
+            {
+              "frame": 12,
+              "label": "左掌瞬发",
+              "time": 0.2
+            },
+            {
+              "frame": 18,
+              "label": "右掌瞬发",
+              "time": 0.3
+            },
+            {
+              "frame": 24,
+              "label": "左掌瞬发",
+              "time": 0.4
+            },
+            {
+              "frame": 30,
+              "label": "右掌瞬发",
+              "time": 0.5
+            },
+            {
+              "frame": 32,
+              "label": "并行收势",
+              "time": 0.5333333333333333
+            },
+            {
+              "frame": 42,
+              "label": "回站姿",
+              "time": 0.7
+            }
+          ],
+          "authoring": "Blender 4.5.17 LTS",
+          "upperBodyBones": [
+            "Spine",
+            "Chest",
+            "Head",
+            "Clavicle.R",
+            "Clavicle.L",
+            "UpperArm.R",
+            "UpperArm.L",
+            "Forearm.R",
+            "Forearm.L",
+            "Hand.R",
+            "Hand.L",
+            "Index.1.R",
+            "Index.2.R",
+            "Middle.1.R",
+            "Middle.2.R",
+            "Ring.1.R",
+            "Ring.2.R",
+            "Little.1.R",
+            "Little.2.R",
+            "Thumb.1.R",
+            "Thumb.2.R",
+            "Index.1.L",
+            "Index.2.L",
+            "Middle.1.L",
+            "Middle.2.L",
+            "Ring.1.L",
+            "Ring.2.L",
+            "Little.1.L",
+            "Little.2.L",
+            "Thumb.1.L",
+            "Thumb.2.L"
+          ],
+          "aiming": "Anatomical ventral palm surface and physical cannon bore face +Z"
+        },
+        {
+          "id": "JetLeft",
+          "displayName": "左侧短喷",
+          "input": "Shift",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "authoritative external movement",
+          "sourceTurnaround": null,
+          "events": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "点火",
+              "name": "jet_start",
+              "socket": "feet"
+            },
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "落脚",
+              "name": "jet_end",
+              "socket": "feet"
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "点火"
+            },
+            {
+              "frame": 3,
+              "time": 0.05,
+              "label": "离步"
+            },
+            {
+              "frame": 5,
+              "time": 0.08333333333333333,
+              "label": "喷射腾空"
+            },
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "落脚"
+            },
+            {
+              "frame": 12,
+              "time": 0.2,
+              "label": "承重缓冲"
+            },
+            {
+              "frame": 16,
+              "time": 0.26666666666666666,
+              "label": "抬身回稳"
+            },
+            {
+              "frame": 20,
+              "time": 0.3333333333333333,
+              "label": "回到瞄准"
+            }
+          ]
+        },
+        {
+          "id": "JetRight",
+          "displayName": "右侧短喷",
+          "input": "Shift",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "authoritative external movement",
+          "sourceTurnaround": null,
+          "events": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "点火",
+              "name": "jet_start",
+              "socket": "feet"
+            },
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "落脚",
+              "name": "jet_end",
+              "socket": "feet"
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "点火"
+            },
+            {
+              "frame": 3,
+              "time": 0.05,
+              "label": "离步"
+            },
+            {
+              "frame": 5,
+              "time": 0.08333333333333333,
+              "label": "喷射腾空"
+            },
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "落脚"
+            },
+            {
+              "frame": 12,
+              "time": 0.2,
+              "label": "承重缓冲"
+            },
+            {
+              "frame": 16,
+              "time": 0.26666666666666666,
+              "label": "抬身回稳"
+            },
+            {
+              "frame": 20,
+              "time": 0.3333333333333333,
+              "label": "回到瞄准"
+            }
+          ]
+        },
+        {
+          "id": "JetBack",
+          "displayName": "后向短喷",
+          "input": "Shift",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "authoritative external movement",
+          "sourceTurnaround": null,
+          "events": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "点火",
+              "name": "jet_start",
+              "socket": "feet"
+            },
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "落脚",
+              "name": "jet_end",
+              "socket": "feet"
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "点火"
+            },
+            {
+              "frame": 3,
+              "time": 0.05,
+              "label": "离步"
+            },
+            {
+              "frame": 5,
+              "time": 0.08333333333333333,
+              "label": "喷射腾空"
+            },
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "落脚"
+            },
+            {
+              "frame": 12,
+              "time": 0.2,
+              "label": "承重缓冲"
+            },
+            {
+              "frame": 16,
+              "time": 0.26666666666666666,
+              "label": "抬身回稳"
+            },
+            {
+              "frame": 20,
+              "time": 0.3333333333333333,
+              "label": "回到瞄准"
+            }
+          ]
+        },
+        {
+          "id": "HeatShot",
+          "displayName": "排热弹",
+          "input": "E",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [
+            {
+              "frame": 16,
+              "time": 0.26666666666666666,
+              "label": "排热",
+              "name": "heat_shot",
+              "socket": "palm.R",
+              "origin": [
+                -0.24658149662698386,
+                1.6192557881110647,
+                0.5384853615840355
+              ]
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "锁定"
+            },
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "蓄热"
+            },
+            {
+              "frame": 16,
+              "time": 0.26666666666666666,
+              "label": "排热"
+            },
+            {
+              "frame": 24,
+              "time": 0.4,
+              "label": "后坐"
+            },
+            {
+              "frame": 41,
+              "time": 0.6833333333333333,
+              "label": "收式"
+            }
+          ],
+          "authoring": "Blender 4.5.17 LTS",
+          "aiming": "Anatomical ventral palm surface and physical cannon bore face +Z"
+        },
+        {
+          "id": "Incinerate",
+          "displayName": "焚烧炮",
+          "input": "Q",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [
+            {
+              "frame": 33,
+              "time": 0.55,
+              "label": "光束开启",
+              "name": "beam_on",
+              "socket": "palm.R",
+              "origin": [
+                -0.04593990370631218,
+                1.404999852180481,
+                0.419999897480011
+              ]
+            },
+            {
+              "frame": 100,
+              "time": 1.6666666666666667,
+              "label": "光束关闭",
+              "name": "beam_off",
+              "socket": "palm.R",
+              "origin": [
+                -0.045939888805150986,
+                1.404999852180481,
+                0.41999995708465576
+              ]
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "开肩"
+            },
+            {
+              "frame": 22,
+              "time": 0.36666666666666664,
+              "label": "双掌并拢"
+            },
+            {
+              "frame": 33,
+              "time": 0.55,
+              "label": "光束开启"
+            },
+            {
+              "frame": 70,
+              "time": 1.1666666666666667,
+              "label": "维持引导"
+            },
+            {
+              "frame": 100,
+              "time": 1.6666666666666667,
+              "label": "光束关闭"
+            },
+            {
+              "frame": 126,
+              "time": 2.1,
+              "label": "收臂"
+            }
+          ],
+          "authoring": "Blender 4.5.17 LTS",
+          "aiming": "Anatomical ventral palm surface and physical cannon bore face +Z"
+        }
+      ]
+    },
+    {
+      "id": "cowboy",
+      "name": "醉牛仔",
+      "role": "法师",
+      "scaleHeightM": 1.81,
+      "skeleton": "HumanoidFull",
+      "model": "models/cowboy/cowboy.glb",
+      "assets": [
+        "models/cowboy/FaceAndBody.png",
+        "models/cowboy/CostumeAndSilhouette.png",
+        "models/cowboy/SignatureEquipment.png",
+        "models/cowboy/FaceAndBodyFinish.png",
+        "models/cowboy/CostumeAndSilhouetteFinish.png",
+        "models/cowboy/SignatureEquipmentFinish.png"
+      ],
+      "referenceTurnaround": "reference/03-drunken-cowboy.png",
+      "referenceTurnaroundTitle": "角色定稿三视图",
+      "referenceTurnaroundSource": "output/imagegen/heroes/03-drunken-cowboy.png",
+      "referenceTurnaroundSHA256": "b5d6513170a484f6a6dbe9a48ca15d9a1160a0afd7bb600d4d4996f96462f56a",
+      "clips": [
+        {
+          "id": "Idle",
+          "displayName": "待机",
+          "input": "move",
+          "loop": true,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "呼气"
+            },
+            {
+              "frame": 48,
+              "time": 0.8,
+              "label": "吸气"
+            },
+            {
+              "frame": 96,
+              "time": 1.6,
+              "label": "呼气"
+            }
+          ]
+        },
+        {
+          "id": "Walk",
+          "displayName": "行走",
+          "input": "move",
+          "loop": true,
+          "locomotion": {
+            "forwardAxis": "+Z",
+            "speedMetersPerSecond": 0.5541081564609961,
+            "strideMeters": 0.5541081564609961,
+            "cycleFrames": 60,
+            "direction": [
+              0,
+              1
+            ],
+            "supportFrames": 37,
+            "rightContact": 0,
+            "leftContact": 30,
+            "stepWidthMeters": 0.21,
+            "toeOutDegrees": 0,
+            "kneePlane": "forward pole, hip-to-ankle aligned"
+          },
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "右跟着地"
+            },
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "左脚经过"
+            },
+            {
+              "frame": 20,
+              "time": 0.3333333333333333,
+              "label": "左腿前送"
+            },
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "左跟着地"
+            },
+            {
+              "frame": 40,
+              "time": 0.6666666666666666,
+              "label": "右脚经过"
+            },
+            {
+              "frame": 50,
+              "time": 0.8333333333333334,
+              "label": "右腿前送"
+            },
+            {
+              "frame": 60,
+              "time": 1.0,
+              "label": "右跟着地"
+            }
+          ]
+        },
+        {
+          "id": "Run",
+          "displayName": "奔跑",
+          "input": "move",
+          "loop": true,
+          "locomotion": {
+            "forwardAxis": "+Z",
+            "speedMetersPerSecond": 2.05,
+            "strideMeters": 1.5033333333333332,
+            "cycleFrames": 44,
+            "direction": [
+              0,
+              1
+            ],
+            "supportFrames": 18,
+            "rightContact": 0,
+            "leftContact": 22,
+            "stepWidthMeters": 0.21,
+            "toeOutDegrees": 0,
+            "kneePlane": "forward pole, hip-to-ankle aligned"
+          },
+          "floorLock": false,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "右跟着地"
+            },
+            {
+              "frame": 6,
+              "time": 0.1,
+              "label": "右腿承重"
+            },
+            {
+              "frame": 12,
+              "time": 0.2,
+              "label": "右跟提起"
+            },
+            {
+              "frame": 18,
+              "time": 0.3,
+              "label": "右脚蹬离"
+            },
+            {
+              "frame": 20,
+              "time": 0.3333333333333333,
+              "label": "右侧腾空"
+            },
+            {
+              "frame": 22,
+              "time": 0.36666666666666664,
+              "label": "左跟着地"
+            },
+            {
+              "frame": 28,
+              "time": 0.4666666666666667,
+              "label": "左腿承重"
+            },
+            {
+              "frame": 34,
+              "time": 0.5666666666666667,
+              "label": "左跟提起"
+            },
+            {
+              "frame": 40,
+              "time": 0.6666666666666666,
+              "label": "左脚蹬离"
+            },
+            {
+              "frame": 42,
+              "time": 0.7,
+              "label": "左侧腾空"
+            },
+            {
+              "frame": 44,
+              "time": 0.7333333333333333,
+              "label": "右跟着地"
+            }
+          ]
+        },
+        {
+          "id": "StrafeL",
+          "displayName": "向左横移",
+          "input": "move",
+          "loop": true,
+          "locomotion": {
+            "forwardAxis": "+Z",
+            "speedMetersPerSecond": 1.38,
+            "strideMeters": 0.69,
+            "cycleFrames": 30,
+            "direction": [
+              -1,
+              0
+            ],
+            "supportFrames": 17,
+            "rightContact": 0,
+            "leftContact": 15,
+            "stepWidthMeters": 0.485,
+            "toeOutDegrees": 0,
+            "kneePlane": "forward pole, hip-to-ankle aligned"
+          },
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "外脚探步"
+            },
+            {
+              "frame": 9,
+              "time": 0.15,
+              "label": "重心跟进"
+            },
+            {
+              "frame": 18,
+              "time": 0.3,
+              "label": "内脚收近"
+            },
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "外脚探步"
+            }
+          ]
+        },
+        {
+          "id": "StrafeR",
+          "displayName": "向右横移",
+          "input": "move",
+          "loop": true,
+          "locomotion": {
+            "forwardAxis": "+Z",
+            "speedMetersPerSecond": 1.38,
+            "strideMeters": 0.69,
+            "cycleFrames": 30,
+            "direction": [
+              1,
+              0
+            ],
+            "supportFrames": 17,
+            "rightContact": 15,
+            "leftContact": 0,
+            "stepWidthMeters": 0.485,
+            "toeOutDegrees": 0,
+            "kneePlane": "forward pole, hip-to-ankle aligned"
+          },
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "外脚探步"
+            },
+            {
+              "frame": 9,
+              "time": 0.15,
+              "label": "重心跟进"
+            },
+            {
+              "frame": 18,
+              "time": 0.3,
+              "label": "内脚收近"
+            },
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "外脚探步"
+            }
+          ]
+        },
+        {
+          "id": "Backpedal",
+          "displayName": "后撤步",
+          "input": "move",
+          "loop": true,
+          "locomotion": {
+            "forwardAxis": "+Z",
+            "speedMetersPerSecond": 1.4349999999999998,
+            "strideMeters": 1.0523333333333331,
+            "cycleFrames": 44,
+            "direction": [
+              0,
+              -1
+            ],
+            "supportFrames": 23,
+            "rightContact": 0,
+            "leftContact": 22,
+            "stepWidthMeters": 0.235,
+            "toeOutDegrees": 0,
+            "kneePlane": "forward pole, hip-to-ankle aligned"
+          },
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "右脚后探"
+            },
+            {
+              "frame": 11,
+              "time": 0.18333333333333332,
+              "label": "并步"
+            },
+            {
+              "frame": 22,
+              "time": 0.36666666666666664,
+              "label": "左脚后探"
+            },
+            {
+              "frame": 33,
+              "time": 0.55,
+              "label": "并步"
+            },
+            {
+              "frame": 44,
+              "time": 0.7333333333333333,
+              "label": "右脚后探"
+            }
+          ]
+        },
+        {
+          "id": "Jump",
+          "displayName": "起跳与落地",
+          "input": "move",
+          "loop": false,
+          "authorityHeight": true,
+          "jumpPhases": {
+            "preload": 7,
+            "takeoff": 12,
+            "apex": 24,
+            "fall": 31,
+            "land": 37,
+            "recover": 44
+          },
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [
+            {
+              "frame": 12,
+              "time": 0.2,
+              "label": "脚尖蹬离",
+              "name": "takeoff"
+            },
+            {
+              "frame": 24,
+              "time": 0.4,
+              "label": "收腿腾空",
+              "name": "apex"
+            },
+            {
+              "frame": 31,
+              "time": 0.5166666666666667,
+              "label": "下落展腿",
+              "name": "fall"
+            },
+            {
+              "frame": 37,
+              "time": 0.6166666666666667,
+              "label": "脚掌接触",
+              "name": "land"
+            },
+            {
+              "frame": 44,
+              "time": 0.7333333333333333,
+              "label": "迅速恢复",
+              "name": "recover"
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "站姿"
+            },
+            {
+              "frame": 7,
+              "time": 0.11666666666666667,
+              "label": "蹬地预备"
+            },
+            {
+              "frame": 12,
+              "time": 0.2,
+              "label": "脚尖蹬离"
+            },
+            {
+              "frame": 24,
+              "time": 0.4,
+              "label": "收腿腾空"
+            },
+            {
+              "frame": 31,
+              "time": 0.5166666666666667,
+              "label": "下落展腿"
+            },
+            {
+              "frame": 37,
+              "time": 0.6166666666666667,
+              "label": "脚掌接触"
+            },
+            {
+              "frame": 40,
+              "time": 0.6666666666666666,
+              "label": "屈膝缓冲"
+            },
+            {
+              "frame": 44,
+              "time": 0.7333333333333333,
+              "label": "迅速恢复"
+            }
+          ]
+        },
+        {
+          "id": "Hit",
+          "displayName": "受击",
+          "input": "move",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "受力"
+            },
+            {
+              "frame": 5,
+              "time": 0.08333333333333333,
+              "label": "后仰"
+            },
+            {
+              "frame": 12,
+              "time": 0.2,
+              "label": "稳住"
+            },
+            {
+              "frame": 20,
+              "time": 0.3333333333333333,
+              "label": "复位"
+            }
+          ]
+        },
+        {
+          "id": "Down",
+          "displayName": "倒地",
+          "input": "move",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "失衡"
+            },
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "折膝"
+            },
+            {
+              "frame": 27,
+              "time": 0.45,
+              "label": "跪地"
+            },
+            {
+              "frame": 48,
+              "time": 0.8,
+              "label": "伏地"
+            }
+          ]
+        },
+        {
+          "id": "BottleLob",
+          "displayName": "毒酒抛瓶",
+          "input": "LMB",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": "cowboy-toss.png",
+          "events": [
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "从腰取瓶",
+              "name": "draw_bottle",
+              "socket": "grip.R"
+            },
+            {
+              "frame": 43,
+              "time": 0.7166666666666667,
+              "label": "松手出瓶",
+              "name": "release_bottle",
+              "socket": "grip.R"
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "待投"
+            },
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "从腰取瓶"
+            },
+            {
+              "frame": 31,
+              "time": 0.5166666666666667,
+              "label": "举瓶后引"
+            },
+            {
+              "frame": 43,
+              "time": 0.7166666666666667,
+              "label": "松手出瓶"
+            },
+            {
+              "frame": 55,
+              "time": 0.9166666666666666,
+              "label": "压帽随挥"
+            },
+            {
+              "frame": 78,
+              "time": 1.3,
+              "label": "复位"
+            }
+          ]
+        },
+        {
+          "id": "DrunkenStep",
+          "displayName": "踉跄醉步",
+          "input": "Shift",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [
+            {
+              "frame": 13,
+              "time": 0.21666666666666667,
+              "label": "洒出慢酒",
+              "name": "slow_spill",
+              "socket": "feet"
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "绊步"
+            },
+            {
+              "frame": 7,
+              "time": 0.11666666666666667,
+              "label": "歪身"
+            },
+            {
+              "frame": 13,
+              "time": 0.21666666666666667,
+              "label": "洒出慢酒"
+            },
+            {
+              "frame": 26,
+              "time": 0.43333333333333335,
+              "label": "稳住帽子"
+            },
+            {
+              "frame": 40,
+              "time": 0.6666666666666666,
+              "label": "起身"
+            }
+          ]
+        },
+        {
+          "id": "CellarSnap",
+          "displayName": "响指催酿",
+          "input": "E",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [
+            {
+              "frame": 18,
+              "time": 0.3,
+              "label": "响指",
+              "name": "pool_pulse",
+              "socket": "grip.R"
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "抬腕"
+            },
+            {
+              "frame": 13,
+              "time": 0.21666666666666667,
+              "label": "扣指"
+            },
+            {
+              "frame": 18,
+              "time": 0.3,
+              "label": "响指"
+            },
+            {
+              "frame": 32,
+              "time": 0.5333333333333333,
+              "label": "垂腕"
+            }
+          ]
+        },
+        {
+          "id": "RollingCask",
+          "displayName": "滚桶谢客",
+          "input": "Q",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [
+            {
+              "frame": 16,
+              "time": 0.26666666666666666,
+              "label": "卸下背桶",
+              "name": "unstrap",
+              "socket": "back"
+            },
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "酒桶着地",
+              "name": "place_cask",
+              "socket": "feet"
+            },
+            {
+              "frame": 41,
+              "time": 0.6833333333333333,
+              "label": "靴跟踢桶",
+              "name": "kick_cask",
+              "socket": "feet"
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0,
+              "label": "扶桶"
+            },
+            {
+              "frame": 16,
+              "time": 0.26666666666666666,
+              "label": "卸下背桶"
+            },
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "酒桶着地"
+            },
+            {
+              "frame": 41,
+              "time": 0.6833333333333333,
+              "label": "靴跟踢桶"
+            },
+            {
+              "frame": 54,
+              "time": 0.9,
+              "label": "收腿"
+            },
+            {
+              "frame": 77,
+              "time": 1.2833333333333334,
+              "label": "复位"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sijidou",
+      "name": "四季豆",
+      "role": "辅助",
+      "scaleHeightM": 1.6,
+      "skeleton": "HumanoidFull",
+      "model": "models/sijidou/sijidou.glb",
+      "assets": [
+        "models/sijidou/FaceAndBody.png",
+        "models/sijidou/CostumeAndSilhouette.png",
+        "models/sijidou/SignatureEquipment.png",
+        "models/sijidou/NeckShadow.png"
+      ],
+      "referenceTurnaround": "reference/04-sijidou.png",
+      "referenceTurnaroundTitle": "角色定稿三视图",
+      "referenceTurnaroundSource": "output/imagegen/heroes/04-sijidou.png",
+      "referenceTurnaroundSHA256": "d2ca0dbd5fb788eaaa6753a4bc767d9b316e991d0419a2f5c1b09edca122668f",
+      "clips": [
+        {
+          "id": "Idle",
+          "displayName": "待机",
+          "input": "move",
+          "loop": true,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "呼气"
+            },
+            {
+              "frame": 48,
+              "time": 0.8,
+              "label": "吸气"
+            },
+            {
+              "frame": 96,
+              "time": 1.6,
+              "label": "呼气"
+            }
+          ]
+        },
+        {
+          "id": "Walk",
+          "displayName": "行走",
+          "input": "move",
+          "loop": true,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "右跟着地"
+            },
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "左脚经过"
+            },
+            {
+              "frame": 20,
+              "time": 0.3333333333333333,
+              "label": "左腿前送"
+            },
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "左跟着地"
+            },
+            {
+              "frame": 40,
+              "time": 0.6666666666666666,
+              "label": "右脚经过"
+            },
+            {
+              "frame": 50,
+              "time": 0.8333333333333334,
+              "label": "右腿前送"
+            },
+            {
+              "frame": 60,
+              "time": 1.0,
+              "label": "右跟着地"
+            }
+          ],
+          "locomotion": {
+            "forwardAxis": "+Z",
+            "speedMetersPerSecond": 0.5830832168188766,
+            "strideMeters": 0.5830832168188766,
+            "cycleFrames": 60,
+            "direction": [
+              0,
+              1
+            ],
+            "supportFrames": 37,
+            "rightContact": 0,
+            "leftContact": 30,
+            "stepWidthMeters": 0.14,
+            "toeOutDegrees": 0,
+            "kneePlane": "forward pole, hip-to-ankle aligned"
+          }
+        },
+        {
+          "id": "Run",
+          "displayName": "奔跑",
+          "input": "move",
+          "loop": true,
+          "locomotion": {
+            "forwardAxis": "+Z",
+            "speedMetersPerSecond": 2.27,
+            "strideMeters": 1.2106666666666666,
+            "cycleFrames": 32,
+            "supportFrames": 12,
+            "rightContact": 0,
+            "leftContact": 16,
+            "stepWidthMeters": 0.14,
+            "toeOutDegrees": 2,
+            "kneePlane": "forward sagittal, hip-to-ankle aligned"
+          },
+          "floorLock": false,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "右跟着地"
+            },
+            {
+              "frame": 4,
+              "time": 0.06666666666666667,
+              "label": "右腿承重"
+            },
+            {
+              "frame": 8,
+              "time": 0.13333333333333333,
+              "label": "右跟提起"
+            },
+            {
+              "frame": 12,
+              "time": 0.2,
+              "label": "右脚蹬离"
+            },
+            {
+              "frame": 14,
+              "time": 0.23333333333333334,
+              "label": "右侧腾空"
+            },
+            {
+              "frame": 16,
+              "time": 0.26666666666666666,
+              "label": "左跟着地"
+            },
+            {
+              "frame": 20,
+              "time": 0.3333333333333333,
+              "label": "左腿承重"
+            },
+            {
+              "frame": 24,
+              "time": 0.4,
+              "label": "左跟提起"
+            },
+            {
+              "frame": 28,
+              "time": 0.4666666666666667,
+              "label": "左脚蹬离"
+            },
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "左侧腾空"
+            },
+            {
+              "frame": 32,
+              "time": 0.5333333333333333,
+              "label": "右跟着地"
+            }
+          ]
+        },
+        {
+          "id": "StrafeL",
+          "displayName": "向左横移",
+          "input": "move",
+          "loop": true,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "外脚探步"
+            },
+            {
+              "frame": 9,
+              "time": 0.15,
+              "label": "重心跟进"
+            },
+            {
+              "frame": 18,
+              "time": 0.3,
+              "label": "内脚收近"
+            },
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "外脚探步"
+            }
+          ],
+          "locomotion": {
+            "forwardAxis": "+Z",
+            "speedMetersPerSecond": 1.26,
+            "strideMeters": 0.63,
+            "cycleFrames": 30,
+            "direction": [
+              -1,
+              0
+            ],
+            "supportFrames": 17,
+            "rightContact": 0,
+            "leftContact": 15,
+            "stepWidthMeters": 0.455,
+            "toeOutDegrees": 0,
+            "kneePlane": "forward pole, hip-to-ankle aligned"
+          }
+        },
+        {
+          "id": "StrafeR",
+          "displayName": "向右横移",
+          "input": "move",
+          "loop": true,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "外脚探步"
+            },
+            {
+              "frame": 9,
+              "time": 0.15,
+              "label": "重心跟进"
+            },
+            {
+              "frame": 18,
+              "time": 0.3,
+              "label": "内脚收近"
+            },
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "外脚探步"
+            }
+          ],
+          "locomotion": {
+            "forwardAxis": "+Z",
+            "speedMetersPerSecond": 1.26,
+            "strideMeters": 0.63,
+            "cycleFrames": 30,
+            "direction": [
+              1,
+              0
+            ],
+            "supportFrames": 17,
+            "rightContact": 15,
+            "leftContact": 0,
+            "stepWidthMeters": 0.455,
+            "toeOutDegrees": 0,
+            "kneePlane": "forward pole, hip-to-ankle aligned"
+          }
+        },
+        {
+          "id": "Backpedal",
+          "displayName": "后撤步",
+          "input": "move",
+          "loop": true,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "右脚后探"
+            },
+            {
+              "frame": 11,
+              "time": 0.18333333333333332,
+              "label": "并步"
+            },
+            {
+              "frame": 22,
+              "time": 0.36666666666666664,
+              "label": "左脚后探"
+            },
+            {
+              "frame": 33,
+              "time": 0.55,
+              "label": "并步"
+            },
+            {
+              "frame": 44,
+              "time": 0.7333333333333333,
+              "label": "右脚后探"
+            }
+          ],
+          "locomotion": {
+            "forwardAxis": "+Z",
+            "speedMetersPerSecond": 1.589,
+            "strideMeters": 1.1652666666666665,
+            "cycleFrames": 44,
+            "direction": [
+              0,
+              -1
+            ],
+            "supportFrames": 23,
+            "rightContact": 0,
+            "leftContact": 22,
+            "stepWidthMeters": 0.165,
+            "toeOutDegrees": 0,
+            "kneePlane": "forward pole, hip-to-ankle aligned"
+          }
+        },
+        {
+          "id": "Jump",
+          "displayName": "起跳与落地",
+          "input": "move",
+          "loop": false,
+          "authorityHeight": true,
+          "jumpPhases": {
+            "preload": 7,
+            "takeoff": 12,
+            "apex": 24,
+            "fall": 31,
+            "land": 37,
+            "recover": 44
+          },
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [
+            {
+              "frame": 12,
+              "time": 0.2,
+              "label": "脚尖蹬离",
+              "name": "takeoff"
+            },
+            {
+              "frame": 24,
+              "time": 0.4,
+              "label": "收腿腾空",
+              "name": "apex"
+            },
+            {
+              "frame": 31,
+              "time": 0.5166666666666667,
+              "label": "下落展腿",
+              "name": "fall"
+            },
+            {
+              "frame": 37,
+              "time": 0.6166666666666667,
+              "label": "脚掌接触",
+              "name": "land"
+            },
+            {
+              "frame": 44,
+              "time": 0.7333333333333333,
+              "label": "迅速恢复",
+              "name": "recover"
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "站姿"
+            },
+            {
+              "frame": 7,
+              "time": 0.11666666666666667,
+              "label": "蹬地预备"
+            },
+            {
+              "frame": 12,
+              "time": 0.2,
+              "label": "脚尖蹬离"
+            },
+            {
+              "frame": 24,
+              "time": 0.4,
+              "label": "收腿腾空"
+            },
+            {
+              "frame": 31,
+              "time": 0.5166666666666667,
+              "label": "下落展腿"
+            },
+            {
+              "frame": 37,
+              "time": 0.6166666666666667,
+              "label": "脚掌接触"
+            },
+            {
+              "frame": 40,
+              "time": 0.6666666666666666,
+              "label": "屈膝缓冲"
+            },
+            {
+              "frame": 44,
+              "time": 0.7333333333333333,
+              "label": "迅速恢复"
+            }
+          ]
+        },
+        {
+          "id": "Hit",
+          "displayName": "受击",
+          "input": "move",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "受力"
+            },
+            {
+              "frame": 5,
+              "time": 0.08333333333333333,
+              "label": "后仰"
+            },
+            {
+              "frame": 12,
+              "time": 0.2,
+              "label": "稳住"
+            },
+            {
+              "frame": 20,
+              "time": 0.3333333333333333,
+              "label": "复位"
+            }
+          ]
+        },
+        {
+          "id": "Down",
+          "displayName": "倒地",
+          "input": "move",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "失衡"
+            },
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "折膝"
+            },
+            {
+              "frame": 27,
+              "time": 0.45,
+              "label": "跪地"
+            },
+            {
+              "frame": 48,
+              "time": 0.8,
+              "label": "伏地"
+            }
+          ]
+        },
+        {
+          "id": "SeedFlick",
+          "displayName": "弹豆",
+          "input": "LMB",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [
+            {
+              "frame": 17,
+              "time": 0.2833333333333333,
+              "label": "弹出",
+              "name": "seed_fire",
+              "socket": "grip.R"
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "取豆"
+            },
+            {
+              "frame": 10,
+              "time": 0.16666666666666666,
+              "label": "指尖蓄力"
+            },
+            {
+              "frame": 17,
+              "time": 0.2833333333333333,
+              "label": "弹出"
+            },
+            {
+              "frame": 34,
+              "time": 0.5666666666666667,
+              "label": "复位"
+            }
+          ]
+        },
+        {
+          "id": "ScoutBell",
+          "displayName": "问路铃",
+          "input": "Shift",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [
+            {
+              "frame": 18,
+              "time": 0.3,
+              "label": "摇铃",
+              "name": "reveal_ping",
+              "socket": "bell.L"
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "摘铃"
+            },
+            {
+              "frame": 13,
+              "time": 0.21666666666666667,
+              "label": "抬铃"
+            },
+            {
+              "frame": 18,
+              "time": 0.3,
+              "label": "摇铃"
+            },
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "铃声消散"
+            },
+            {
+              "frame": 42,
+              "time": 0.7,
+              "label": "复位"
+            }
+          ]
+        },
+        {
+          "id": "GreenRemedy",
+          "displayName": "回春豆",
+          "input": "E",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [
+            {
+              "frame": 13,
+              "time": 0.21666666666666667,
+              "label": "双手捧豆",
+              "name": "draw_seed",
+              "socket": "grip.L"
+            },
+            {
+              "frame": 24,
+              "time": 0.4,
+              "label": "送出治疗豆",
+              "name": "heal_seed",
+              "socket": "grip.L"
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "取荚"
+            },
+            {
+              "frame": 13,
+              "time": 0.21666666666666667,
+              "label": "双手捧豆"
+            },
+            {
+              "frame": 24,
+              "time": 0.4,
+              "label": "送出治疗豆"
+            },
+            {
+              "frame": 37,
+              "time": 0.6166666666666667,
+              "label": "随手"
+            },
+            {
+              "frame": 49,
+              "time": 0.8166666666666667,
+              "label": "复位"
+            }
+          ]
+        },
+        {
+          "id": "VineGarden",
+          "displayName": "搭豆架",
+          "input": "Q",
+          "loop": false,
+          "floorLock": true,
+          "rootMotion": "inPlace",
+          "sourceTurnaround": null,
+          "events": [
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "入土",
+              "name": "plant",
+              "socket": "feet"
+            },
+            {
+              "frame": 59,
+              "time": 0.9833333333333333,
+              "label": "开花",
+              "name": "garden_on",
+              "socket": "feet"
+            }
+          ],
+          "keyframes": [
+            {
+              "frame": 0,
+              "time": 0.0,
+              "label": "护苗"
+            },
+            {
+              "frame": 14,
+              "time": 0.23333333333333334,
+              "label": "俯身"
+            },
+            {
+              "frame": 22,
+              "time": 0.36666666666666664,
+              "label": "落膝送苗"
+            },
+            {
+              "frame": 30,
+              "time": 0.5,
+              "label": "入土"
+            },
+            {
+              "frame": 33,
+              "time": 0.55,
+              "label": "按实"
+            },
+            {
+              "frame": 36,
+              "time": 0.6,
+              "label": "移开手指"
+            },
+            {
+              "frame": 39,
+              "time": 0.65,
+              "label": "揭手"
+            },
+            {
+              "frame": 45,
+              "time": 0.75,
+              "label": "抬枝"
+            },
+            {
+              "frame": 59,
+              "time": 0.9833333333333333,
+              "label": "开花"
+            },
+            {
+              "frame": 64,
+              "time": 1.0666666666666667,
+              "label": "展臂"
+            },
+            {
+              "frame": 82,
+              "time": 1.3666666666666667,
+              "label": "收势"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

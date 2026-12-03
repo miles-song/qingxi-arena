@@ -1,0 +1,1319 @@
+{
+  "schemaVersion": "1.0",
+  "name": "青溪茶埠模块库",
+  "units": "meters",
+  "upAxis": "Y",
+  "origin": "沿用场景节点的局部原点。坡道沿局部 +Z 升高，金库面朝局部 −Z；帆船和岸基以码头地面线为高程基准。",
+  "layout": "../layout.json",
+  "assets": [
+    {
+      "id": "platform",
+      "name": "河埠石台",
+      "category": "地形",
+      "file": "platform.glb",
+      "sceneNodes": [
+        "WestTerrace",
+        "EastTerrace"
+      ],
+      "localBounds": {
+        "min": [
+          -4.507,
+          0.0,
+          -6.0
+        ],
+        "max": [
+          4.507,
+          2.6,
+          6.18
+        ]
+      }
+    },
+    {
+      "id": "tea-thicket",
+      "name": "茶竹藏身丛",
+      "category": "植被",
+      "file": "tea-thicket.glb",
+      "sceneNodes": [
+        "WestOuterGrass0Clump0",
+        "WestOuterGrass0Clump1",
+        "WestOuterGrass0Clump2",
+        "WestOuterGrass1Clump0",
+        "WestOuterGrass1Clump1",
+        "WestOuterGrass1Clump2",
+        "WestOuterGrass2Clump0",
+        "WestOuterGrass2Clump1",
+        "WestOuterGrass2Clump2",
+        "WestNorthApproachGrassClump0",
+        "WestNorthApproachGrassClump1",
+        "WestNorthApproachGrassClump2",
+        "WestSouthApproachGrassClump0",
+        "WestSouthApproachGrassClump1",
+        "WestSouthApproachGrassClump2",
+        "EastOuterGrass0Clump0",
+        "EastOuterGrass0Clump1",
+        "EastOuterGrass0Clump2",
+        "EastOuterGrass1Clump0",
+        "EastOuterGrass1Clump1",
+        "EastOuterGrass1Clump2",
+        "EastOuterGrass2Clump0",
+        "EastOuterGrass2Clump1",
+        "EastOuterGrass2Clump2",
+        "EastNorthApproachGrassClump0",
+        "EastNorthApproachGrassClump1",
+        "EastNorthApproachGrassClump2",
+        "EastSouthApproachGrassClump0",
+        "EastSouthApproachGrassClump1",
+        "EastSouthApproachGrassClump2"
+      ],
+      "localBounds": {
+        "min": [
+          -1.34,
+          0.018,
+          -1.16
+        ],
+        "max": [
+          1.34,
+          1.71608,
+          1.16
+        ]
+      }
+    },
+    {
+      "id": "innerspine-wall",
+      "name": "石砌分路墙 · InnerSpine",
+      "category": "掩体",
+      "file": "innerspine-wall.glb",
+      "sceneNodes": [
+        "WestInnerSpine",
+        "EastInnerSpine"
+      ],
+      "localBounds": {
+        "min": [
+          -0.695,
+          0.0,
+          -4.82
+        ],
+        "max": [
+          0.695,
+          1.86,
+          4.82
+        ]
+      }
+    },
+    {
+      "id": "ramp",
+      "name": "河埠坡道",
+      "category": "地形",
+      "file": "ramp.glb",
+      "sceneNodes": [
+        "WestNorthRamp",
+        "WestSouthRamp",
+        "EastNorthRamp",
+        "EastSouthRamp"
+      ],
+      "localBounds": {
+        "min": [
+          -4.5,
+          -0.45,
+          -4.5
+        ],
+        "max": [
+          4.5,
+          2.40687,
+          4.5
+        ]
+      }
+    },
+    {
+      "id": "spawn-wall",
+      "name": "出生区掩墙",
+      "category": "掩体",
+      "file": "spawn-wall.glb",
+      "sceneNodes": [
+        "WestNorthSpawnScreen",
+        "WestSouthSpawnScreen",
+        "EastNorthSpawnScreen",
+        "EastSouthSpawnScreen"
+      ],
+      "localBounds": {
+        "min": [
+          -1.52,
+          0.0,
+          -0.645
+        ],
+        "max": [
+          1.52,
+          1.9,
+          0.645
+        ]
+      }
+    },
+    {
+      "id": "parapet",
+      "name": "石台矮墙",
+      "category": "掩体",
+      "file": "parapet.glb",
+      "sceneNodes": [
+        "WestNorthQuayParapet",
+        "WestSouthQuayParapet",
+        "EastNorthQuayParapet",
+        "EastSouthQuayParapet"
+      ],
+      "localBounds": {
+        "min": [
+          -0.595,
+          0.0,
+          -1.72
+        ],
+        "max": [
+          0.595,
+          1.1,
+          1.72
+        ]
+      }
+    },
+    {
+      "id": "lanespine-wall",
+      "name": "石砌分路墙 · LaneSpine",
+      "category": "掩体",
+      "file": "lanespine-wall.glb",
+      "sceneNodes": [
+        "WestNorthLaneSpine",
+        "WestSouthLaneSpine",
+        "EastNorthLaneSpine",
+        "EastSouthLaneSpine"
+      ],
+      "localBounds": {
+        "min": [
+          -0.695,
+          0.0,
+          -3.72
+        ],
+        "max": [
+          0.695,
+          2.1,
+          3.72
+        ]
+      }
+    },
+    {
+      "id": "lanewing-wall",
+      "name": "石砌分路墙 · LaneWing",
+      "category": "掩体",
+      "file": "lanewing-wall.glb",
+      "sceneNodes": [
+        "WestNorthLaneWing",
+        "WestSouthLaneWing",
+        "EastNorthLaneWing",
+        "EastSouthLaneWing"
+      ],
+      "localBounds": {
+        "min": [
+          -2.47,
+          0.0,
+          -0.67
+        ],
+        "max": [
+          2.47,
+          2.1,
+          0.67
+        ]
+      }
+    },
+    {
+      "id": "tea-stall",
+      "name": "靛蓝布篷茶摊",
+      "category": "掩体",
+      "file": "tea-stall.glb",
+      "sceneNodes": [
+        "WestNorthTeaStall",
+        "WestSouthTeaStall",
+        "EastNorthTeaStall",
+        "EastSouthTeaStall"
+      ],
+      "localBounds": {
+        "min": [
+          -1.65,
+          0.03,
+          -0.9175
+        ],
+        "max": [
+          1.65,
+          2.6,
+          0.9175
+        ]
+      }
+    },
+    {
+      "id": "power-crate-intact",
+      "name": "能量茶箱 · 完好",
+      "category": "补给",
+      "file": "power-crate-intact.glb",
+      "sceneNodes": [
+        "WestNorthPowerCrate",
+        "WestSouthPowerCrate",
+        "EastNorthPowerCrate",
+        "EastSouthPowerCrate"
+      ],
+      "localBounds": {
+        "min": [
+          -0.595056,
+          0.0,
+          -0.646049
+        ],
+        "max": [
+          0.595056,
+          1.05684,
+          0.646049
+        ]
+      },
+      "grade": "intact",
+      "triangles": 3302,
+      "bytes": 263032,
+      "sha256": "fd5a5f25fcbec0df8f352786e496384ef4f3ed9c1bacdc959da090dc75becd3c",
+      "parts": {
+        "WoodBraces": "brace",
+        "WoodPlanks": "panel",
+        "WoodHardware": "hardware",
+        "PowerEmblem": "emblem"
+      },
+      "transition": null
+    },
+    {
+      "id": "resource-pad",
+      "name": "茶印基座",
+      "category": "补给",
+      "file": "resource-pad.glb",
+      "sceneNodes": [
+        "WestResourcePad",
+        "EastResourcePad"
+      ],
+      "localBounds": {
+        "min": [
+          -1.05,
+          0.012,
+          -1.05
+        ],
+        "max": [
+          1.05,
+          0.14,
+          1.05
+        ]
+      }
+    },
+    {
+      "id": "freight-crate",
+      "name": "货运茶箱",
+      "category": "掩体",
+      "file": "freight-crate.glb",
+      "sceneNodes": [
+        "NorthMarketFreightCrate0",
+        "NorthMarketFreightCrate1",
+        "NorthMarketFreightCrate2",
+        "SouthMarketFreightCrate0",
+        "SouthMarketFreightCrate1",
+        "SouthMarketFreightCrate2"
+      ],
+      "localBounds": {
+        "min": [
+          -0.499,
+          0.04,
+          -0.514
+        ],
+        "max": [
+          0.499,
+          0.86,
+          0.514
+        ]
+      }
+    },
+    {
+      "id": "vault-north-intact",
+      "name": "北队金库 · 完好",
+      "category": "目标",
+      "file": "vault-north-intact.glb",
+      "sceneNodes": [
+        "NorthVault"
+      ],
+      "localBounds": {
+        "min": [
+          -1.38,
+          0.0,
+          -1.13065
+        ],
+        "max": [
+          1.38,
+          1.931,
+          1.06
+        ]
+      }
+    },
+    {
+      "id": "pennant-north",
+      "name": "北队赤陶旗",
+      "category": "地标",
+      "file": "pennant-north.glb",
+      "sceneNodes": [
+        "northBanner-4.5",
+        "northBanner4.5"
+      ],
+      "localBounds": {
+        "min": [
+          -0.075,
+          0.0,
+          -0.075
+        ],
+        "max": [
+          0.92,
+          3.75,
+          0.1
+        ]
+      }
+    },
+    {
+      "id": "vault-south-intact",
+      "name": "南队金库 · 完好",
+      "category": "目标",
+      "file": "vault-south-intact.glb",
+      "sceneNodes": [
+        "SouthVault"
+      ],
+      "localBounds": {
+        "min": [
+          -1.38,
+          0.0,
+          -1.13065
+        ],
+        "max": [
+          1.38,
+          1.931,
+          1.06
+        ]
+      }
+    },
+    {
+      "id": "pennant-south",
+      "name": "南队靛蓝旗",
+      "category": "地标",
+      "file": "pennant-south.glb",
+      "sceneNodes": [
+        "southBanner-4.5",
+        "southBanner4.5"
+      ],
+      "localBounds": {
+        "min": [
+          -0.075,
+          0.0,
+          -0.075
+        ],
+        "max": [
+          0.92,
+          3.75,
+          0.1
+        ]
+      }
+    },
+    {
+      "id": "creek",
+      "name": "外围溪面",
+      "category": "布景",
+      "file": "creek.glb",
+      "sceneNodes": [
+        "OuterCreek"
+      ],
+      "localBounds": {
+        "min": [
+          -50.7961,
+          -1.45,
+          -50.0
+        ],
+        "max": [
+          50.57969,
+          -1.43,
+          50.0
+        ]
+      }
+    },
+    {
+      "id": "dock-foundation",
+      "name": "码头护岸",
+      "category": "布景",
+      "file": "dock-foundation.glb",
+      "sceneNodes": [
+        "DockFoundations"
+      ],
+      "localBounds": {
+        "min": [
+          -30.337,
+          -1.5,
+          -30.337
+        ],
+        "max": [
+          30.337,
+          0.3,
+          30.337
+        ]
+      }
+    },
+    {
+      "id": "storehouse",
+      "name": "沿河茶仓",
+      "category": "布景",
+      "file": "storehouse.glb",
+      "sceneNodes": [
+        "RiversideStorehouse0",
+        "RiversideStorehouse1",
+        "RiversideStorehouse2",
+        "RiversideStorehouse3",
+        "RiversideStorehouse4",
+        "RiversideStorehouse5",
+        "RiversideStorehouse6",
+        "RiversideStorehouse7",
+        "RiversideStorehouse8",
+        "RiversideStorehouse9",
+        "RiversideStorehouse10"
+      ],
+      "localBounds": {
+        "min": [
+          -3.8,
+          -0.62,
+          -2.71526
+        ],
+        "max": [
+          3.8,
+          5.295,
+          2.71526
+        ]
+      }
+    },
+    {
+      "id": "sampan",
+      "name": "运茶帆船",
+      "category": "布景",
+      "file": "sampan.glb",
+      "sceneNodes": [
+        "CargoSampan0",
+        "CargoSampan1",
+        "CargoSampan2"
+      ],
+      "localBounds": {
+        "min": [
+          -0.98,
+          -1.31,
+          -2.55
+        ],
+        "max": [
+          1.92412,
+          3.68,
+          3.1
+        ]
+      }
+    },
+    {
+      "id": "riverbank",
+      "name": "沿河岸基",
+      "category": "布景",
+      "file": "riverbank.glb",
+      "sceneNodes": [
+        "FarBank0",
+        "FarBank1",
+        "FarBank2",
+        "FarBank3"
+      ],
+      "localBounds": {
+        "min": [
+          -32.5,
+          -1.3,
+          -10.0
+        ],
+        "max": [
+          32.5,
+          -0.52,
+          10.0
+        ]
+      }
+    },
+    {
+      "id": "bank-tree",
+      "name": "沿河乔木",
+      "category": "布景",
+      "file": "bank-tree.glb",
+      "sceneNodes": [
+        "BankWillow0",
+        "BankWillow1",
+        "BankWillow2",
+        "BankWillow3",
+        "BankWillow4",
+        "BankWillow5",
+        "BankWillow6",
+        "BankWillow7",
+        "BankWillow8",
+        "BankWillow9",
+        "BankWillow10",
+        "BankWillow11",
+        "BankWillow12",
+        "BankWillow13",
+        "BankWillow14",
+        "BankWillow15",
+        "BankWillow16",
+        "BankWillow17",
+        "BankWillow18",
+        "BankWillow19",
+        "BankWillow20",
+        "BankWillow21",
+        "BankWillow22",
+        "BankWillow23",
+        "BankWillow24",
+        "BankWillow25",
+        "BankWillow26",
+        "BankWillow27",
+        "BankWillow28",
+        "BankWillow29",
+        "BankWillow30",
+        "BankWillow31",
+        "BankWillow32",
+        "BankWillow33",
+        "BankWillow34",
+        "BankWillow35",
+        "BankWillow36",
+        "BankWillow37",
+        "BankWillow38",
+        "BankWillow39",
+        "BankWillow40",
+        "BankWillow41",
+        "BankWillow42",
+        "BankWillow43",
+        "BankWillow44",
+        "BankWillow45",
+        "BankWillow46",
+        "BankWillow47",
+        "BankWillow48",
+        "BankWillow49",
+        "BankWillow50",
+        "BankWillow51",
+        "BankWillow52",
+        "BankWillow53",
+        "BankWillow54",
+        "BankWillow55",
+        "BankWillow56",
+        "BankWillow57",
+        "BankWillow58",
+        "BankWillow59",
+        "BankWillow60",
+        "BankWillow61",
+        "BankWillow62",
+        "BankWillow63",
+        "BankWillow64",
+        "BankWillow65",
+        "BankWillow66",
+        "BankWillow67",
+        "BankWillow68",
+        "BankWillow69",
+        "BankWillow70",
+        "BankWillow71"
+      ],
+      "localBounds": {
+        "min": [
+          -2.65,
+          -0.57,
+          -2.06
+        ],
+        "max": [
+          2.66,
+          5.75,
+          1.78
+        ]
+      }
+    },
+    {
+      "id": "coin",
+      "name": "方孔茶钱",
+      "category": "掉落物",
+      "file": "coin.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -0.208,
+          0.0,
+          -0.208
+        ],
+        "max": [
+          0.208,
+          0.053,
+          0.208
+        ]
+      }
+    },
+    {
+      "id": "power-crate-destroyed",
+      "name": "能量茶箱 · 残骸",
+      "category": "补给",
+      "file": "power-crate-destroyed.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -0.555755,
+          0.002,
+          -0.458958
+        ],
+        "max": [
+          0.569035,
+          0.139663,
+          0.588636
+        ]
+      },
+      "grade": "destroyed",
+      "triangles": 1364,
+      "bytes": 161412,
+      "sha256": "5388ae7a2858e23d5b8757ecee2c421bac151457c4d041eb0328053550405403",
+      "parts": {
+        "WoodPlanks": "panel",
+        "WoodBraces": "brace",
+        "WoodSplinters": "splinter",
+        "PowerEmblem": "emblem"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "power-crystal",
+      "name": "可拾取的能量晶",
+      "category": "掉落物",
+      "file": "power-crystal.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -0.32,
+          0.0,
+          -0.225
+        ],
+        "max": [
+          0.28,
+          0.64,
+          0.225
+        ]
+      }
+    },
+    {
+      "id": "vault-north-damaged",
+      "name": "北队金库 · 受损",
+      "category": "目标",
+      "file": "vault-north-damaged.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.38,
+          0.0,
+          -1.13065
+        ],
+        "max": [
+          1.38,
+          2.50651,
+          1.1412
+        ]
+      }
+    },
+    {
+      "id": "vault-north-destroyed",
+      "name": "北队金库 · 破碎",
+      "category": "目标",
+      "file": "vault-north-destroyed.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.708,
+          0.0,
+          -1.548
+        ],
+        "max": [
+          1.718,
+          0.517,
+          0.99
+        ]
+      }
+    },
+    {
+      "id": "vault-south-damaged",
+      "name": "南队金库 · 受损",
+      "category": "目标",
+      "file": "vault-south-damaged.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.38,
+          0.0,
+          -1.13065
+        ],
+        "max": [
+          1.38,
+          2.50651,
+          1.1412
+        ]
+      }
+    },
+    {
+      "id": "vault-south-destroyed",
+      "name": "南队金库 · 破碎",
+      "category": "目标",
+      "file": "vault-south-destroyed.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.708,
+          0.0,
+          -1.548
+        ],
+        "max": [
+          1.718,
+          0.517,
+          0.99
+        ]
+      }
+    },
+    {
+      "id": "power-crate-chipped",
+      "name": "能量茶箱 · 掉角",
+      "category": "补给",
+      "file": "power-crate-chipped.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -0.595056,
+          0.0,
+          -0.646049
+        ],
+        "max": [
+          0.595056,
+          1.05684,
+          0.646049
+        ]
+      },
+      "grade": "chipped",
+      "triangles": 3796,
+      "bytes": 299440,
+      "sha256": "9c147b7e25c96e8a3f5a0f81b2be8635386fa1e44a8e8f232b492da76279c6d0",
+      "parts": {
+        "WoodBraces": "brace",
+        "WoodPlanks": "panel",
+        "WoodHardware": "hardware",
+        "WoodSplinters": "splinter",
+        "PowerEmblem": "emblem"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "power-crate-cracked",
+      "name": "能量茶箱 · 裂开",
+      "category": "补给",
+      "file": "power-crate-cracked.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -0.595056,
+          0.0,
+          -0.646049
+        ],
+        "max": [
+          0.595096,
+          1.0863,
+          0.646049
+        ]
+      },
+      "grade": "cracked",
+      "triangles": 4540,
+      "bytes": 348220,
+      "sha256": "3e3118cdb21795820bc0610a192c11de1e4e71b57101ef3fb80a9f6c6f7d5d6c",
+      "parts": {
+        "WoodBraces": "brace",
+        "WoodPlanks": "panel",
+        "WoodHardware": "hardware",
+        "WoodSplinters": "splinter",
+        "PowerEmblem": "emblem"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "power-crate-damaged",
+      "name": "能量茶箱 · 破损",
+      "category": "补给",
+      "file": "power-crate-damaged.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -0.595056,
+          0.0,
+          -0.646049
+        ],
+        "max": [
+          0.604096,
+          1.08384,
+          0.646049
+        ]
+      },
+      "grade": "damaged",
+      "triangles": 4292,
+      "bytes": 332416,
+      "sha256": "e4dafe5f8acc0573cd639e0af265d04773583dfd77d3604787af0279260794bf",
+      "parts": {
+        "WoodBraces": "brace",
+        "WoodPlanks": "panel",
+        "WoodHardware": "hardware",
+        "WoodSplinters": "splinter",
+        "PowerEmblem": "emblem"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "power-crate-critical",
+      "name": "能量茶箱 · 将塌",
+      "category": "补给",
+      "file": "power-crate-critical.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -0.595056,
+          0.0,
+          -0.646049
+        ],
+        "max": [
+          0.613096,
+          1.05684,
+          0.646049
+        ]
+      },
+      "grade": "critical",
+      "triangles": 3486,
+      "bytes": 285100,
+      "sha256": "682f07567672e71104f833ea90c9f2f579e7c83f28763a6442b9190b6e68bc5c",
+      "parts": {
+        "WoodBraces": "brace",
+        "WoodPlanks": "panel",
+        "WoodHardware": "hardware",
+        "WoodSplinters": "splinter",
+        "PowerEmblem": "emblem"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "market-freight-intact",
+      "name": "码头茶箱货堆 · 完好",
+      "category": "掩体",
+      "file": "market-freight-intact.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.47937,
+          0.0,
+          -0.62003
+        ],
+        "max": [
+          1.47937,
+          1.28148,
+          0.62003
+        ]
+      },
+      "grade": "intact",
+      "triangles": 9690,
+      "bytes": 631392,
+      "sha256": "84cec2e7f1aaaec150e4f614f2a6c725c80b0d42dede9789d2df14b0b383c3f5",
+      "parts": {
+        "WoodBraces": "brace",
+        "WoodPlanks": "panel",
+        "WoodHardware": "hardware"
+      },
+      "transition": null
+    },
+    {
+      "id": "market-freight-chipped",
+      "name": "码头茶箱货堆 · 掉角",
+      "category": "掩体",
+      "file": "market-freight-chipped.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.47937,
+          0.0,
+          -0.62003
+        ],
+        "max": [
+          1.47937,
+          1.28148,
+          0.62003
+        ]
+      },
+      "grade": "chipped",
+      "triangles": 10184,
+      "bytes": 666840,
+      "sha256": "2151958baa8896da00d780ff1c6d99e0992da30348ff524dfe1c120c83aadae7",
+      "parts": {
+        "WoodBraces": "brace",
+        "WoodPlanks": "panel",
+        "WoodHardware": "hardware",
+        "WoodSplinters": "splinter"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "market-freight-cracked",
+      "name": "码头茶箱货堆 · 裂开",
+      "category": "掩体",
+      "file": "market-freight-cracked.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.47937,
+          0.0,
+          -0.62003
+        ],
+        "max": [
+          1.47937,
+          1.313452,
+          0.62003
+        ]
+      },
+      "grade": "cracked",
+      "triangles": 11422,
+      "bytes": 746712,
+      "sha256": "f038d1a83ae37adc06a88911cf0b4d3b335f88f32ae866d6f08584e337eda24b",
+      "parts": {
+        "WoodBraces": "brace",
+        "WoodPlanks": "panel",
+        "WoodHardware": "hardware",
+        "WoodSplinters": "splinter"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "market-freight-damaged",
+      "name": "码头茶箱货堆 · 破损",
+      "category": "掩体",
+      "file": "market-freight-damaged.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.47937,
+          0.0,
+          -0.62003
+        ],
+        "max": [
+          1.48547,
+          1.313035,
+          0.62003
+        ]
+      },
+      "grade": "damaged",
+      "triangles": 12412,
+      "bytes": 810968,
+      "sha256": "4d7011d6fd5673cf658b95e8a9eb50fb249ec42ac858042d404850334290a480",
+      "parts": {
+        "WoodBraces": "brace",
+        "WoodPlanks": "panel",
+        "WoodHardware": "hardware",
+        "WoodSplinters": "splinter"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "market-freight-critical",
+      "name": "码头茶箱货堆 · 将塌",
+      "category": "掩体",
+      "file": "market-freight-critical.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.47937,
+          0.0,
+          -0.62003
+        ],
+        "max": [
+          1.49447,
+          1.30848,
+          0.62003
+        ]
+      },
+      "grade": "critical",
+      "triangles": 11730,
+      "bytes": 773880,
+      "sha256": "8da10a31bbcb3ad474fced3ebeef5c62cb85e6d975fbd693524a400abb8f2f7f",
+      "parts": {
+        "WoodBraces": "brace",
+        "WoodPlanks": "panel",
+        "WoodHardware": "hardware",
+        "WoodSplinters": "splinter"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "market-freight-destroyed",
+      "name": "码头茶箱货堆 · 残骸",
+      "category": "掩体",
+      "file": "market-freight-destroyed.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.422583,
+          0.002,
+          -0.422376
+        ],
+        "max": [
+          1.41825,
+          0.139654,
+          0.458931
+        ]
+      },
+      "grade": "destroyed",
+      "triangles": 3720,
+      "bytes": 314996,
+      "sha256": "8e5e97f6530c2d81dbcb49da5b10c31b28a424869c1ca4649784a871f88df791",
+      "parts": {
+        "WoodPlanks": "panel",
+        "WoodBraces": "brace",
+        "WoodSplinters": "splinter"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "tea-stall-intact",
+      "name": "青布茶摊 · 完好",
+      "category": "掩体",
+      "file": "tea-stall-intact.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.63,
+          0.04,
+          -0.89
+        ],
+        "max": [
+          1.63,
+          2.5885,
+          0.89
+        ]
+      },
+      "grade": "intact",
+      "triangles": 5040,
+      "bytes": 362444,
+      "sha256": "1adeb74cd1624ff51c5183f909350686a4c44643d48fc3514f5ebb094da3d4e3",
+      "parts": {
+        "WoodPlanks": "panel",
+        "WoodBraces": "brace",
+        "WoodHardware": "hardware",
+        "StallCloth": "cloth"
+      },
+      "transition": null
+    },
+    {
+      "id": "tea-stall-chipped",
+      "name": "青布茶摊 · 掉角",
+      "category": "掩体",
+      "file": "tea-stall-chipped.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.63,
+          0.039796,
+          -0.89
+        ],
+        "max": [
+          1.63,
+          2.5885,
+          0.89
+        ]
+      },
+      "grade": "chipped",
+      "triangles": 5370,
+      "bytes": 393336,
+      "sha256": "1b308d6ab5011550e8afa4ada3592210f01adc0c4cc1c0a1d7a76b7c5006e2ee",
+      "parts": {
+        "WoodPlanks": "panel",
+        "WoodBraces": "brace",
+        "WoodHardware": "hardware",
+        "StallCloth": "cloth",
+        "WoodSplinters": "splinter"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "tea-stall-cracked",
+      "name": "青布茶摊 · 裂开",
+      "category": "掩体",
+      "file": "tea-stall-cracked.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.63,
+          0.039158,
+          -0.89
+        ],
+        "max": [
+          1.63,
+          2.5885,
+          0.89
+        ]
+      },
+      "grade": "cracked",
+      "triangles": 7000,
+      "bytes": 505360,
+      "sha256": "d5213c61bf6c300e517eb596e5dfea1af1a7aa816bf4ded3343e3099803ca492",
+      "parts": {
+        "WoodPlanks": "panel",
+        "WoodBraces": "brace",
+        "WoodHardware": "hardware",
+        "StallCloth": "cloth",
+        "WoodSplinters": "splinter"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "tea-stall-damaged",
+      "name": "青布茶摊 · 破损",
+      "category": "掩体",
+      "file": "tea-stall-damaged.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.63,
+          0.036457,
+          -0.89
+        ],
+        "max": [
+          1.63,
+          2.5885,
+          0.89
+        ]
+      },
+      "grade": "damaged",
+      "triangles": 6690,
+      "bytes": 488536,
+      "sha256": "b4475a26425255e5ea4fa52262b62e0f90177df81aa5ae6f2fcf70bf59b627ad",
+      "parts": {
+        "WoodPlanks": "panel",
+        "WoodBraces": "brace",
+        "WoodHardware": "hardware",
+        "StallCloth": "cloth",
+        "WoodSplinters": "splinter"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "tea-stall-critical",
+      "name": "青布茶摊 · 将塌",
+      "category": "掩体",
+      "file": "tea-stall-critical.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.63,
+          0.029318,
+          -0.89
+        ],
+        "max": [
+          1.63,
+          2.5885,
+          0.89
+        ]
+      },
+      "grade": "critical",
+      "triangles": 5202,
+      "bytes": 399928,
+      "sha256": "43d0ed5bf957695d2e3d0ee6d2a7bc1f81bbe74bb6d0b632a878a6c24620739a",
+      "parts": {
+        "WoodPlanks": "panel",
+        "WoodBraces": "brace",
+        "WoodHardware": "hardware",
+        "StallCloth": "cloth",
+        "WoodSplinters": "splinter"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    },
+    {
+      "id": "tea-stall-destroyed",
+      "name": "青布茶摊 · 残骸",
+      "category": "掩体",
+      "file": "tea-stall-destroyed.glb",
+      "sceneNodes": [],
+      "localBounds": {
+        "min": [
+          -1.367264,
+          0.002,
+          -0.660959
+        ],
+        "max": [
+          1.258118,
+          0.182638,
+          0.679903
+        ]
+      },
+      "grade": "destroyed",
+      "triangles": 2664,
+      "bytes": 251716,
+      "sha256": "099144a4a0da8dd4f18c64618c06eb3abce3a9ef79982e44dca4e805c2005366",
+      "parts": {
+        "WoodPlanks": "panel",
+        "WoodBraces": "brace",
+        "WoodSplinters": "splinter",
+        "StallCloth": "cloth"
+      },
+      "transition": {
+        "clip": "damage.transition",
+        "durationSeconds": 0.5,
+        "restFrame": 15
+      }
+    }
+  ]
+}

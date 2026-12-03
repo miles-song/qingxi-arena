@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f2ec" />
+    <link rel="icon" href="data:," />
+    <title>青溪茶埠 · 角色动作台</title>
+    <link rel="stylesheet" href="/workshop.css" />
+  </head>
+  <body>
+    <header class="mast">
+      <div class="brand"><i data-icon="box"></i><b>青溪茶埠</b></div>
+      <div class="mast-right">
+        <i data-icon="layers-3"></i><span>资产工作间</span>
+      </div>
+    </header>
+    <main>
+      <section class="heading">
+        <div><h1>角色动作台</h1></div>
+        <a class="download" id="download" download
+          ><i data-icon="download"></i>下载角色 GLB</a
+        >
+      </section>
+      <nav id="roster" aria-label="角色选择"></nav>
+      <div class="workarea">
+        <section class="viewer" aria-label="三维视窗">
+          <div class="viewer-bar">
+            <div class="bar-title"><i data-icon="scan"></i>模型视窗</div>
+            <div class="scene-controls" aria-label="场景选择">
+              <button data-scene="isolate" aria-pressed="true">独立展台</button
+              ><button data-scene="arena" aria-pressed="false">青溪茶埠</button>
+            </div>
+          </div>
+          <div id="stage">
+            <div id="surface" aria-label="可拖动的三维角色模型"></div>
+            <div class="subject">
+              <span id="hero-role"></span>
+              <h2 id="hero-name">载入中</h2>
+              <div id="hero-id"></div>
+            </div>
+            <div class="view-mode">
+              <i data-icon="video"></i
+              ><select id="view" aria-label="镜头视角">
+                <option value="front">正视</option>
+                <option value="side">侧视</option>
+                <option value="back">背视</option>
+                <option value="shoulder">肩后</option>
+                <option value="orbit">环绕</option>
+                <option value="skill">技能全景</option>
+                <option value="overview" hidden>场地全景</option>
+              </select>
+            </div>
+            <div id="message" role="status">正在载入模型…</div>
+            <div class="stage-floor">
+              <button id="compare" aria-pressed="false">
+                <i data-icon="panels-top-left"></i>原画对照
+              </button>
+            </div>
+          </div>
+          <section id="reference-panel" hidden aria-label="原画对照">
+            <div class="reference-bar">
+              <div class="bar-title">
+                <i data-icon="images"></i
+                ><label for="reference-select">原画对照</label>
+              </div>
+              <select id="reference-select"></select
+              ><a
+                id="open-reference"
+                target="_blank"
+                rel="noopener"
+                aria-label="查看原图"
+                title="查看原图"
+                ><i data-icon="external-link"></i
+              ></a>
+            </div>
+            <div id="cape-controls" hidden>
+              <span id="cape-label">披风姿态</span>
+              <div class="scene-controls" role="group" aria-labelledby="cape-label">
+                <button data-cape="action" aria-pressed="true">动作原姿</button>
+                <button data-cape="open" aria-pressed="false">舒展</button>
+                <button data-cape="closed" aria-pressed="false">收拢</button>
+              </div>
+            </div>
+            <img id="reference" alt="角色原画参考" />
+          </section>
+          <section class="transport" aria-label="播放与时间轴">
+            <div class="transport-head">
+              <div>
+                <span class="tiny-caption">当前动作</span
+                ><b id="clip-name">—</b>
+              </div>
+              <div class="play-options">
+                <label class="switch-label"
+                  ><input id="fx" type="checkbox" checked />技能效果</label
+                ><select id="speed" aria-label="播放速度">
+                  <option value="0.25">0.25×</option>
+                  <option value="0.5">0.5×</option>
+                  <option value="1" selected>1.0×</option>
+                  <option value="1.5">1.5×</option>
+                  <option value="2">2.0×</option>
+                </select>
+              </div>
+            </div>
+            <div class="transport-line">
+              <button
+                id="prev-key"
+                class="icon-btn"
+                aria-label="上一关键帧"
+                title="上一关键帧"
+              >
+                <i data-icon="skip-back"></i></button
+              ><button id="play" class="play" aria-label="播放">
+                <i data-icon="play"></i></button
+              ><button
+                id="next-key"
+                class="icon-btn"
+                aria-label="下一关键帧"
+                title="下一关键帧"
+              >
+                <i data-icon="skip-forward"></i>
+              </button>
+              <div class="track">
+                <input
+                  type="range"
+                  id="scrub"
+                  min="0"
+                  max="1"
+                  value="0"
+                  step="1"
+                  aria-label="定位帧"
+                />
+                <div id="ticks" aria-hidden="true"></div>
+              </div>
+              <div class="frame">
+                <b id="frame">000</b
+                ><span> / <span id="end-frame">000</span> F</span>
+              </div>
+            </div>
+          </section>
+        </section>
+        <aside class="inspector">
+          <section>
+            <div class="section-heading">
+              <h2>动作库</h2>
+              <span id="clip-count"></span>
+            </div>
+            <div class="clip-tabs" aria-label="动作分类">
+              <button data-group="all" aria-pressed="true">全部</button
+              ><button data-group="skill" aria-pressed="false">技能</button
+              ><button data-group="move" aria-pressed="false">基础</button>
+            </div>
+            <div id="clips" aria-label="选择动作"></div>
+          </section>
+          <section class="markers">
+            <div class="section-heading">
+              <h2>关键帧与事件</h2>
+              <i data-icon="waypoints"></i>
+            </div>
+            <div id="events"></div>
+          </section>
+        </aside>
+      </div>
+    </main>
+    <script type="module" src="/workshop.js"></script>
+  </body>
+</html>

@@ -1,0 +1,2300 @@
+{
+  "schemaVersion": "2.0",
+  "units": "meters",
+  "upAxis": "Y",
+  "sourceLayoutSha256": "75739c4c0cc2d5992f586391902f480be5f5e0f98030ed1a7b7e5437f6316b78",
+  "transforms": "Apply position, yawDegrees about +Y, and scale once to the GLB root.",
+  "physicsSource": "arena/dist/layout.json",
+  "instances": [
+    {
+      "id": "WestTerraceDetailV2",
+      "assetId": "terrace-cladding",
+      "hideNodes": [
+        "WestTerrace"
+      ],
+      "position": [
+        -20.0,
+        0.0,
+        0.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "platform",
+      "visualOnly": true
+    },
+    {
+      "id": "WestInnerSpineDetailV2",
+      "assetId": "wall-inner",
+      "hideNodes": [
+        "WestInnerSpine"
+      ],
+      "position": [
+        -10.5,
+        0.0,
+        0.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "innerspine-wall",
+      "visualOnly": true
+    },
+    {
+      "id": "WestNorthRampDetailV2",
+      "assetId": "ramp-cladding",
+      "hideNodes": [
+        "WestNorthRamp"
+      ],
+      "position": [
+        -20.0,
+        0.0,
+        -10.5
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "ramp",
+      "visualOnly": true
+    },
+    {
+      "id": "WestNorthSpawnScreenDetailV2",
+      "assetId": "wall-spawn",
+      "hideNodes": [
+        "WestNorthSpawnScreen"
+      ],
+      "position": [
+        -2.85,
+        0.0,
+        -19.3
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "spawn-wall",
+      "visualOnly": true
+    },
+    {
+      "id": "WestNorthQuayParapetDetailV2",
+      "assetId": "wall-parapet",
+      "hideNodes": [
+        "WestNorthQuayParapet"
+      ],
+      "position": [
+        -23.65,
+        2.4,
+        -2.8
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "parapet",
+      "visualOnly": true
+    },
+    {
+      "id": "WestNorthLaneSpineDetailV2",
+      "assetId": "wall-lane",
+      "hideNodes": [
+        "WestNorthLaneSpine"
+      ],
+      "position": [
+        -10.5,
+        0.0,
+        -12.4
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "lanespine-wall",
+      "visualOnly": true
+    },
+    {
+      "id": "WestNorthLaneWingDetailV2",
+      "assetId": "wall-wing",
+      "hideNodes": [
+        "WestNorthLaneWing"
+      ],
+      "position": [
+        -12.65,
+        0.0,
+        -15.45
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "lanewing-wall",
+      "visualOnly": true
+    },
+    {
+      "id": "WestSouthRampDetailV2",
+      "assetId": "ramp-cladding",
+      "hideNodes": [
+        "WestSouthRamp"
+      ],
+      "position": [
+        -20.0,
+        0.0,
+        10.5
+      ],
+      "yawDegrees": 180,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "ramp",
+      "visualOnly": true
+    },
+    {
+      "id": "WestSouthSpawnScreenDetailV2",
+      "assetId": "wall-spawn",
+      "hideNodes": [
+        "WestSouthSpawnScreen"
+      ],
+      "position": [
+        -2.85,
+        0.0,
+        19.3
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "spawn-wall",
+      "visualOnly": true
+    },
+    {
+      "id": "WestSouthQuayParapetDetailV2",
+      "assetId": "wall-parapet",
+      "hideNodes": [
+        "WestSouthQuayParapet"
+      ],
+      "position": [
+        -23.65,
+        2.4,
+        2.8
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "parapet",
+      "visualOnly": true
+    },
+    {
+      "id": "WestSouthLaneSpineDetailV2",
+      "assetId": "wall-lane",
+      "hideNodes": [
+        "WestSouthLaneSpine"
+      ],
+      "position": [
+        -10.5,
+        0.0,
+        12.4
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "lanespine-wall",
+      "visualOnly": true
+    },
+    {
+      "id": "WestSouthLaneWingDetailV2",
+      "assetId": "wall-wing",
+      "hideNodes": [
+        "WestSouthLaneWing"
+      ],
+      "position": [
+        -12.65,
+        0.0,
+        15.45
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "lanewing-wall",
+      "visualOnly": true
+    },
+    {
+      "id": "EastTerraceDetailV2",
+      "assetId": "terrace-cladding",
+      "hideNodes": [
+        "EastTerrace"
+      ],
+      "position": [
+        20.0,
+        0.0,
+        0.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "platform",
+      "visualOnly": true
+    },
+    {
+      "id": "EastInnerSpineDetailV2",
+      "assetId": "wall-inner",
+      "hideNodes": [
+        "EastInnerSpine"
+      ],
+      "position": [
+        10.5,
+        0.0,
+        0.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "innerspine-wall",
+      "visualOnly": true
+    },
+    {
+      "id": "EastNorthRampDetailV2",
+      "assetId": "ramp-cladding",
+      "hideNodes": [
+        "EastNorthRamp"
+      ],
+      "position": [
+        20.0,
+        0.0,
+        -10.5
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "ramp",
+      "visualOnly": true
+    },
+    {
+      "id": "EastNorthSpawnScreenDetailV2",
+      "assetId": "wall-spawn",
+      "hideNodes": [
+        "EastNorthSpawnScreen"
+      ],
+      "position": [
+        2.85,
+        0.0,
+        -19.3
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "spawn-wall",
+      "visualOnly": true
+    },
+    {
+      "id": "EastNorthQuayParapetDetailV2",
+      "assetId": "wall-parapet",
+      "hideNodes": [
+        "EastNorthQuayParapet"
+      ],
+      "position": [
+        23.65,
+        2.4,
+        -2.8
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "parapet",
+      "visualOnly": true
+    },
+    {
+      "id": "EastNorthLaneSpineDetailV2",
+      "assetId": "wall-lane",
+      "hideNodes": [
+        "EastNorthLaneSpine"
+      ],
+      "position": [
+        10.5,
+        0.0,
+        -12.4
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "lanespine-wall",
+      "visualOnly": true
+    },
+    {
+      "id": "EastNorthLaneWingDetailV2",
+      "assetId": "wall-wing",
+      "hideNodes": [
+        "EastNorthLaneWing"
+      ],
+      "position": [
+        12.65,
+        0.0,
+        -15.45
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "lanewing-wall",
+      "visualOnly": true
+    },
+    {
+      "id": "EastSouthRampDetailV2",
+      "assetId": "ramp-cladding",
+      "hideNodes": [
+        "EastSouthRamp"
+      ],
+      "position": [
+        20.0,
+        0.0,
+        10.5
+      ],
+      "yawDegrees": 180,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "ramp",
+      "visualOnly": true
+    },
+    {
+      "id": "EastSouthSpawnScreenDetailV2",
+      "assetId": "wall-spawn",
+      "hideNodes": [
+        "EastSouthSpawnScreen"
+      ],
+      "position": [
+        2.85,
+        0.0,
+        19.3
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "spawn-wall",
+      "visualOnly": true
+    },
+    {
+      "id": "EastSouthQuayParapetDetailV2",
+      "assetId": "wall-parapet",
+      "hideNodes": [
+        "EastSouthQuayParapet"
+      ],
+      "position": [
+        23.65,
+        2.4,
+        2.8
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "parapet",
+      "visualOnly": true
+    },
+    {
+      "id": "EastSouthLaneSpineDetailV2",
+      "assetId": "wall-lane",
+      "hideNodes": [
+        "EastSouthLaneSpine"
+      ],
+      "position": [
+        10.5,
+        0.0,
+        12.4
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "lanespine-wall",
+      "visualOnly": true
+    },
+    {
+      "id": "EastSouthLaneWingDetailV2",
+      "assetId": "wall-wing",
+      "hideNodes": [
+        "EastSouthLaneWing"
+      ],
+      "position": [
+        12.65,
+        0.0,
+        15.45
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "lanewing-wall",
+      "visualOnly": true
+    },
+    {
+      "id": "OuterCreekDetailV2",
+      "assetId": "creek-waterbed",
+      "hideNodes": [
+        "OuterCreek"
+      ],
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "creek",
+      "visualOnly": true
+    },
+    {
+      "id": "FarBank0DetailV2",
+      "assetId": "riverbank-rounded",
+      "hideNodes": [
+        "FarBank0"
+      ],
+      "position": [
+        0.0,
+        0.0,
+        -46.0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "riverbank",
+      "visualOnly": true
+    },
+    {
+      "id": "FarBank1DetailV2",
+      "assetId": "riverbank-rounded",
+      "hideNodes": [
+        "FarBank1"
+      ],
+      "position": [
+        0.0,
+        0.0,
+        46.0
+      ],
+      "yawDegrees": 180,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "riverbank",
+      "visualOnly": true
+    },
+    {
+      "id": "FarBank2DetailV2",
+      "assetId": "riverbank-rounded",
+      "hideNodes": [
+        "FarBank2"
+      ],
+      "position": [
+        46.0,
+        0.0,
+        0.0
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "riverbank",
+      "visualOnly": true
+    },
+    {
+      "id": "FarBank3DetailV2",
+      "assetId": "riverbank-rounded",
+      "hideNodes": [
+        "FarBank3"
+      ],
+      "position": [
+        -46.0,
+        0.0,
+        0.0
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceAssetId": "riverbank",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow0DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow0"
+      ],
+      "position": [
+        -21.646880944104616,
+        0.0,
+        39.958468837022785
+      ],
+      "yawDegrees": 267.61434561225315,
+      "scale": [
+        0.7894741696063832,
+        0.7894741696063832,
+        0.7894741696063832
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow1DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow1"
+      ],
+      "position": [
+        1.7777705973368114,
+        0.0,
+        -45.016443122586146
+      ],
+      "yawDegrees": 94.83053176909574,
+      "scale": [
+        0.804914185999921,
+        0.804914185999921,
+        0.804914185999921
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow2DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow2"
+      ],
+      "position": [
+        41.88508203880166,
+        0.0,
+        3.4557951001688707
+      ],
+      "yawDegrees": 39.6282394996397,
+      "scale": [
+        0.8210103367986451,
+        0.8210103367986451,
+        0.8210103367986451
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow3DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow3"
+      ],
+      "position": [
+        -41.765924417529305,
+        0.0,
+        -28.402888251197915
+      ],
+      "yawDegrees": 166.91825093786176,
+      "scale": [
+        1.088997270012838,
+        1.088997270012838,
+        1.088997270012838
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow4DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow4"
+      ],
+      "position": [
+        29.18638413354664,
+        0.0,
+        43.16069315615785
+      ],
+      "yawDegrees": 315.4851692251626,
+      "scale": [
+        0.8323966088428743,
+        0.8323966088428743,
+        0.8323966088428743
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow5DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow5"
+      ],
+      "position": [
+        28.350006649905637,
+        0.0,
+        -45.449945599096885
+      ],
+      "yawDegrees": 293.94999024313864,
+      "scale": [
+        0.8998878327305315,
+        0.8998878327305315,
+        0.8998878327305315
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow6DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow6"
+      ],
+      "position": [
+        45.11150034459352,
+        0.0,
+        -25.451454618698886
+      ],
+      "yawDegrees": 130.40789155215774,
+      "scale": [
+        1.2013375418030416,
+        1.2013375418030416,
+        1.2013375418030416
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow7DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow7"
+      ],
+      "position": [
+        -39.70294223281001,
+        0.0,
+        -5.833502788418912
+      ],
+      "yawDegrees": 176.53990394642483,
+      "scale": [
+        0.9397358565222684,
+        0.9397358565222684,
+        0.9397358565222684
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow8DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow8"
+      ],
+      "position": [
+        -1.6306628701610677,
+        0.0,
+        42.57884719029995
+      ],
+      "yawDegrees": 67.03124592007802,
+      "scale": [
+        0.8189374043492492,
+        0.8189374043492492,
+        0.8189374043492492
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow9DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow9"
+      ],
+      "position": [
+        20.717658217230515,
+        0.0,
+        -43.03482197720559
+      ],
+      "yawDegrees": 129.10086935466813,
+      "scale": [
+        1.2746392057419398,
+        1.2746392057419398,
+        1.2746392057419398
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow10DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow10"
+      ],
+      "position": [
+        45.061503099410146,
+        0.0,
+        -34.29058356648198
+      ],
+      "yawDegrees": 356.42060959792855,
+      "scale": [
+        1.2212305270184576,
+        1.2212305270184576,
+        1.2212305270184576
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow11DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow11"
+      ],
+      "position": [
+        -43.69081280760844,
+        0.0,
+        30.34521888884659
+      ],
+      "yawDegrees": 297.62372024579616,
+      "scale": [
+        1.2381053746023687,
+        1.2381053746023687,
+        1.2381053746023687
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow12DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow12"
+      ],
+      "position": [
+        27.018691684332467,
+        0.0,
+        44.639879694918605
+      ],
+      "yawDegrees": 152.63351429742906,
+      "scale": [
+        0.8616846495727983,
+        0.8616846495727983,
+        0.8616846495727983
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow13DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow13"
+      ],
+      "position": [
+        -21.63380364466402,
+        0.0,
+        -44.769844712143154
+      ],
+      "yawDegrees": 301.61846617170113,
+      "scale": [
+        1.1913971290741128,
+        1.1913971290741128,
+        1.1913971290741128
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow14DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow14"
+      ],
+      "position": [
+        45.57646488433082,
+        0.0,
+        14.793161074343018
+      ],
+      "yawDegrees": 234.87954573978095,
+      "scale": [
+        0.8443087263412136,
+        0.8443087263412136,
+        0.8443087263412136
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow15DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow15"
+      ],
+      "position": [
+        -40.2088903437831,
+        0.0,
+        -33.890135953231095
+      ],
+      "yawDegrees": 67.21891881820983,
+      "scale": [
+        1.0742988334847308,
+        1.0742988334847308,
+        1.0742988334847308
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow16DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow16"
+      ],
+      "position": [
+        -37.2935131437196,
+        0.0,
+        43.04454569867645
+      ],
+      "yawDegrees": 305.1819835267094,
+      "scale": [
+        1.0303604775011734,
+        1.0303604775011734,
+        1.0303604775011734
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow17DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow17"
+      ],
+      "position": [
+        -31.382391070222805,
+        0.0,
+        -42.782542926431326
+      ],
+      "yawDegrees": 136.711218253885,
+      "scale": [
+        0.9730188803805642,
+        0.9730188803805642,
+        0.9730188803805642
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow18DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow18"
+      ],
+      "position": [
+        46.45290088722602,
+        0.0,
+        31.246978273628585
+      ],
+      "yawDegrees": 239.65074459959035,
+      "scale": [
+        0.7681910874540537,
+        0.7681910874540537,
+        0.7681910874540537
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow19DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow19"
+      ],
+      "position": [
+        -43.156701241984386,
+        0.0,
+        10.713668017154234
+      ],
+      "yawDegrees": 266.33820113591685,
+      "scale": [
+        0.8360635943773962,
+        0.8360635943773962,
+        0.8360635943773962
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow20DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow20"
+      ],
+      "position": [
+        37.88091838864048,
+        0.0,
+        44.90906643343602
+      ],
+      "yawDegrees": 23.020870430518194,
+      "scale": [
+        1.1372421018172536,
+        1.1372421018172536,
+        1.1372421018172536
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow21DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow21"
+      ],
+      "position": [
+        -37.88461380112792,
+        0.0,
+        -39.6471854335527
+      ],
+      "yawDegrees": 2.803520882841477,
+      "scale": [
+        0.8374825958101728,
+        0.8374825958101728,
+        0.8374825958101728
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow22DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow22"
+      ],
+      "position": [
+        39.78234483495379,
+        0.0,
+        -34.80485365973975
+      ],
+      "yawDegrees": 238.99331445895103,
+      "scale": [
+        0.7960481850294214,
+        0.7960481850294214,
+        0.7960481850294214
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow23DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow23"
+      ],
+      "position": [
+        -44.923839877779336,
+        0.0,
+        21.42475640498874
+      ],
+      "yawDegrees": 18.077862132718376,
+      "scale": [
+        1.1889995682449086,
+        1.1889995682449086,
+        1.1889995682449086
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow24DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow24"
+      ],
+      "position": [
+        5.351787412993453,
+        0.0,
+        41.875085092786605
+      ],
+      "yawDegrees": 241.38454185828638,
+      "scale": [
+        0.8417118906001868,
+        0.8417118906001868,
+        0.8417118906001868
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow25DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow25"
+      ],
+      "position": [
+        -7.263769804624857,
+        0.0,
+        -46.715058270756316
+      ],
+      "yawDegrees": 139.68947204393513,
+      "scale": [
+        1.2011763685606605,
+        1.2011763685606605,
+        1.2011763685606605
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow26DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow26"
+      ],
+      "position": [
+        44.61437231862012,
+        0.0,
+        6.786214459898488
+      ],
+      "yawDegrees": 85.96011589352189,
+      "scale": [
+        1.0940144539782506,
+        1.0940144539782506,
+        1.0940144539782506
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow27DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow27"
+      ],
+      "position": [
+        -41.093559357120675,
+        0.0,
+        38.193513117818426
+      ],
+      "yawDegrees": 243.7221610910182,
+      "scale": [
+        1.126899392577387,
+        1.126899392577387,
+        1.126899392577387
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow28DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow28"
+      ],
+      "position": [
+        -21.50026497074002,
+        0.0,
+        42.05311242709183
+      ],
+      "yawDegrees": 275.5123365545677,
+      "scale": [
+        0.8680198414149013,
+        0.8680198414149013,
+        0.8680198414149013
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow29DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow29"
+      ],
+      "position": [
+        -1.8644787563529945,
+        0.0,
+        -46.81100038073372
+      ],
+      "yawDegrees": 344.4568221420378,
+      "scale": [
+        1.1251919755176414,
+        1.1251919755176414,
+        1.1251919755176414
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow30DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow30"
+      ],
+      "position": [
+        40.708497965519804,
+        0.0,
+        -1.5936605482633794
+      ],
+      "yawDegrees": 96.40774527279436,
+      "scale": [
+        1.120085836713574,
+        1.120085836713574,
+        1.120085836713574
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow31DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow31"
+      ],
+      "position": [
+        -40.590155242101034,
+        0.0,
+        -37.65572792175776
+      ],
+      "yawDegrees": 88.76000157871938,
+      "scale": [
+        1.0887758890686126,
+        1.0887758890686126,
+        1.0887758890686126
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow32DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow32"
+      ],
+      "position": [
+        -27.36006499175187,
+        0.0,
+        42.00103001861109
+      ],
+      "yawDegrees": 9.694089979751809,
+      "scale": [
+        0.9892921626143719,
+        0.9892921626143719,
+        0.9892921626143719
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow33DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow33"
+      ],
+      "position": [
+        3.605289625434807,
+        0.0,
+        -41.34920590691167
+      ],
+      "yawDegrees": 303.7915179468408,
+      "scale": [
+        0.7790571177032827,
+        0.7790571177032827,
+        0.7790571177032827
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow34DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow34"
+      ],
+      "position": [
+        40.586920301954784,
+        0.0,
+        -27.95185673589232
+      ],
+      "yawDegrees": 146.2173621985139,
+      "scale": [
+        1.1348241934403507,
+        1.1348241934403507,
+        1.1348241934403507
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow35DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow35"
+      ],
+      "position": [
+        -43.3473414408639,
+        0.0,
+        7.411960415843133
+      ],
+      "yawDegrees": 133.24344247598845,
+      "scale": [
+        1.1760817110598962,
+        1.1760817110598962,
+        1.1760817110598962
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow36DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow36"
+      ],
+      "position": [
+        16.133312705761433,
+        0.0,
+        40.39303047277423
+      ],
+      "yawDegrees": 308.4003531468171,
+      "scale": [
+        0.9148851663962664,
+        0.9148851663962664,
+        0.9148851663962664
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow37DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow37"
+      ],
+      "position": [
+        -15.203685493675916,
+        0.0,
+        -42.84322825955285
+      ],
+      "yawDegrees": 334.9752380571578,
+      "scale": [
+        1.066814314838365,
+        1.066814314838365,
+        1.066814314838365
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow38DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow38"
+      ],
+      "position": [
+        41.24985276931486,
+        0.0,
+        -41.64797458128308
+      ],
+      "yawDegrees": 303.1568882228188,
+      "scale": [
+        1.1514711243079674,
+        1.1514711243079674,
+        1.1514711243079674
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow39DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow39"
+      ],
+      "position": [
+        -46.564189186682356,
+        0.0,
+        33.96909335068692
+      ],
+      "yawDegrees": 146.00452506047904,
+      "scale": [
+        0.9197273430250278,
+        0.9197273430250278,
+        0.9197273430250278
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow40DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow40"
+      ],
+      "position": [
+        -7.043179782658115,
+        0.0,
+        45.92132499919283
+      ],
+      "yawDegrees": 131.20327336424967,
+      "scale": [
+        0.9891242325946168,
+        0.9891242325946168,
+        0.9891242325946168
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow41DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow41"
+      ],
+      "position": [
+        -23.524140938161487,
+        0.0,
+        -46.67498298844895
+      ],
+      "yawDegrees": 326.2544525601914,
+      "scale": [
+        0.9713738610169625,
+        0.9713738610169625,
+        0.9713738610169625
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow42DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow42"
+      ],
+      "position": [
+        40.811570671170266,
+        0.0,
+        -12.843652362553023
+      ],
+      "yawDegrees": 271.5082085856612,
+      "scale": [
+        0.9951885845564472,
+        0.9951885845564472,
+        0.9951885845564472
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow43DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow43"
+      ],
+      "position": [
+        -41.265556444254045,
+        0.0,
+        22.780507601239947
+      ],
+      "yawDegrees": 95.3277736844954,
+      "scale": [
+        1.274406902273367,
+        1.274406902273367,
+        1.274406902273367
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow44DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow44"
+      ],
+      "position": [
+        -10.236717349607218,
+        0.0,
+        40.762786899760926
+      ],
+      "yawDegrees": 171.32542936198328,
+      "scale": [
+        1.0075708636751668,
+        1.0075708636751668,
+        1.0075708636751668
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow45DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow45"
+      ],
+      "position": [
+        -36.447820298703036,
+        0.0,
+        -41.521222798906294
+      ],
+      "yawDegrees": 163.2596434863042,
+      "scale": [
+        1.154910405360981,
+        1.154910405360981,
+        1.154910405360981
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow46DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow46"
+      ],
+      "position": [
+        43.083776878364326,
+        0.0,
+        -39.974020994208786
+      ],
+      "yawDegrees": 36.03146552669355,
+      "scale": [
+        1.103850996432822,
+        1.103850996432822,
+        1.103850996432822
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow47DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow47"
+      ],
+      "position": [
+        -40.36701461325257,
+        0.0,
+        19.37827685149771
+      ],
+      "yawDegrees": 342.8552495419969,
+      "scale": [
+        1.2835908109218641,
+        1.2835908109218641,
+        1.2835908109218641
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow48DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow48"
+      ],
+      "position": [
+        -2.896146520717892,
+        0.0,
+        42.80128494411293
+      ],
+      "yawDegrees": 34.887932355106294,
+      "scale": [
+        0.9419700707968491,
+        0.9419700707968491,
+        0.9419700707968491
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow49DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow49"
+      ],
+      "position": [
+        -17.446599085401647,
+        0.0,
+        -45.57581422858474
+      ],
+      "yawDegrees": 151.53019722029268,
+      "scale": [
+        0.9132473463012709,
+        0.9132473463012709,
+        0.9132473463012709
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow50DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow50"
+      ],
+      "position": [
+        40.4997663020299,
+        0.0,
+        18.8593783851068
+      ],
+      "yawDegrees": 299.36283584679103,
+      "scale": [
+        0.8043159207544536,
+        0.8043159207544536,
+        0.8043159207544536
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow51DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow51"
+      ],
+      "position": [
+        -43.49364605276676,
+        0.0,
+        -40.855209132328554
+      ],
+      "yawDegrees": 236.87559648964194,
+      "scale": [
+        0.9824718253499742,
+        0.9824718253499742,
+        0.9824718253499742
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow52DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow52"
+      ],
+      "position": [
+        22.089809418009366,
+        0.0,
+        39.617308671907
+      ],
+      "yawDegrees": 303.542999901696,
+      "scale": [
+        1.2353605727915784,
+        1.2353605727915784,
+        1.2353605727915784
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow53DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow53"
+      ],
+      "position": [
+        -13.467319787155475,
+        0.0,
+        -46.34608662032173
+      ],
+      "yawDegrees": 146.80521906558084,
+      "scale": [
+        0.768029917970081,
+        0.768029917970081,
+        0.768029917970081
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow54DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow54"
+      ],
+      "position": [
+        41.262394817580045,
+        0.0,
+        27.707782869204237
+      ],
+      "yawDegrees": 185.07269324696094,
+      "scale": [
+        0.964788681240363,
+        0.964788681240363,
+        0.964788681240363
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow55DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow55"
+      ],
+      "position": [
+        -40.47087706410323,
+        0.0,
+        0.060386830389539625
+      ],
+      "yawDegrees": 217.49969126332897,
+      "scale": [
+        1.0196003857099538,
+        1.0196003857099538,
+        1.0196003857099538
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow56DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow56"
+      ],
+      "position": [
+        37.82277451869591,
+        0.0,
+        43.94567555301761
+      ],
+      "yawDegrees": 9.748627241702291,
+      "scale": [
+        1.2108852988053984,
+        1.2108852988053984,
+        1.2108852988053984
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow57DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow57"
+      ],
+      "position": [
+        -20.91128341376107,
+        0.0,
+        -44.32629617592572
+      ],
+      "yawDegrees": 131.5820352214736,
+      "scale": [
+        1.029107664427123,
+        1.029107664427123,
+        1.029107664427123
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow58DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow58"
+      ],
+      "position": [
+        46.75878533282973,
+        0.0,
+        -13.141915014998688
+      ],
+      "yawDegrees": 67.32340816512294,
+      "scale": [
+        1.1367148669155416,
+        1.1367148669155416,
+        1.1367148669155416
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow59DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow59"
+      ],
+      "position": [
+        -40.893156457496474,
+        0.0,
+        39.630574439313406
+      ],
+      "yawDegrees": 94.75987757803328,
+      "scale": [
+        1.1559387944431028,
+        1.1559387944431028,
+        1.1559387944431028
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow60DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow60"
+      ],
+      "position": [
+        -34.101163624534195,
+        0.0,
+        45.90519429791446
+      ],
+      "yawDegrees": 351.0695115471812,
+      "scale": [
+        0.8902546003934704,
+        0.8902546003934704,
+        0.8902546003934704
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow61DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow61"
+      ],
+      "position": [
+        -0.7166408617953763,
+        0.0,
+        -45.51988999196122
+      ],
+      "yawDegrees": 31.30216261417847,
+      "scale": [
+        0.7900637654181958,
+        0.7900637654181958,
+        0.7900637654181958
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow62DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow62"
+      ],
+      "position": [
+        46.51670843545228,
+        0.0,
+        -39.43714036366825
+      ],
+      "yawDegrees": 280.5269004348123,
+      "scale": [
+        0.9638590483145251,
+        0.9638590483145251,
+        0.9638590483145251
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow63DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow63"
+      ],
+      "position": [
+        -41.334224849777115,
+        0.0,
+        -13.639379508384721
+      ],
+      "yawDegrees": 227.13604829265017,
+      "scale": [
+        0.7519485321675895,
+        0.7519485321675895,
+        0.7519485321675895
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow64DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow64"
+      ],
+      "position": [
+        -11.63373578171462,
+        0.0,
+        43.786290798131944
+      ],
+      "yawDegrees": 104.21557594881432,
+      "scale": [
+        0.967081796127224,
+        0.967081796127224,
+        0.967081796127224
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow65DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow65"
+      ],
+      "position": [
+        -39.124665713928536,
+        0.0,
+        -44.24974785561231
+      ],
+      "yawDegrees": 202.068028131273,
+      "scale": [
+        0.7974243433265414,
+        0.7974243433265414,
+        0.7974243433265414
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow66DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow66"
+      ],
+      "position": [
+        41.328620889201645,
+        0.0,
+        28.878174617058477
+      ],
+      "yawDegrees": 265.6123994369868,
+      "scale": [
+        1.2373186756512435,
+        1.2373186756512435,
+        1.2373186756512435
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow67DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow67"
+      ],
+      "position": [
+        -43.47628706247929,
+        0.0,
+        -13.403260079582239
+      ],
+      "yawDegrees": 358.1593988451488,
+      "scale": [
+        1.0078290523314397,
+        1.0078290523314397,
+        1.0078290523314397
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow68DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow68"
+      ],
+      "position": [
+        -29.52392659842058,
+        0.0,
+        43.23188448480482
+      ],
+      "yawDegrees": 101.12060670267044,
+      "scale": [
+        1.1462457954181802,
+        1.1462457954181802,
+        1.1462457954181802
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow69DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow69"
+      ],
+      "position": [
+        -21.184688147730576,
+        0.0,
+        -40.99800850223816
+      ],
+      "yawDegrees": 253.5330784976577,
+      "scale": [
+        1.217787451039582,
+        1.217787451039582,
+        1.217787451039582
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow70DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow70"
+      ],
+      "position": [
+        42.64430994924853,
+        0.0,
+        2.8911163921734158
+      ],
+      "yawDegrees": 40.58414445023682,
+      "scale": [
+        0.8066663822499568,
+        0.8066663822499568,
+        0.8066663822499568
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "BankWillow71DetailV2",
+      "assetId": "willow-distant",
+      "hideNodes": [
+        "BankWillow71"
+      ],
+      "position": [
+        -40.77683892532065,
+        0.0,
+        -14.638062191700186
+      ],
+      "yawDegrees": 339.02091390616897,
+      "scale": [
+        0.9248690851013673,
+        0.9248690851013673,
+        0.9248690851013673
+      ],
+      "sourceAssetId": "bank-tree",
+      "visualOnly": true
+    },
+    {
+      "id": "WestOuterGrass0DetailV2",
+      "assetId": "grass-continuous",
+      "hideNodes": [
+        "WestOuterGrass0Clump0",
+        "WestOuterGrass0Clump1",
+        "WestOuterGrass0Clump2"
+      ],
+      "position": [
+        -27.25,
+        0,
+        -11.4
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "concealmentId": "WestOuterGrass0",
+      "footprint": [
+        3.3,
+        7.756
+      ],
+      "visualHeight": 1.72,
+      "visualOnly": true
+    },
+    {
+      "id": "WestOuterGrass1DetailV2",
+      "assetId": "grass-continuous",
+      "hideNodes": [
+        "WestOuterGrass1Clump0",
+        "WestOuterGrass1Clump1",
+        "WestOuterGrass1Clump2"
+      ],
+      "position": [
+        -27.25,
+        0,
+        0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "concealmentId": "WestOuterGrass1",
+      "footprint": [
+        3.3,
+        7.756
+      ],
+      "visualHeight": 1.72,
+      "visualOnly": true
+    },
+    {
+      "id": "WestOuterGrass2DetailV2",
+      "assetId": "grass-continuous",
+      "hideNodes": [
+        "WestOuterGrass2Clump0",
+        "WestOuterGrass2Clump1",
+        "WestOuterGrass2Clump2"
+      ],
+      "position": [
+        -27.25,
+        0,
+        11.4
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "concealmentId": "WestOuterGrass2",
+      "footprint": [
+        3.3,
+        7.756
+      ],
+      "visualHeight": 1.72,
+      "visualOnly": true
+    },
+    {
+      "id": "WestNorthApproachGrassDetailV2",
+      "assetId": "grass-continuous",
+      "hideNodes": [
+        "WestNorthApproachGrassClump0",
+        "WestNorthApproachGrassClump1",
+        "WestNorthApproachGrassClump2"
+      ],
+      "position": [
+        -18,
+        0,
+        -20.25
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "concealmentId": "WestNorthApproachGrass",
+      "footprint": [
+        7.756,
+        3.3
+      ],
+      "visualHeight": 1.72,
+      "visualOnly": true
+    },
+    {
+      "id": "WestSouthApproachGrassDetailV2",
+      "assetId": "grass-continuous",
+      "hideNodes": [
+        "WestSouthApproachGrassClump0",
+        "WestSouthApproachGrassClump1",
+        "WestSouthApproachGrassClump2"
+      ],
+      "position": [
+        -18,
+        0,
+        20.25
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "concealmentId": "WestSouthApproachGrass",
+      "footprint": [
+        7.756,
+        3.3
+      ],
+      "visualHeight": 1.72,
+      "visualOnly": true
+    },
+    {
+      "id": "EastOuterGrass0DetailV2",
+      "assetId": "grass-continuous",
+      "hideNodes": [
+        "EastOuterGrass0Clump0",
+        "EastOuterGrass0Clump1",
+        "EastOuterGrass0Clump2"
+      ],
+      "position": [
+        27.25,
+        0,
+        -11.4
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "concealmentId": "EastOuterGrass0",
+      "footprint": [
+        3.3,
+        7.756
+      ],
+      "visualHeight": 1.72,
+      "visualOnly": true
+    },
+    {
+      "id": "EastOuterGrass1DetailV2",
+      "assetId": "grass-continuous",
+      "hideNodes": [
+        "EastOuterGrass1Clump0",
+        "EastOuterGrass1Clump1",
+        "EastOuterGrass1Clump2"
+      ],
+      "position": [
+        27.25,
+        0,
+        0
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "concealmentId": "EastOuterGrass1",
+      "footprint": [
+        3.3,
+        7.756
+      ],
+      "visualHeight": 1.72,
+      "visualOnly": true
+    },
+    {
+      "id": "EastOuterGrass2DetailV2",
+      "assetId": "grass-continuous",
+      "hideNodes": [
+        "EastOuterGrass2Clump0",
+        "EastOuterGrass2Clump1",
+        "EastOuterGrass2Clump2"
+      ],
+      "position": [
+        27.25,
+        0,
+        11.4
+      ],
+      "yawDegrees": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "concealmentId": "EastOuterGrass2",
+      "footprint": [
+        3.3,
+        7.756
+      ],
+      "visualHeight": 1.72,
+      "visualOnly": true
+    },
+    {
+      "id": "EastNorthApproachGrassDetailV2",
+      "assetId": "grass-continuous",
+      "hideNodes": [
+        "EastNorthApproachGrassClump0",
+        "EastNorthApproachGrassClump1",
+        "EastNorthApproachGrassClump2"
+      ],
+      "position": [
+        18,
+        0,
+        -20.25
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "concealmentId": "EastNorthApproachGrass",
+      "footprint": [
+        7.756,
+        3.3
+      ],
+      "visualHeight": 1.72,
+      "visualOnly": true
+    },
+    {
+      "id": "EastSouthApproachGrassDetailV2",
+      "assetId": "grass-continuous",
+      "hideNodes": [
+        "EastSouthApproachGrassClump0",
+        "EastSouthApproachGrassClump1",
+        "EastSouthApproachGrassClump2"
+      ],
+      "position": [
+        18,
+        0,
+        20.25
+      ],
+      "yawDegrees": 90,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "concealmentId": "EastSouthApproachGrass",
+      "footprint": [
+        7.756,
+        3.3
+      ],
+      "visualHeight": 1.72,
+      "visualOnly": true
+    }
+  ]
+}

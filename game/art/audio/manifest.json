@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "name": "青溪茶埠 · 游戏音效",
+  "baseUrl": "/play-assets/art/audio/",
+  "clips": {
+    "laser": {
+      "file": "runtime/laser.ogg",
+      "sha256": "d848241bacb9ee04ec10be9726ff7292582474a77013782d97e985e5404276dc",
+      "gain": 0.410122,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 0.6
+    },
+    "heat-shot": {
+      "file": "runtime/heat-shot.ogg",
+      "sha256": "8e4fff2266c359235ed36b9b69aef1e85a6aca30c247c6022e1268040641638e",
+      "gain": 0.410122,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 0.88
+    },
+    "jet": {
+      "file": "runtime/jet.ogg",
+      "sha256": "9b151560a3559d347464daa167e418fa28e477a14cca96aa32c5c722abfdc1a7",
+      "gain": 0.410122,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 0.680249
+    },
+    "beam": {
+      "file": "runtime/beam.ogg",
+      "sha256": "b722beafe23855b2113d1a300bd0829de0555c96402e58b7b34c3baaf7ab69ed",
+      "gain": 0.483129,
+      "maxVoices": 6,
+      "minInterval": 0.035,
+      "loop": true,
+      "category": "gameplay",
+      "duration": 1.95
+    },
+    "punch": {
+      "file": "runtime/punch.ogg",
+      "sha256": "3c11cf09705ea5343b7e8411ec0bc80d6928728a5f7055eace80ea3517dc511c",
+      "gain": 0.410122,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 0.48
+    },
+    "serious-punch": {
+      "file": "runtime/serious-punch.ogg",
+      "sha256": "91a5907db76c7f793b38887d6c1b55ba40b40d2e5eb1dd95181acc05646aa2eb",
+      "gain": 0.410122,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 1.0
+    },
+    "charge": {
+      "file": "runtime/charge.ogg",
+      "sha256": "6546c60a067f47a8b742f02bd5cc5a3cc4af337cfe36ef6d26f5e56307030e73",
+      "gain": 0.410122,
+      "maxVoices": 6,
+      "minInterval": 0.035,
+      "loop": true,
+      "category": "gameplay",
+      "duration": 1.65
+    },
+    "guard": {
+      "file": "runtime/guard.ogg",
+      "sha256": "2089d6bd68200143bf3fe03dff20de59c63a2e6b875b81e77e65ee1b5cb63845",
+      "gain": 0.473875,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 0.6
+    },
+    "throw": {
+      "file": "runtime/throw.ogg",
+      "sha256": "2cc44f187a5b67639da52762b17ebbdecde62b7b1919ad06c0f1956df7cd4f49",
+      "gain": 0.459318,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 0.48
+    },
+    "bottle-break": {
+      "file": "runtime/bottle-break.ogg",
+      "sha256": "13624a5ea96ba1e779b32c51ab8a6dd7bcb10d0deddae9d60c3283e84dea46eb",
+      "gain": 1.165503,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 0.88
+    },
+    "poison": {
+      "file": "runtime/poison.ogg",
+      "sha256": "779daebb2bed825aa4b4695722415757fc94c39ab6338a60e84270aa570cee0f",
+      "gain": 0.963193,
+      "maxVoices": 4,
+      "minInterval": 0.07,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 0.6
+    },
+    "spill": {
+      "file": "runtime/spill.ogg",
+      "sha256": "addf40ecd3145410c3a3136380a2f35912c308867a0ce828055f47d70cf9f62b",
+      "gain": 0.94181,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 0.6
+    },
+    "cask-roll": {
+      "file": "runtime/cask-roll.ogg",
+      "sha256": "e8c4a1455418ea3f7c8ee154f7e9938804d141f52c5ebfc91f4e109a55d4d723",
+      "gain": 0.418999,
+      "maxVoices": 6,
+      "minInterval": 0.035,
+      "loop": true,
+      "category": "gameplay",
+      "duration": 1.77
+    },
+    "cask-break": {
+      "file": "runtime/cask-break.ogg",
+      "sha256": "50a1cfbdba6b2a40e8df61040e5437e675a28e2da47784fa2854f46ffb648079",
+      "gain": 0.410311,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 1.0
+    },
+    "bell": {
+      "file": "runtime/bell.ogg",
+      "sha256": "0dd10b405aca88734071eb4379f5543ae7af60945851660ae79f1f9da0e94983",
+      "gain": 0.603967,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 1.28
+    },
+    "seed": {
+      "file": "runtime/seed.ogg",
+      "sha256": "23fcf5e2c1cfef57cb1094a1cbd70e9bd014eedfa131d3932be6a6aa5e70f2cf",
+      "gain": 0.843167,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 0.48
+    },
+    "heal": {
+      "file": "runtime/heal.ogg",
+      "sha256": "8c09c1b88b4d7ece3c8b7209333822e773d861716e1270a8ab550f90525c21b9",
+      "gain": 0.809307,
+      "maxVoices": 4,
+      "minInterval": 0.07,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 1.0
+    },
+    "plant": {
+      "file": "runtime/plant.ogg",
+      "sha256": "7f6ac16219b106d6ccdb1f1e21459004e64e9c31fe249a597d833281a6c59beb",
+      "gain": 1.038516,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 0.6
+    },
+    "garden": {
+      "file": "runtime/garden.ogg",
+      "sha256": "196cb494ba3adacd6db1b3ea07dd6b15fb4921ba1eea01d99ad37e5ffe533098",
+      "gain": 0.656014,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 1.36
+    },
+    "footstep": {
+      "file": "runtime/footstep.ogg",
+      "sha256": "2f686caa3069fe45c13c1ec0e5dbfcb8762bfdbdc9bb5d39565098b3f03c6cb5",
+      "gain": 0.422487,
+      "maxVoices": 4,
+      "minInterval": 0.07,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 0.48
+    },
+    "land": {
+      "file": "runtime/land.ogg",
+      "sha256": "b99e10879c1091e29d3e03806d6d86ee046f87c3246c8d383404ce5b3f32cfa1",
+      "gain": 0.419482,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 0.6
+    },
+    "jump": {
+      "file": "runtime/jump.ogg",
+      "sha256": "7d22cfacf4baf296d7345bd2d2cf6add70c14e27c73e99d5b8c617a262132a23",
+      "gain": 0.410122,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 0.48
+    },
+    "hit": {
+      "file": "runtime/hit.ogg",
+      "sha256": "276fcdb7460b449ec6c727b750f1b0d36173b86efd36d18627b78afc88b3c1e4",
+      "gain": 0.410122,
+      "maxVoices": 4,
+      "minInterval": 0.07,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 0.48
+    },
+    "blast": {
+      "file": "runtime/blast.ogg",
+      "sha256": "1c1cc60dc97bdc20611598003f6e9fb6e53eaabc3ea39e72756e6b9f5dcb9215",
+      "gain": 0.410122,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 0.8
+    },
+    "ko": {
+      "file": "runtime/ko.ogg",
+      "sha256": "fe8389051e51f4d3179137ad759d76999f3a4e074c9e66f9e3fa27b57524d796",
+      "gain": 0.410122,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 0.88
+    },
+    "vault-hit": {
+      "file": "runtime/vault-hit.ogg",
+      "sha256": "37e46790a3fd73d358f12063110c8e71b06786da657b027c5a61af9f9931594b",
+      "gain": 0.420691,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 0.680249
+    },
+    "coin": {
+      "file": "runtime/coin.ogg",
+      "sha256": "c35e705e19554052d02f5d0c882f35a99454fd81439b16d2da9b21800078e807",
+      "gain": 5.063646,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 0.6
+    },
+    "respawn": {
+      "file": "runtime/respawn.ogg",
+      "sha256": "0d4ce51e9ef1371e8d530d0f79b73c72f7785a5d5b99a822385f4a4a0593d8c6",
+      "gain": 0.508819,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "gameplay",
+      "duration": 1.2
+    },
+    "ui-click": {
+      "file": "runtime/ui-click.ogg",
+      "sha256": "17eef826fe733aa265cc1043375aa868637f3eb5e2aa269ce21269b0fb62d5ca",
+      "gain": 0.505697,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "ui",
+      "duration": 0.48
+    },
+    "ui-confirm": {
+      "file": "runtime/ui-confirm.ogg",
+      "sha256": "42c6fb29d00681d937f1163c91a385a420962e75a420025162fc51a7a1a77d3d",
+      "gain": 1.127301,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "ui",
+      "duration": 0.680249
+    },
+    "ui-error": {
+      "file": "runtime/ui-error.ogg",
+      "sha256": "654bc228baf979e2795d0a1cbc73dac3861cea5649c15abdd9096bf4ec379c6b",
+      "gain": 0.78269,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "ui",
+      "duration": 0.48
+    },
+    "victory": {
+      "file": "runtime/victory.ogg",
+      "sha256": "13efc1ce40301441a969227409a76af1faa875bdf0eb5e198452256aacba339d",
+      "gain": 0.504766,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "result",
+      "duration": 2.76
+    },
+    "defeat": {
+      "file": "runtime/defeat.ogg",
+      "sha256": "d57d350f0be305cb7ab16844a01cb35aafb58bc726968e911b31198b7dbfef04",
+      "gain": 1.454253,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "result",
+      "duration": 2.4
+    },
+    "draw": {
+      "file": "runtime/draw.ogg",
+      "sha256": "fd3292d0844d382c761c02bd56217e18c265573d8955c540b88eb983486f3bc0",
+      "gain": 18.838225,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "result",
+      "duration": 2.0
+    },
+    "overtime": {
+      "file": "runtime/overtime.ogg",
+      "sha256": "b6a94c14186c2b76f0b06842520fc0ca4465f2b9e5ff7be89e12122c0410a780",
+      "gain": 0.529773,
+      "maxVoices": 4,
+      "minInterval": 0.035,
+      "loop": false,
+      "category": "result",
+      "duration": 1.48
+    }
+  }
+}

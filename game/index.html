@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#203b39">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="gaming">
+  <title>青溪茶埠 · 金库争夺</title>
+  <script src="/asset-versions.js" defer></script>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body data-page="startup" data-startup="loading">
+  <canvas id="arena-canvas" tabindex="-1" aria-label="青溪茶埠对战场地"></canvas>
+  <section id="startup-screen" class="screen startup" aria-labelledby="startup-title" aria-busy="true">
+    <div class="scene-back"></div>
+    <header class="startup-brand"><h1 id="startup-title" class="paper-swipe">青溪茶埠</h1><p class="mode">金库争夺 · 3V3</p></header>
+    <div class="startup-load">
+      <div class="startup-progress-label"><p id="startup-message" role="status">正在读取战场资源</p><span id="startup-percent" aria-hidden="true">0%</span></div>
+      <div id="startup-progress" class="startup-track" role="progressbar" aria-label="战场准备进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+      <ol class="startup-stages" aria-label="准备阶段"><li data-stage="assets" aria-current="step">场景与英雄</li><li data-stage="warmup">技能与材质</li><li data-stage="ready">准备就绪</li></ol>
+      <p id="startup-error" class="startup-error" role="alert" hidden></p>
+      <button id="startup-retry" type="button" class="seal vermilion" hidden><span>重新加载</span></button>
+      <p class="startup-tip">摧毁敌方金库，赢得这场茶埠之战。</p>
+    </div>
+    <noscript><p class="startup-noscript">请启用浏览器 JavaScript 后重新打开游戏。</p></noscript>
+  </section>
+  <main id="game-ui" aria-label="青溪茶埠" hidden inert></main>
+  <dialog id="game-dialog" aria-labelledby="dialog-title"></dialog>
+  <div class="messages"><div id="ui-status" role="status" hidden></div><div id="ui-error" role="alert" hidden></div></div>
+  <details id="audio-controls" class="audio-controls" hidden>
+    <summary id="settings-summary">设置</summary>
+    <div class="settings-body">
+      <label class="graphics-option"><input id="graphics-uncapped" type="checkbox">解除 120 FPS 上限</label>
+      <label>3D 分辨率 <select id="graphics-quality"><option value="auto">自动</option><option value="full">高清</option><option value="balanced">流畅</option></select></label>
+      <p id="graphics-hint">游戏已向浏览器请求高性能显卡。</p>
+      <details id="graphics-help" hidden><summary>如何使用独立显卡？</summary>
+        <p>Windows 11 中打开「设置 → 系统 → 屏幕 → 显示卡」，在「应用程序的自定义设置」点击「添加桌面应用」。选中 Chrome 的 chrome.exe 或 Edge 的 msedge.exe，展开该应用，选择高性能 GPU。重启浏览器后可在下方核对型号。</p>
+      </details>
+      <dl class="graphics-readout">
+        <dt>当前帧率</dt><dd id="graphics-fps">进入对局后显示</dd>
+        <dt>渲染器</dt><dd id="graphics-renderer">正在读取</dd>
+      </dl>
+      <div class="audio-row"><button id="audio-mute" type="button" aria-pressed="false">静音</button><label for="audio-volume">音量</label><input id="audio-volume" type="range" min="0" max="100" value="65"></div>
+    </div>
+  </details>
+  <script id="game-entry" type="module" src="/play-assets/main.js"></script>
+  <script>
+    document.getElementById('game-entry').addEventListener('error', () => {
+      document.body.dataset.startup = 'error';
+      document.getElementById('startup-screen').setAttribute('aria-busy', 'false');
+      document.getElementById('startup-message').textContent = '游戏程序未能加载';
+      const error = document.getElementById('startup-error');
+      error.textContent = '请检查网络连接后重新加载。';
+      error.hidden = false;
+      const retry = document.getElementById('startup-retry');
+      retry.hidden = false;
+      retry.addEventListener('click', () => location.reload(), {once: true});
+    });
+  </script>
+</body>
+</html>

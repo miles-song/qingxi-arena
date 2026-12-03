@@ -1,0 +1,416 @@
+{
+  "schemaVersion": "2.0",
+  "name": "青溪茶埠环境细节模块",
+  "units": "meters",
+  "upAxis": "Y",
+  "forwardAxis": "+Z",
+  "sourceLayout": "arena/dist/layout.json",
+  "sourceLayoutSha256": "75739c4c0cc2d5992f586391902f480be5f5e0f98030ed1a7b7e5437f6316b78",
+  "referenceImages": [
+    "arena/art/refinement/aaa-wall-kit.png",
+    "arena/art/refinement/material-vegetation.png",
+    "arena/art/refinement/map-shot.png"
+  ],
+  "assets": [
+    {
+      "id": "wall-inner",
+      "name": "内脊圆角石墙",
+      "usage": "cover",
+      "contractEnvelope": [
+        1.35,
+        1.86,
+        9.6
+      ],
+      "stats": {
+        "localBounds": {
+          "min": [
+            -0.673364,
+            0.00082,
+            -4.794892
+          ],
+          "max": [
+            0.673424,
+            1.859666,
+            4.79454
+          ]
+        },
+        "triangles": 5472,
+        "vertices": 3164,
+        "meshPrimitives": 1,
+        "nonManifoldEdges": 0
+      },
+      "singularUvTangents": 0,
+      "file": "wall-inner.glb",
+      "bytes": 1086696,
+      "sha256": "10ff4c7df2573a7ddd93fa46d24ca92926930b7fb43bf64697bd9ac005ab26d9"
+    },
+    {
+      "id": "wall-lane",
+      "name": "边路圆角石墙",
+      "usage": "cover",
+      "contractEnvelope": [
+        1.35,
+        2.1,
+        7.4
+      ],
+      "stats": {
+        "localBounds": {
+          "min": [
+            -0.673842,
+            0.000857,
+            -3.693162
+          ],
+          "max": [
+            0.671146,
+            2.099816,
+            3.695217
+          ]
+        },
+        "triangles": 4770,
+        "vertices": 2715,
+        "meshPrimitives": 1,
+        "nonManifoldEdges": 0
+      },
+      "singularUvTangents": 2,
+      "file": "wall-lane.glb",
+      "bytes": 1026652,
+      "sha256": "cf8cce15b4261a5e8b568f4cca85da9ae502d97c72b3634d97e6c52ece8b5993"
+    },
+    {
+      "id": "wall-wing",
+      "name": "侧翼圆角石墙",
+      "usage": "cover",
+      "contractEnvelope": [
+        4.9,
+        2.1,
+        1.3
+      ],
+      "stats": {
+        "localBounds": {
+          "min": [
+            -2.443506,
+            0.000454,
+            -0.647106
+          ],
+          "max": [
+            2.445524,
+            2.099485,
+            0.647883
+          ]
+        },
+        "triangles": 3330,
+        "vertices": 1889,
+        "meshPrimitives": 1,
+        "nonManifoldEdges": 0
+      },
+      "singularUvTangents": 0,
+      "file": "wall-wing.glb",
+      "bytes": 925108,
+      "sha256": "95751320f129e8a2bb1a2ac564b885de25da8422d055cd89efdfb30af4698f4b"
+    },
+    {
+      "id": "wall-spawn",
+      "name": "出生区圆角石屏",
+      "usage": "cover",
+      "contractEnvelope": [
+        3.0,
+        1.9,
+        1.25
+      ],
+      "stats": {
+        "localBounds": {
+          "min": [
+            -1.495307,
+            0.000234,
+            -0.623923
+          ],
+          "max": [
+            1.493568,
+            1.898417,
+            0.622454
+          ]
+        },
+        "triangles": 1812,
+        "vertices": 1032,
+        "meshPrimitives": 1,
+        "nonManifoldEdges": 0
+      },
+      "singularUvTangents": 0,
+      "file": "wall-spawn.glb",
+      "bytes": 824112,
+      "sha256": "15c2de3776814e63ef0a7b515b041334ec58dd270141e789909b08572d745a51"
+    },
+    {
+      "id": "wall-parapet",
+      "name": "高台短石栏",
+      "usage": "cover",
+      "contractEnvelope": [
+        1.15,
+        1.1,
+        3.4
+      ],
+      "stats": {
+        "localBounds": {
+          "min": [
+            -0.573752,
+            0.001351,
+            -1.695257
+          ],
+          "max": [
+            0.572784,
+            1.099278,
+            1.693335
+          ]
+        },
+        "triangles": 1662,
+        "vertices": 975,
+        "meshPrimitives": 1,
+        "nonManifoldEdges": 0
+      },
+      "singularUvTangents": 0,
+      "file": "wall-parapet.glb",
+      "bytes": 821508,
+      "sha256": "8563c3e5727557fc49c35c3ff8b775c950397622ef50a4974bc39fbe24dc4021"
+    },
+    {
+      "id": "ramp-cladding",
+      "name": "青溪坡道石面",
+      "usage": "walkable-ramp",
+      "contractEnvelope": [
+        9,
+        2.4,
+        9
+      ],
+      "stats": {
+        "localBounds": {
+          "min": [
+            -4.5,
+            -0.102564,
+            -4.49049
+          ],
+          "max": [
+            4.5,
+            2.391926,
+            4.491127
+          ]
+        },
+        "triangles": 6556,
+        "vertices": 3576,
+        "meshPrimitives": 1,
+        "nonManifoldEdges": 0
+      },
+      "singularUvTangents": 0,
+      "file": "ramp-cladding.glb",
+      "bytes": 1171240,
+      "sha256": "f330252831e499d1dd0ba09937e9dfcb05724e17b868d9087462f317bde2bbcf"
+    },
+    {
+      "id": "terrace-cladding",
+      "name": "青溪高台石面",
+      "usage": "walkable-platform",
+      "contractEnvelope": [
+        9,
+        2.4,
+        12
+      ],
+      "stats": {
+        "localBounds": {
+          "min": [
+            -4.49926,
+            0.011433,
+            -5.999002
+          ],
+          "max": [
+            4.499401,
+            2.399872,
+            5.999276
+          ]
+        },
+        "triangles": 12980,
+        "vertices": 7080,
+        "meshPrimitives": 1,
+        "nonManifoldEdges": 0
+      },
+      "singularUvTangents": 0,
+      "file": "terrace-cladding.glb",
+      "bytes": 1662480,
+      "sha256": "b24e2ee21a0d10db2ad4f9caf23c6568208292fffcf8985966c9fdac74b425a0"
+    },
+    {
+      "id": "willow-curved",
+      "name": "河岸曲柳",
+      "usage": "outside-arena-scenery",
+      "contractEnvelope": null,
+      "stats": {
+        "localBounds": {
+          "min": [
+            -2.796992,
+            -0.992045,
+            -3.015928
+          ],
+          "max": [
+            2.888673,
+            4.974488,
+            2.844352
+          ]
+        },
+        "triangles": 26068,
+        "vertices": 16610,
+        "meshPrimitives": 2,
+        "nonManifoldEdges": 0
+      },
+      "singularUvTangents": 0,
+      "file": "willow-curved.glb",
+      "bytes": 2258344,
+      "sha256": "5a60607b66d519e29a2f698cb47f42ab8527fe663afb3b38bb832e6715e725ec"
+    },
+    {
+      "id": "willow-distant",
+      "name": "远景曲柳",
+      "usage": "outside-arena-scenery",
+      "contractEnvelope": null,
+      "stats": {
+        "localBounds": {
+          "min": [
+            -2.730668,
+            -0.990517,
+            -2.902804
+          ],
+          "max": [
+            2.218477,
+            5.145844,
+            2.854258
+          ]
+        },
+        "triangles": 4308,
+        "vertices": 2580,
+        "meshPrimitives": 2,
+        "nonManifoldEdges": 0
+      },
+      "singularUvTangents": 0,
+      "file": "willow-distant.glb",
+      "bytes": 782152,
+      "sha256": "440540a34409c73c70f0cd0ebcebbcd8fc0fd08d5d1eca0c803f11a60bf9d48f"
+    },
+    {
+      "id": "grass-continuous",
+      "name": "连续高草隐蔽带",
+      "usage": "existing-concealment-trigger",
+      "contractEnvelope": [
+        3.3,
+        1.72,
+        7.756
+      ],
+      "stats": {
+        "localBounds": {
+          "min": [
+            -1.626305,
+            0.014774,
+            -3.854583
+          ],
+          "max": [
+            1.622374,
+            1.72,
+            3.85
+          ]
+        },
+        "triangles": 22392,
+        "vertices": 15640,
+        "meshPrimitives": 1,
+        "nonManifoldEdges": 0
+      },
+      "singularUvTangents": 0,
+      "file": "grass-continuous.glb",
+      "bytes": 1097768,
+      "sha256": "f0ff81249bf346ee818dae06684a633284aab1ccc7f7caba0eb9631b456865a2"
+    },
+    {
+      "id": "riverbank-rounded",
+      "name": "缓坡河岸",
+      "usage": "outside-arena-scenery",
+      "contractEnvelope": null,
+      "stats": {
+        "localBounds": {
+          "min": [
+            -32.5,
+            -1.75,
+            -11.126157
+          ],
+          "max": [
+            32.5,
+            -0.537582,
+            11.139684
+          ]
+        },
+        "triangles": 3638,
+        "vertices": 2091,
+        "meshPrimitives": 2,
+        "nonManifoldEdges": 0
+      },
+      "singularUvTangents": 0,
+      "file": "riverbank-rounded.glb",
+      "bytes": 1295708,
+      "sha256": "38fcdfd8e960924928253405959afaa7aa4c00544f642ee0cfe26d35e5efa5d7"
+    },
+    {
+      "id": "creek-waterbed",
+      "name": "环场浅溪与水床",
+      "usage": "outside-arena-water",
+      "contractEnvelope": null,
+      "stats": {
+        "localBounds": {
+          "min": [
+            -50.0,
+            -2.04,
+            -50.0
+          ],
+          "max": [
+            50.0,
+            -1.427,
+            50.0
+          ]
+        },
+        "triangles": 2900,
+        "vertices": 1998,
+        "meshPrimitives": 2,
+        "nonManifoldEdges": 0
+      },
+      "singularUvTangents": 0,
+      "file": "creek-waterbed.glb",
+      "bytes": 363952,
+      "sha256": "c3e909f8c83137d95219517960d2c7a1b4bb2c1072c8329b772e004dc968b761"
+    }
+  ],
+  "editableSource": "environment-library.blend",
+  "generator": "arena/src/blender_environment_v2.py",
+  "placementFile": "placements.json",
+  "surfaceRoles": {
+    "masonry": "embedded mineral basecolor and normal",
+    "bark": "embedded axial bark basecolor and normal",
+    "foliage": "vertex-color",
+    "grass": "_grass wind / vertex-color",
+    "soil": "vertex-color",
+    "water": "stylized water"
+  },
+  "placementStrategy": {
+    "wallsPlatformsRamps": "share loaded geometry and materials",
+    "willow": "willow-distant for all bank placements, willow-curved for nearby reuse",
+    "grass": "one plain Mesh per concealmentId for the existing per-object wind shader",
+    "worldFrame": "source arena root, metre units, +Y up, +Z south"
+  },
+  "grassAttribute": {
+    "name": "_grass",
+    "type": "VEC2",
+    "components": [
+      "heightWeight",
+      "phase"
+    ]
+  },
+  "runtime": {
+    "file": "detail-kit.glb",
+    "bytes": 6165664,
+    "sha256": "ca73733d6d1694efb4e390cad1d17c4e85d880b37dd91336b1fa3a75f93c2fc8",
+    "templates": 11,
+    "uniqueEmbeddedImages": 4
+  }
+}
