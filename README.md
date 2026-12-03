@@ -34,8 +34,8 @@
 安装 Node.js 22.12 或更高版本后，在终端运行以下命令。
 
 ```bash
-git clone https://github.com/miles-song/qingxi-arena-game.git
-cd qingxi-arena-game
+git clone https://github.com/miles-song/qingxi-arena.git
+cd qingxi-arena
 node game/server.mjs --host 127.0.0.1 --port 4186
 ```
 
