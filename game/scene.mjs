@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {createWorld} from './world.mjs';
 import {createActors, TEAM_COLOR} from './visuals/actors.mjs';
+import {createFootObstacles} from './visuals/foot-clearance.mjs';
 import {createChaseCamera} from './visuals/camera.mjs';
 import {createBattleEffects} from './visuals/effects.mjs';
 import {createGroundParticles} from './visuals/ground-particles.mjs';
@@ -253,7 +254,7 @@ export async function createScene(canvas,{onProgress,getFrameLimit=()=>120,getQu
   renderer.shadowMap.needsUpdate = true;
   const world = createWorld(layout);
   const props = createProps(scene,map,layout,modules,camera,renderer,world,environment);
-  const participants = createActors(scene,heroes,camera,effects.heroes.cowboy?.RollingCask);
+  const participants = createActors(scene,heroes,camera,effects.heroes.cowboy?.RollingCask,createFootObstacles(world,layout));
   const warmGroup = new THREE.Group();
   warmGroup.name = 'Preloaded character and prop materials';
   scene.add(warmGroup);
@@ -377,8 +378,8 @@ export async function createScene(canvas,{onProgress,getFrameLimit=()=>120,getQu
       const {alpha,time} = sample;
       playbackTime = time; bufferedSnapshots = sample.buffered;
       environment.update(time);
-      participants.update(displaySnapshot.players,prevPlayers,alpha,time,playerId,curr.time-prev.time);
       props.update(curr,time);
+      participants.update(displaySnapshot.players,prevPlayers,alpha,time,playerId,curr.time-prev.time);
       const local = displaySnapshot.players.find(p => p.id === playerId);
       environment.setGrassViewer(local,!!local && !!world.grassAt(local.x,local.z));
       const root = local && participants.actors.get(local.id)?.root;

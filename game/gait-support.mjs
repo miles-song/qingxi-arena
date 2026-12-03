@@ -222,6 +222,7 @@ export function sampleGaitStep(p,time) {
   const hipRotation=slerp(multiply(toModel,step.hipRotation),rotations[setup.hips],hipBlend);
   const desired=setup.legs.map((leg,i)=>{
     const old=step.feet[i],order=firstSwing===i?0:1;
+    const stance=order===1;
     const leave=p.locomotion==='Idle'? .19*order : .10*order;
     const arrive=p.locomotion==='Idle'? .25+.21*order : duration-.08*(1-order);
     const timed=smooth((elapsed-leave)/(arrive-leave));
@@ -232,33 +233,70 @@ export function sampleGaitStep(p,time) {
       const release=Math.max(0,meta.supportFrames/meta.cycleFrames-initial);
       progress=Math.max(timed,smooth((movement-release)/Math.max(.01,1-initial-release)));
     }
+    const thighOffset=rotate(hipRotation,setup.asset.bones[leg.thigh].position);
+    const upper=setup.asset.bones[leg.shin].position,lower=setup.asset.bones[leg.foot].position;
+    const a=Math.hypot(...upper),b=Math.hypot(...lower);
     const native=add(positions[leg.foot],pivotOffset(setup,leg,old.joint,old.point,rotations[leg.foot],rotations[leg.toe]));
-    const pivot=mix(rotate(toModel,sub(old.anchor,origin)),native,progress);
+    // The lighter foot follows the pelvis through the transition. Only the
+    // loaded shoe can stay at a world contact; release it when the hip turns
+    // or has travelled beyond a comfortable step.
+    const carried=rotate(toModel,sub(old.anchor,origin));
+    if (stance) {
+      const separation=Math.hypot(carried[0]-native[0],carried[2]-native[2]);
+      const release=Math.max(smooth((separation-.10)/.19),smooth((Math.abs(turn)-.18)/.40));
+      progress=Math.max(progress,release*smooth(elapsed/.12));
+    }
+    const pivot=mix(carried,native,progress);
     const ids=[leg.thigh,leg.shin,leg.foot,leg.toe];
     const qs=ids.map((id,j)=>slerp(multiply(toModel,old.orientations[j]),rotations[id],progress));
+    if (!stance) {
+      // Interpolate this leg in joint-local space to keep the native knee
+      // bend even if its previous world footprint is now behind the player.
+      const weight=smooth(elapsed/.16);
+      let sourceParent=step.hipRotation,targetParent=rotations[setup.hips],parent=hipRotation;
+      for (const [j,id] of ids.entries()) {
+        const source=old.orientations[j],target=rotations[id];
+        const local=slerp(multiply(inverse(sourceParent),source),multiply(inverse(targetParent),target),weight);
+        qs[j]=multiply(parent,local);
+        parent=qs[j];sourceParent=source;targetParent=target;
+      }
+      return {leg,qs,stance,thighOffset,upper,lower,a,b,drop:0,progress:weight};
+    }
     const floor=positions[leg.foot][1]+shoeSurface(setup,leg,rotations[leg.foot],rotations[leg.toe]).height;
     const nativeFloor=shoeSurface(setup,leg,qs[2],qs[3]).height;
     const lift=p.locomotion==='Idle'?.055*Math.sin(Math.PI*progress):0;
     const ankle=sub(pivot,pivotOffset(setup,leg,old.joint,old.point,qs[2],qs[3]));
     ankle[1]=old.height+(floor-old.height)*progress+lift-nativeFloor;
-    const thighOffset=rotate(hipRotation,setup.asset.bones[leg.thigh].position);
     const hip=add(hipPosition,thighOffset);
-    const upper=setup.asset.bones[leg.shin].position,lower=setup.asset.bones[leg.foot].position;
-    const a=Math.hypot(...upper),b=Math.hypot(...lower);
     const dx=hip[0]-ankle[0],dz=hip[2]-ankle[2];
     const warm=smooth(elapsed/.10)*Math.min(1,4*(1-progress));
     const reach=Math.sqrt(a*a+b*b+2*a*b*Math.cos(.43*warm))-1e-6;
     const rawDrop=hip[1]-ankle[1]-Math.sqrt(Math.max(0,reach*reach-dx*dx-dz*dz));
     const comfort=.020*warm;
     const drop=comfort>0&&Math.abs(rawDrop)<comfort?(rawDrop+comfort)**2/(4*comfort):Math.max(0,rawDrop);
-    return {leg,qs,ankle,thighOffset,upper,lower,a,b,drop,progress};
+    return {leg,qs,stance,ankle,thighOffset,upper,lower,a,b,drop:Math.min(.035,drop),progress};
   });
   if(desired.every(l=>l.progress>=1)) return rig;
   hipPosition[1]-=Math.max(0,...desired.map(l=>l.drop));
   positions[setup.hips]=hipPosition;
   rotations[setup.hips]=hipRotation;
-  for(const {leg,qs,ankle,thighOffset,upper,lower,a,b} of desired){
-    const hip=add(hipPosition,thighOffset),direction=sub(ankle,hip),axis=norm(direction);
+  for(const {leg,qs,stance,ankle:target,thighOffset,upper,lower,a,b} of desired){
+    const hip=add(hipPosition,thighOffset);
+    let ankle=target;
+    if (!stance) {
+      const knee=add(hip,rotate(qs[0],upper));
+      ankle=add(knee,rotate(qs[1],lower));
+      const floorY=-shoeSurface(setup,leg,qs[2],qs[3]).height;
+      if (ankle[1]>=floorY) {
+        positions[leg.thigh]=hip; positions[leg.shin]=knee; positions[leg.foot]=ankle;
+        positions[leg.toe]=add(ankle,rotate(qs[2],setup.asset.bones[leg.toe].position));
+        rotations[leg.thigh]=qs[0]; rotations[leg.shin]=qs[1];
+        rotations[leg.foot]=qs[2]; rotations[leg.toe]=qs[3];
+        continue;
+      }
+      ankle[1]=floorY;
+    }
+    const direction=sub(ankle,hip),axis=norm(direction);
     const distance=Math.max(Math.abs(a-b)+1e-6,Math.min(a+b-1e-6,Math.hypot(...direction)));
     const along=(a*a+distance*distance-b*b)/(2*distance),bend=Math.sqrt(Math.max(0,a*a-along*along));
     const upperRef=rotate(qs[0],upper),lowerRef=rotate(qs[1],lower);
@@ -322,6 +360,59 @@ export function rememberGaitTick(p,time,visibleToEnemy) {
   track.frames.push(previous);
   track.packets=[];
   return previous;
+}
+
+// Body facing exists during locked casts and in the air as well as on foot.
+// A full gait packet already contains these headings. Otherwise send only
+// the turning points of the visible actor's recent heading trajectory.
+export function bodyTurnHistory(p,time,enemyView,gaitTrail) {
+  const frames=history.get(p)?.frames;
+  if(!frames?.length || !p.alive)return null;
+  const first=frames.findLastIndex(f=>!f.alive || (enemyView && !f.visibleToEnemy))+1;
+  if(first===frames.length)return null;
+  const tick=Math.round(time*SIMULATION_HZ);
+  const firstTick=Math.round(frames[first].time*SIMULATION_HZ);
+  if(gaitTrail?.samples[0][0]===tick-firstTick)return null;
+  const facing=p.bodyYaw??p.yaw, samples=[];
+  for(let i=first;i<=frames.length;i++){
+    const frame=frames[i];
+    const age=frame ? tick-Math.round(frame.time*SIMULATION_HZ) : 0;
+    const offset=frame ? Math.round(wrap(frame.yaw-facing)*1e5) : 0;
+    const a=samples.at(-2),b=samples.at(-1);
+    if(a && Math.abs(b[1]-a[1]-(offset-a[1])*(a[0]-b[0])/(a[0]-age))<=.51)samples.pop();
+    samples.push([age,offset]);
+  }
+  return samples.some(row=>row[1]!==0) ? {tick,samples} : null;
+}
+
+export function displayedBodyYaw(p,previous,alpha,time,interval,historicalPose) {
+  const facing=p.bodyYaw??p.yaw;
+  if(historicalPose)return historicalPose.yaw;
+  const packet=p.bodyTurnTrail??p.gaitTrail;
+  if(packet){
+    const rows=packet.samples, column=p.bodyTurnTrail ? 1 : 5;
+    const lag=packet.tick-time*SIMULATION_HZ;
+    const oldest=rows[0], firstYaw=facing+oldest[column]/1e5;
+    if(lag>oldest[0]){
+      // A lost snapshot or a legacy partial gait trail may begin mid-interval.
+      // Interpolate into its first sample, never past it and back again.
+      const span=interval*SIMULATION_HZ-oldest[0];
+      if(previous && span>0){
+        const old=previous.bodyYaw??previous.yaw;
+        return firstYaw-wrap(firstYaw-old)*Math.min(1,(lag-oldest[0])/span);
+      }
+      return firstYaw;
+    }
+    if(lag>=0){
+      let i=0;
+      while(i+1<rows.length && lag<=rows[i+1][0])i++;
+      const a=rows[i],b=rows[i+1];
+      const u=b ? (a[0]-lag)/(a[0]-b[0]) : 0;
+      return facing+a[column]/1e5+(b ? wrap((b[column]-a[column])/1e5)*u : 0);
+    }
+  }
+  const old=previous?.bodyYaw??previous?.yaw;
+  return previous ? facing-(1-alpha)*wrap(facing-old) : facing;
 }
 
 export function gaitHistoryFor(p,time,enemyView) {

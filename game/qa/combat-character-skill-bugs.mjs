@@ -173,7 +173,8 @@ test('mouse look changes the actual Three.js view and reticle while a real wall 
   assert.ok(chase.stats().obstructionDistance<.5);
   const prior = camera.getWorldDirection(new Vector3());
   chase.look(40,-22);
-  const aim = chase.getAim('e');
+  const aim = chase.getAim();
+  chase.update(caster,actors,match.players,1/120);
   const after = camera.getWorldDirection(new Vector3());
   assert.equal(aim.viewYaw,-.1);
   assert.ok(Math.abs(Math.asin(after.y)-(-.14+22*.0024))<1e-12);

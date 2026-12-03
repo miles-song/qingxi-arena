@@ -3,8 +3,9 @@ import { clone } from 'three/addons/utils/SkeletonUtils.js';
 import {createCapeBrake} from '../../characters/cape-brake.mjs';
 import {createCarriedCask} from './carried-cask.mjs';
 import {styleActor} from './actor-readability.mjs';
+import {createFootClearance} from './foot-clearance.mjs';
 import {hasJumpState, jumpSampleTime} from '../jump-phase.mjs';
-import {displayedGaitSupport,gaitHistoryPose,supportJointIndices,upperBoneNames,upperTransitionPose} from '../gait-support.mjs';
+import {displayedBodyYaw,displayedGaitSupport,gaitHistoryPose,supportJointIndices,upperBoneNames,upperTransitionPose} from '../gait-support.mjs';
 import {HEROES} from '../rules.mjs';
 
 export const TEAM_COLOR = {north: 0xda624c, south: 0x27b7a0};
@@ -587,7 +588,7 @@ function samplePose(a, clip, clipStart, time, continuous, distance, move, moveSt
   a.correctives(clip.name, fade);
 }
 
-export function createActors(scene, heroes, camera, rollingCaskTimeline) {
+export function createActors(scene, heroes, camera, rollingCaskTimeline, footObstacles) {
   const actors = new Map();
   const plane = new THREE.PlaneGeometry(1, 1);
   const barBack = new THREE.MeshBasicMaterial({color: 0x1b3834});
@@ -669,6 +670,7 @@ export function createActors(scene, heroes, camera, rollingCaskTimeline) {
       rootBone:bones.get('Root'),rootRestY:bones.get('Root')?.position.y,
       brake: player.hero === 'saitama' ? createCapeBrake(model) : null,
       correctives:shoulderCorrectives(model,bones),
+      footClearance:footObstacles && createFootClearance(model,bones),
       gaitSpeeds, runSpeed:gaitSpeeds.get('Run'),
       channels, mixerSamples, entryWindows, terminalEvents, mobileClips, legs, legGaits, guardCape, punchSupport,
       gaitContacts:legGaits && gaitContacts(bones,clips,model,mobileClips,root),
@@ -720,9 +722,7 @@ export function createActors(scene, heroes, camera, rollingCaskTimeline) {
         : Number.isFinite(p.groundY) ? p.groundY : a.root.position.y;
       a.shadow.position.y = groundY-a.root.position.y+0.032;
       const historicalPose=gaitHistoryPose(p,time);
-      const facing=p.bodyYaw??p.yaw, oldFacing=prev?.bodyYaw??prev?.yaw;
-      a.root.rotation.y = historicalPose?.yaw ?? (blend
-        ? facing - (1-alpha)*Math.atan2(Math.sin(facing-oldFacing),Math.cos(facing-oldFacing)) : facing);
+      a.root.rotation.y = displayedBodyYaw(p,blend ? prev : null,alpha,time,snapshotInterval,historicalPose);
       // An interpolated snapshot can announce frame-zero ignition while the
       // previous movement is still being displayed. Pose toward it in that
       // available interval; the actual jet and its effects start on frame zero.
@@ -765,6 +765,7 @@ export function createActors(scene, heroes, camera, rollingCaskTimeline) {
       const supportPlayer=step||p.gaitTrail ? {...gaitPose,clip:clip.name,clipStart:pose.clipStart,gaitStep:step,
         x:a.root.position.x,y:a.root.position.y,z:a.root.position.z,yaw:a.root.rotation.y,bodyYaw:a.root.rotation.y,
         locomotionDistance:gaitDistance} : gaitPose;
+      a.footClearance?.restore();
       samplePose(a, clip, preparingJet ? cast.clipStart : pose.clipStart, time, continuous, distance,
         gaitPose.locomotion, gaitPose.locomotionStart,gaitDistance,jump,pose.landUntil,supportPlayer,p,historicalPose);
       a.alive = p.alive; a.lastTime = time;
@@ -781,6 +782,10 @@ export function createActors(scene, heroes, camera, rollingCaskTimeline) {
       a.fill.position.set(-0.385*(1-ratio), 0, 0.005);
     }
     for (const id of actors.keys()) if (!present.has(id)) remove(id);
+    // Both endpoints of player contact must use the same interpolated instant.
+    if (footObstacles) for (const a of actors.values()) {
+      if (a.alive) a.footClearance.apply(footObstacles(a,actors),a.root.position);
+    }
   }
   return {
     actors, update, billboard() { for (const a of actors.values()) a.bar.quaternion.copy(camera.quaternion); },

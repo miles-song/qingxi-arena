@@ -4,7 +4,7 @@ import {aimPoint, projectileEnds, projectileStep, skillClip, moveHeading, healTa
 import {actorEntry, rangedEndpoint, releasePoint, targetCenter, tracePulse, pulseEnd} from './targeting.mjs';
 import {FPS, SIMULATION_HZ, HEROES, RULES, clipTiming, woodDamageState} from './rules.mjs';
 import {JUMP_FRAMES} from './jump-phase.mjs';
-import {captureGaitStep,gaitStepFinished,gaitHistoryFor,rememberGaitTick,updateUpperTransition} from './gait-support.mjs';
+import {bodyTurnHistory,captureGaitStep,gaitStepFinished,gaitHistoryFor,rememberGaitTick,updateUpperTransition} from './gait-support.mjs';
 import {moveUnits, separateUnits, unitSupportAt, sweepUnitVertical} from './unit-collision.mjs';
 
 const keys = ['q', 'e', 'shift', 'primary'];
@@ -733,8 +733,14 @@ function tick(m, inputs) {
     }
   }
   for (const p of m.players) {
+    const clipBeforeRecovery=p.clip;
     if (p.alive && p.action?.clip !== 'Guard') finishAction(m,p,inputs[p.id] ?? {});
-    if(p.clip!==previousGaits.get(p.id).clip)updateUpperTransition(previousGaits.get(p.id),p,m.time);
+    const previous=previousGaits.get(p.id);
+    if(p.clip!==previous.clip)updateUpperTransition(previous,p,m.time);
+    // A mobile attack can finish after movement was resolved. A stationary
+    // fighter's legs then switch from the cast pose to the idle pose too.
+    if (p.clip!==clipBeforeRecovery && p.gaitStep && p.locomotion==='Idle')
+      p.gaitStep=captureGaitStep(previous,p,m.time);
   }
   delete m.unitMoves;
   m.projectiles = m.projectiles.filter(s => updateProjectile(m, s));
@@ -770,8 +776,10 @@ function publicPlayer(m,p,viewerTeam) {
       recoveryAt:(action.frame+spec.recoveryFrame)/FPS,readyAt:(action.frame+spec.endFrame)/FPS});
     if (spec.projectile === 'bottle') Object.assign(castState,{aimX:action.aim.x,aimY:action.aim.y,aimZ:action.aim.z});
   }
-  const gaitTrail=gaitHistoryFor(p,m.time,viewerTeam && viewerTeam!==p.team);
-  return {...fields, ...(gaitTrail && {gaitTrail}), cooldowns: {...p.cooldowns}, castState,
+  const enemyView=viewerTeam && viewerTeam!==p.team;
+  const gaitTrail=gaitHistoryFor(p,m.time,enemyView);
+  const bodyTurnTrail=bodyTurnHistory(p,m.time,enemyView,gaitTrail);
+  return {...fields, ...(gaitTrail && {gaitTrail}), ...(bodyTurnTrail && {bodyTurnTrail}), cooldowns: {...p.cooldowns}, castState,
     availableSkills:Object.fromEntries(keys.map(key=>[key,skillAvailable(m,p,key)]))};
 }
 

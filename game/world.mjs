@@ -143,19 +143,23 @@ export function createWorld(layout) {
     return {id,x:x+nx*offset,y:y+ny*offset,z:z+nz*offset,distance:0,nx,ny,nz};
   }
 
-  function canStand(x, z, r, y, bodyHeight = height, allowedStep = step, clearance = 0.02) {
-    if (x < limits.minX + r || x > limits.maxX - r || z < limits.minZ + r || z > limits.maxZ - r) return false;
+  function bodyBlocker(x, z, r, y, bodyHeight, allowedStep, clearance) {
     for (const b of solids) {
       if (!b.enabled || b.high <= y + clearance || b.low >= y + bodyHeight - 0.00001) continue;
       const dx = x - clamp(x, b.minX, b.maxX), dz = z - clamp(z, b.minZ, b.maxZ);
-      if (dx * dx + dz * dz < r * r || contains(b, x, z)) return false;
+      if (dx * dx + dz * dz < r * r || contains(b, x, z)) return b;
     }
     // Keep the capsule off the vertical face at the side of each terrace.
     for (const f of raised) {
       const cx = clamp(x, f.minX, f.maxX), cz = clamp(z, f.minZ, f.maxZ);
-      if ((cx - x) ** 2 + (cz - z) ** 2 < r * r && f.yAt(cx, cz) - y > allowedStep) return false;
+      if ((cx - x) ** 2 + (cz - z) ** 2 < r * r && f.yAt(cx, cz) - y > allowedStep) return f;
     }
-    return true;
+    return null;
+  }
+
+  function canStand(x, z, r, y, bodyHeight = height, allowedStep = step, clearance = 0.02) {
+    return x >= limits.minX + r && x <= limits.maxX - r && z >= limits.minZ + r && z <= limits.maxZ - r &&
+      !bodyBlocker(x,z,r,y,bodyHeight,allowedStep,clearance);
   }
 
   function clearWalk(x, z, tx, tz, r = radius) {
@@ -220,22 +224,41 @@ export function createWorld(layout) {
   function moveBody(x, y, z, dx, dz, r = radius, bodyHeight = height, grounded = false) {
     const n = Math.max(1, Math.ceil(Math.hypot(dx, dz) / 0.14));
     const sx = dx / n, sz = dz / n;
-    function advance(nx, nz) {
-      nx = clamp(nx, limits.minX + r, limits.maxX - r);
-      nz = clamp(nz, limits.minZ + r, limits.maxZ - r);
+    function probe(nx, nz, commit) {
       const support = supportAt(nx, nz, r, y + (grounded ? step : 0.00001));
       const supported = grounded && y - support <= step;
       const ny = supported ? support : y;
-      if (!canStand(nx, nz, r, ny, bodyHeight, grounded ? step : 0.00001, 0.00001)) return false;
-      x = nx; y = ny; z = nz; grounded = supported;
-      return true;
+      const box = bodyBlocker(nx,nz,r,ny,bodyHeight,grounded ? step : 0.00001,0.00001);
+      if (!box && commit) { x = nx; y = ny; z = nz; grounded = supported; }
+      return box;
     }
     for (let i = 0; i < n; i++) {
-      if (advance(x + sx, z + sz)) continue;
-      if (Math.abs(sx) >= Math.abs(sz)) {
-        advance(x + sx, z); advance(x, z + sz);
-      } else {
-        advance(x, z + sz); advance(x + sx, z);
+      let rx = clamp(x+sx,limits.minX+r,limits.maxX-r)-x;
+      let rz = clamp(z+sz,limits.minZ+r,limits.maxZ-r)-z;
+      for (let slide = 0; slide < 3 && Math.abs(rx)+Math.abs(rz)>1e-9; slide++) {
+        let box=probe(x+rx,z+rz,true);
+        if (!box) break;
+        // Once in contact, subsequent ticks should cost one probe and should
+        // not gain another fraction of a step toward the wall.
+        const nearX=x-clamp(x,box.minX,box.maxX), nearZ=z-clamp(z,box.minZ,box.maxZ);
+        let free=0;
+        if (Math.hypot(nearX,nearZ)>r+1e-6) {
+          let blocked=1;
+          for (let j=0;j<18;j++) {
+            const mid=(free+blocked)*.5;
+            const obstacle=probe(x+mid*rx,z+mid*rz,false);
+            if (obstacle) {blocked=mid;box=obstacle;} else free=mid;
+          }
+          probe(x+free*rx,z+free*rz,true);
+        }
+        const nx=x-clamp(x,box.minX,box.maxX), nz=z-clamp(z,box.minZ,box.maxZ);
+        const lengthSquared=nx*nx+nz*nz;
+        if (lengthSquared<1e-16) break;
+        rx*=1-free; rz*=1-free;
+        const normal=(rx*nx+rz*nz)/lengthSquared;
+        if (normal>=0) break;
+        rx=clamp(x+rx-normal*nx,limits.minX+r,limits.maxX-r)-x;
+        rz=clamp(z+rz-normal*nz,limits.minZ+r,limits.maxZ-r)-z;
       }
     }
     return {x, y, z, grounded, supportY: supportAt(x, z, r, y + 0.00001)};

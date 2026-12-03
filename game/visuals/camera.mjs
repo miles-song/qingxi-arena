@@ -9,8 +9,8 @@ export function createChaseCamera(camera, world) {
   const direction = new THREE.Vector3(), desired = new THREE.Vector3();
   const visible = [];
   let yaw = 0, pitch = -0.14, focusId, lastPlayer, lastActors, pendingLook = false;
-  let boomLength, lastPivot, orbitYaw, orbitPitch;
-  const lead = new THREE.Vector3(), probe = new THREE.Vector3();
+  let boomLength, coverFraction, lastPivot;
+  const lead = new THREE.Vector3(), probe = new THREE.Vector3(), eye = new THREE.Vector3();
   // Each step stays inside a sphere that is clear of every solid and floor.
   // Three conservative steps suffice for a shoulder camera and keep the reach
   // continuous through a grazing contact, including a turn between two boxes.
@@ -24,22 +24,22 @@ export function createChaseCamera(camera, world) {
   }
   // Near cover, rotate at the eye. Looking along or away from a wall must
   // not reopen a shoulder orbit while the player is still standing there.
-  function orbitTarget(start,length,safe) {
+  function coverAt(start) {
     const room = world.cameraClearance(start,1.45,2);
-    return Math.min(safe,length*THREE.MathUtils.smoothstep(room,.48,1.45));
+    return THREE.MathUtils.smoothstep(room,.48,1.45);
   }
   let lastPlayers, reticleOnActor;
   const aim = {yaw: 0, viewYaw: 0, aimX: 0, aimY: 1, aimZ: 0};
 
-  function update(me, actors, players, dt = 0) {
+  function update(me, actors, players, dt = 0, render = true) {
     const hero = me && actors.get(me.id);
     if (!hero?.root || !hero.model || !Number.isFinite(hero.height) ||
         ![me.x,me.y,me.z,me.yaw,...hero.root.position].every(Number.isFinite)) return;
     lastPlayer = me; lastActors = actors; lastPlayers = players; pendingLook = false;
     if (focusId !== me.id) {
-      orbitYaw = yaw = me.yaw;
-      orbitPitch = pitch = -0.14;
-      boomLength = lastPivot = undefined;
+      yaw = me.yaw;
+      pitch = -0.14;
+      boomLength = coverFraction = lastPivot = undefined;
     }
     focusId = me.id;
     const pos = hero.root.position, h = hero.height;
@@ -52,46 +52,48 @@ export function createChaseCamera(camera, world) {
     const elapsed = Number.isFinite(dt) ? Math.max(0,dt) : 0;
     const cp = Math.cos(pitch), sp = Math.sin(pitch);
     direction.set(Math.sin(yaw)*cp,sp,Math.cos(yaw)*cp);
-    // Mouse input rotates the lens immediately. Limit only its travel around
-    // the actor so a single 180-degree input cannot teleport the viewpoint.
-    const turn = Math.atan2(Math.sin(yaw-orbitYaw),Math.cos(yaw-orbitYaw));
-    const tilt = pitch-orbitPitch;
-    const arc = Math.hypot(Math.hypot(distanceBehind,side)*turn,distanceBehind*tilt);
-    const fractionOfArc = arc>0 ? Math.min(1,14*elapsed/arc) : 0;
-    orbitYaw += turn*fractionOfArc;
-    orbitPitch += tilt*fractionOfArc;
-    const sy = Math.sin(orbitYaw), cy = Math.cos(orbitYaw);
-    const horizontal = distanceBehind*Math.cos(orbitPitch);
+    // The lens and shoulder share one orientation. Lagging only the shoulder
+    // makes it orbit through the shot after the player has stopped turning.
+    const sy = Math.sin(yaw), cy = Math.cos(yaw);
+    const horizontal = distanceBehind*cp;
     desired.set(origin.x-sy*horizontal-cy*side,
-      origin.y-distanceBehind*Math.sin(orbitPitch)+.15,origin.z-cy*horizontal+sy*side);
+      origin.y-distanceBehind*sp+.15,origin.z-cy*horizontal+sy*side);
     ray.origin.copy(origin); ray.direction.subVectors(desired, origin).normalize();
     const fullLength = origin.distanceTo(desired);
     const safe = clearBoom(origin,ray.direction,fullLength);
-    let target = orbitTarget(origin,fullLength,safe);
+    let target = coverAt(origin);
     if (elapsed>0 && lastPivot && origin.distanceToSquared(lastPivot)>1e-10) {
       // Start easing in before the moving shoulder reaches a corner. A future
       // position can only shorten the target, never authorize extra travel.
       lead.subVectors(origin,lastPivot).multiplyScalar(.20/elapsed).clampLength(0,1).add(origin);
-      target = Math.min(target,orbitTarget(lead,fullLength,clearBoom(lead,ray.direction,fullLength)));
+      target = Math.min(target,coverAt(lead));
     }
-    if (elapsed>0 || !lastPivot) (lastPivot ??= new THREE.Vector3()).copy(origin);
     const blend = 1-Math.exp(-8*elapsed);
-    const maxTravel = 6*elapsed;
-    boomLength = Math.min(safe,boomLength===undefined ? target :
-      boomLength+clamp((target-boomLength)*blend,-maxTravel,maxTravel));
-    ray.at(Math.max(0, boomLength - 0.12), camera.position);
-    camera.position.y = Math.max(camera.position.y, world.heightAt(camera.position.x, camera.position.z) + 0.14);
-    const closeDistance = Math.min(2.8, 1.2 / Math.min(1, camera.aspect));
-    const coverage = THREE.MathUtils.smoothstep(boomLength,closeDistance,closeDistance+.5);
-    hero.readability?.setCameraCoverage(coverage);
-    hero.model.visible = coverage>0;
-    // Mouse look owns orientation, including when collision collapses the boom.
-    camera.rotation.set(pitch, yaw + Math.PI, 0, 'YXZ');
-    camera.updateMatrixWorld();
+    // Damp the clearance change caused by walking. Turning changes the ray
+    // immediately, so its previous collision distance cannot pull the eye
+    // forward for several hundred milliseconds after mouse input has ended.
+    const maxChange = 6*elapsed/fullLength;
+    const framing = coverFraction===undefined ? target :
+      coverFraction+clamp((target-coverFraction)*blend,-maxChange,maxChange);
+    const reach = Math.min(safe,fullLength*framing);
+    ray.at(Math.max(0, reach - 0.12), eye);
+    eye.y = Math.max(eye.y, world.heightAt(eye.x, eye.z) + 0.14);
+    if (render) {
+      (lastPivot ??= new THREE.Vector3()).copy(origin);
+      coverFraction = framing;
+      boomLength = reach;
+      const closeDistance = Math.min(2.8, 1.2 / Math.min(1, camera.aspect));
+      const coverage = THREE.MathUtils.smoothstep(reach,closeDistance,closeDistance+.5);
+      hero.readability?.setCameraCoverage(coverage);
+      hero.model.visible = coverage>0;
+      camera.position.copy(eye);
+      camera.rotation.set(pitch, yaw + Math.PI, 0, 'YXZ');
+      camera.updateMatrixWorld();
+    }
 
-    ray.set(camera.position, direction);
+    ray.set(eye, direction);
     ray.at(50, desired);
-    let fraction = world.traceSolid(camera.position, desired)?.t ?? 1;
+    let fraction = world.traceSolid(eye, desired)?.t ?? 1;
     reticleOnActor = false;
     visible.length = 0;
     for (const p of players) {
@@ -101,7 +103,7 @@ export function createChaseCamera(camera, world) {
       const pos = actor.root.position;
       const body = {hero:actor.hero, team:p.team, x:pos.x, y:pos.y, z:pos.z};
       visible.push(body);
-      const entry = actorEntry(camera.position, desired, body);
+      const entry = actorEntry(eye, desired, body);
       if (entry < fraction) { fraction = entry; reticleOnActor = true; }
     }
     ray.at(50 * fraction, hit);
@@ -149,15 +151,15 @@ export function createChaseCamera(camera, world) {
     if (!foreground) return aim;
     // At shoulder-camera depth a distant background point can send the shot
     // through a nearby body that the crosshair cleared. Converge at its depth.
-    const depth = desired.copy(targetCenter(foreground)).sub(camera.position).dot(direction);
-    if (depth <= 0 || depth >= camera.position.distanceTo(hit)) return aim;
+    const depth = desired.copy(targetCenter(foreground)).sub(eye).dot(direction);
+    if (depth <= 0 || depth >= eye.distanceTo(hit)) return aim;
     const near = ray.at(depth,desired);
     if (origins.some(from=>Number.isFinite(actorEntry(from,rangedEndpoint(from,near,aim.yaw,spec.range),foreground,pad)))) return aim;
     return {...aim, aimX:near.x, aimY:near.y, aimZ:near.z};
   }
   return {
     update, getAim(slot) {
-      if (pendingLook && lastPlayer) update(lastPlayer,lastActors,lastPlayers);
+      if (pendingLook && lastPlayer) update(lastPlayer,lastActors,lastPlayers,0,false);
       return {...(slot ? directAim(slot) : aim)};
     },
     look(dx, dy) {
@@ -168,6 +170,6 @@ export function createChaseCamera(camera, world) {
       aim.viewYaw = yaw;
     },
     stats: () => ({viewYaw:yaw, viewPitch:pitch, obstructionDistance:boomLength ?? null}),
-    reset() { focusId = lastPlayer = lastActors = lastPlayers = boomLength = lastPivot = undefined; pendingLook = false; },
+    reset() { focusId = lastPlayer = lastActors = lastPlayers = boomLength = coverFraction = lastPivot = undefined; pendingLook = false; },
   };
 }
